@@ -1,0 +1,123 @@
+{
+  "badges": {
+    "Academic journey": 0,
+    "All screens": 0,
+    "Automator": 0,
+    "Bookworm": 6,
+    "Bug slayer": 0,
+    "Campus": 0,
+    "Certified": 0,
+    "Challenger": 0,
+    "Clean code": 0,
+    "Code collector": 18123,
+    "Connected": 0,
+    "Consistency": 7,
+    "Data architect": 0,
+    "Data keeper": 0,
+    "Discipline": 17,
+    "Final quest": 0,
+    "First class": 0,
+    "First commit": 67,
+    "First contract": 0,
+    "First design": 4,
+    "From scratch": 0,
+    "Full stack": 0,
+    "Global developer": 0,
+    "Going online": 0,
+    "Graduate": 0,
+    "Hello World": 1,
+    "International": 0,
+    "It\u2019s alive": 0,
+    "Keyboard warrior": 67,
+    "Knowledge seeker": 6,
+    "Live audience": 0,
+    "Maintainer": 0,
+    "Mentor": 0,
+    "On fire": 0,
+    "Open source": 0,
+    "Page maker": 4,
+    "Polyglot": 4,
+    "Practice": 0,
+    "Quality guardian": 0,
+    "Real world": 0,
+    "Remote life": 0,
+    "Repository keeper": 0,
+    "Skill collector": 7,
+    "Snake charmer": 4,
+    "Storyteller": 0,
+    "Team player": 0,
+    "Tinkerer": 0,
+    "Unstoppable": 5,
+    "Welcome": 2,
+    "Welcome back": 0
+  },
+  "latest": "Bookworm",
+  "level": 17,
+  "proof": {
+    "Accessibility": [
+      1,
+      2,
+      3
+    ],
+    "CSS": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "Cloud": [],
+    "Docker": [],
+    "Git": [
+      1
+    ],
+    "GitHub": [
+      1,
+      2
+    ],
+    "HTML": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Java": [],
+    "JavaScript": [
+      1,
+      2,
+      4
+    ],
+    "Linux": [],
+    "Logic": [
+      1,
+      2,
+      3
+    ],
+    "Node.js": [],
+    "PostgreSQL": [],
+    "Python": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "REST": [],
+    "React": [],
+    "SQL": [],
+    "Testing": [],
+    "TypeScript": []
+  },
+  "xp": {
+    "Accessibility": 10,
+    "CSS": 552,
+    "Git": 666,
+    "GitHub": 505,
+    "HTML": 1045,
+    "JavaScript": 7,
+    "Logic": 500,
+    "Python": 388
+  }
+}
