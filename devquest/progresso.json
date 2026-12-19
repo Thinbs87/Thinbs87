@@ -1,0 +1,131 @@
+{
+  "cursos_concluidos": [
+    [
+      "Lógica de Programação",
+      500,
+      [
+        "Logic"
+      ],
+      0,
+      ""
+    ],
+    [
+      "Git e GitHub",
+      500,
+      [
+        "Git",
+        "GitHub"
+      ],
+      0,
+      ""
+    ],
+    [
+      "Python Mundo 1",
+      250,
+      [
+        "Python"
+      ],
+      0,
+      ""
+    ],
+    [
+      "HTML/CSS Módulo 1",
+      250,
+      [
+        "HTML",
+        "CSS"
+      ],
+      0,
+      ""
+    ],
+    [
+      "HTML/CSS Módulo 2",
+      250,
+      [
+        "HTML",
+        "CSS"
+      ],
+      0,
+      ""
+    ],
+    [
+      "HTML/CSS Módulo 3",
+      250,
+      [
+        "HTML",
+        "CSS"
+      ],
+      0,
+      ""
+    ]
+  ],
+  "estudando": [
+    "HTML/CSS Módulo 4"
+  ],
+  "depois": [
+    "HTML/CSS Módulo 5",
+    "JavaScript",
+    "Python Mundo 2",
+    "Python Mundo 3",
+    "SQL"
+  ],
+  "projetos": [
+    {
+      "nome": "Fabiana Matos",
+      "url": "https://thinbs87.github.io/Fabiana-Matos/",
+      "tecnologias": [
+        "HTML",
+        "CSS"
+      ],
+      "marcos": [],
+      "codigo": "https://github.com/Thinbs87/Fabiana-Matos",
+      "descricao": [
+        "Professional website in progress. I’m organizing the content and building the navigation and visual design.",
+        "Site profissional em desenvolvimento. Trabalho na organização do conteúdo, na navegação e na identidade visual.",
+        "Sitio profesional en desarrollo. Trabajo en el contenido, la navegación y la identidad visual."
+      ]
+    },
+    {
+      "nome": "Portfolio",
+      "url": "",
+      "tecnologias": [
+        "HTML",
+        "CSS"
+      ],
+      "marcos": [],
+      "planejado": true
+    },
+    {
+      "nome": "DevQuest",
+      "url": "https://github.com/Thinbs87/Thinbs87/tree/main/devquest",
+      "tecnologias": [
+        "Python",
+        "GitHub"
+      ],
+      "marcos": [],
+      "descricao": [
+        "I designed this GitHub learning tracker and used AI to implement the automation and SVG panels.",
+        "Defini as regras deste painel de estudos e usei IA na implementação da automação e das imagens SVG.",
+        "Definí las reglas de este panel de aprendizaje y usé IA para implementar la automatización y las imágenes SVG."
+      ]
+    }
+  ],
+  "missoes_comprovadas": {},
+  "eventos": [],
+  "ignorar_repos": [],
+  "linkedin": "https://www.linkedin.com/in/thiagonbs/",
+  "cronologia": [
+    "Lógica de Programação",
+    "Git e GitHub",
+    "Python Mundo 1",
+    "HTML/CSS 1–3",
+    "FIAP · ADS · Vestibular ✓",
+    "DevQuest"
+  ],
+  "nome": "Thiago Navarro",
+  "intro": [
+    "I’m moving into software development in São Paulo, Brazil. I build websites with HTML and CSS and study Python.",
+    "Estou em transição para desenvolvimento de software em São Paulo. Construo sites em HTML e CSS e estudo Python.",
+    "Estoy en transición al desarrollo de software en São Paulo, Brasil. Creo sitios con HTML y CSS y estudio Python."
+  ]
+}

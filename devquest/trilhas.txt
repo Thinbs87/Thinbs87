@@ -1,0 +1,19 @@
+HTML|Shield|First page|Links, lists and images|Semantic layout|Tables and forms|Publish an original site|Multi-page navigation|Keyboard accessibility audit|Metadata and SEO|Validate and optimize|Maintain an accessible site
+CSS|Cloak|Style a page|Color and typography|Box model|Position and backgrounds|Publish an original design|Flex layout|Grid layout|Responsive layout|Reusable motion with reduced motion|Document a design system
+Python|Familiar|First program|Variables and operators|Conditionals|Loops|Release a working tool|Functions and collections|Files and exceptions|API automation|Persistence and tests|Maintain a documented release
+JavaScript|Sword|First script|Variables and operators|Loops and conditions|DOM events|Publish interactive site|Functions and arrays|Fetch data|Async error handling|Modules with tests|Maintain a web app
+TypeScript|Crystal|Typed variable|Interfaces|Unions|Narrowing|Publish a typed tool|Generics|Utility types|Typed API|Strict project tests|Maintain a library
+React|Orbit|First component|Props|State|Events|Publish an app|Hooks|Routing|API states|Component tests|Maintain accessible components
+Node.js|Rune|Run a script|Modules|Packages|Async I/O|Publish a server|Routing|Validation|Persistence|Integration tests|Operate a service
+SQL|Tome|First query|Filters|Grouping|Joins|Publish a schema|Subqueries|Transactions|Indexes|Query plans|Maintain versioned migrations
+Java|Helm|First class|Types|Control flow|Methods|Publish a CLI|Interfaces|Collections|Exceptions|JUnit tests|Maintain a service
+Git|Boots|First commit|History|Branch|Merge|Publish repository|Resolve conflicts|Tags|Revert safely|Rebase own branch|Document a team workflow
+GitHub|Beacon|First public repository|README|Issues|Pull request|Public release|Actions|Reviews|Pages|CI checks|Maintain contributions
+Logic|Insight|Sequence|Variables|Conditions|Loops|Publish solutions|Functions|Search|Sorting|Complexity|Compare algorithms
+PostgreSQL|Key|Create database|Tables|Constraints|Relations|Publish migrations|Transactions|Views|Indexes|Restore backup|Monitor workload
+Docker|Gauntlet|Run container|Image|Volumes|Networks|Publish Dockerfile|Compose|Health checks|Multi-stage build|CI image test|Maintain deployment
+Linux|Compass|Shell|Paths|Permissions|Pipes|Publish a script|Processes|Services|Logs|Scheduled jobs|Maintain a server
+REST|Portal|HTTP request|Methods|Status codes|JSON|Publish an endpoint|Validation|Pagination|Authentication|Contract tests|Version an API
+Testing|Lens|First test|Assertions|Fixtures|Edge cases|Publish a suite|Isolation|Integration|Coverage analysis|CI|Document a test strategy
+Cloud|Wings|First deployment|Storage|DNS|TLS|Publish a service|Permissions|Monitoring|Cost controls|Recovery test|Maintain infrastructure
+Accessibility|Halo|Image alternatives|Labels|Landmarks|Focus order|Publish an audit|Keyboard flow|Contrast|Reduced motion|Screen reader test|Maintain accessible UI
