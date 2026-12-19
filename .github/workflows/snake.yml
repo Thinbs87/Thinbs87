@@ -1,24 +1,96 @@
-
 name: Gerar cobrinha
-
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 9 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cobrinha-output
 
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    timeout-minutes: 30
     steps:
-      - name: Gerar imagem da cobrinha
-        uses: Platane/snk/svg-only@v3
+      - name: Abrir a branch existente da imagem
+        uses: actions/checkout@v6
         with:
-          github_user_name: Thinbs87
-          outputs: dist/cobrinha.svg
-      - name: Salvar imagem no repositorio
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
+          ref: output
+          path: publicado
+
+      - name: Calcular placar e desenhar SVG
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, re, time, subprocess, tempfile, sys
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+          from collections import defaultdict, Counter
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+          from html import escape
+
+          user = os.getenv('GITHUB_REPOSITORY_OWNER','Thinbs87')
+          zone = timezone(timedelta(hours=-3))
+          today = datetime.now(zone).date()
+          first = today - timedelta(days=364)
+          start = first - timedelta(days=(first.weekday()+1)%7)
+          days = defaultdict(list)
+          activity = Counter()
+
+          def pages(path):
+              for page in range(1,10000):
+                  url = 'https://api.github.com/'+path+f'&per_page=100&page={page}'
+                  req = Request(url, headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                                              'Accept':'application/vnd.github+json'})
+                  for attempt in range(4):
+                      try:
+                          with urlopen(req,timeout=40) as r:
+                              data = json.load(r)
+                          break
+                      except HTTPError as e:
+                          if e.code < 500 or attempt == 3: raise
+                          time.sleep(2**attempt)
+                  yield from data
+                  if len(data)<100: break
+
+          def collect():
+              for repo in pages(f'users/{user}/repos?type=owner'):
+                  if repo['private'] or repo['fork'] or not repo['size']: continue
+                  name = repo['full_name']
+                  commits = {}
+                  try:
+                      for c in pages(f'repos/{name}/commits?author={user}&since={first}T03:00:00Z'):
+                          date = datetime.fromisoformat(c['commit']['author']['date'].replace('Z','+00:00')).astimezone(zone).date()
+                          if first<=date<=today and len(c['parents'])<=1:
+                              commits[c['sha']]=date
+                  except HTTPError as e:
+                      if e.code==409: continue
+                      raise
+                  if not commits: continue
+                  print(name,len(commits))
+                  with tempfile.TemporaryDirectory() as folder:
+                      subprocess.run(['git','clone','--quiet','--bare','--single-branch','--no-tags',
+                                      f'https://github.com/{name}.git',folder],check=True)
+                      for sha,date in commits.items():
+                          activity[date]+=1
+                          stats=subprocess.check_output(['git','diff-tree','--root','--no-commit-id','-r',
+                              '--no-renames','--numstat','-z',sha,'--'],cwd=folder)
+                          for row in stats.split(b'\0'):
+                              if not row: continue
+                              add,remove,path=row.split(b'\t',2)
+                              if add==b'-' or int(add)+int(remove)==0: continue
+                              path=path.decode('utf8','replace')
+                              ext=Path(path).suffix[1:].lower() or 'sem ext.'
+                              days[date].append((ext,(name,path),int(add)))
+              if not activity: raise RuntimeError('Sem commits encontrados. Confira o autor e os repositórios públicos.')
+
+          def demo():
+              import random
+              rng=random.Random(87)
+              for i in range(365):
+                  d=first+timedelta(days=i)
