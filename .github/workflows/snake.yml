@@ -94,3 +94,124 @@ jobs:
               rng=random.Random(87)
               for i in range(365):
                   d=first+timedelta(days=i)
+                  if rng.random()<.24:
+                      activity[d]=rng.randint(1,6)
+                      for _ in range(activity[d]):
+                          ext=rng.choice(['html','html','css','py','js','md','yml'])
+                          days[d].append((ext,('demo',rng.randrange(36)),rng.randint(1,80)))
+
+          def render(sample=False):
+              route=[(x,y) for x in range(53) for y in (range(7) if x%2==0 else range(6,-1,-1))]
+              def date(x,y): return start+timedelta(days=x*7+y)
+              events=defaultdict(list)
+              files=defaultdict(set)
+              lines=Counter()
+              bites=[]
+              for i,cell in enumerate(route):
+                  d=date(*cell)
+                  if not activity[d]: continue
+                  bites.append(i)
+                  changed=set()
+                  for ext,key,n in days[d]:
+                      files[ext].add(key)
+                      lines[ext]+=n
+                      changed.add(ext)
+                  for ext in changed:
+                      events[ext].append((i+4,len(files[ext]),lines[ext]))
+              order=sorted(lines,key=lambda e:(-lines[e],e))
+              height=270+68*((len(order)+2)//3)
+              end=len(route)+4
+              total=end+96
+              out=[]
+              emit=out.append
+              emit(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {height}" width="1000" height="{height}" role="img">')
+              emit('<title>Commits públicos de '+escape(user)+' por extensão</title>')
+              emit('<style>text{font-family:Arial,sans-serif;fill:#eef4ff;font-weight:600}.muted{fill:#adbed5;font-weight:400}</style>')
+              def rect(x,y,w,h,color,r=4,extra=''):
+                  emit(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{color}"{extra}/>')
+              def label(x,y,s,size=15,attrs=''):
+                  emit(f'<text x="{x}" y="{y}" font-size="{size}" {attrs}>{escape(s)}</text>')
+              def anim(attr,changes):
+                  keys=';'.join(f'{t/total:.6f}' for t,v in changes)
+                  vals=';'.join(str(v) for t,v in changes)
+                  emit(f'<animate attributeName="{attr}" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="{keys}" values="{vals}"/>')
+              def show(a,b):
+                  seq=[(0,0),(a,1)]
+                  if b<total: seq.append((b,0))
+                  anim('opacity',seq+[(total,int(b>=total))])
+              rect(0,0,1000,height,'#0d1422',18)
+              label(25,34,'@'+user+'   /   '+('DEMONSTRAÇÃO' if sample else 'Commits públicos'),21)
+              label(976,33,f'{first:%d/%m/%Y}  —  {today:%d/%m/%Y}',16,'text-anchor="end" class="muted"')
+              for x in range(53):
+                  d=date(x,0)
+                  if d.day<=7 and x<52:
+                      label(25+18*x,63,'JAN FEV MAR ABR MAI JUN JUL AGO SET OUT NOV DEZ'.split()[d.month-1],12,'class="muted"')
+              tail=-4
+              departure={}
+              for i in range(end):
+                  if i not in bites:
+                      departure[tail]=i
+                      tail+=1
+              for i,(x,y) in enumerate(route):
+                  d=date(x,y)
+                  X,Y=25+18*x,75+18*y
+                  rect(X,Y,14,14,'#223049' if first<=d<=today else '#141e30')
+                  if activity[d]:
+                      emit('<g>')
+                      rect(X,Y,14,14,['#177353','#1fa66c','#3ad991','#91f9b7'][min(3,activity[d]-1)])
+                      anim('opacity',[(0,1),(i+4,0),(total,0)])
+                      emit('</g>')
+                  emit('<g opacity="0">')
+                  rect(X-1,Y-1,16,16,'#ab87ff',5)
+                  show(i+4,departure.get(i,end)+4)
+                  emit('</g>')
+              emit('<g opacity="0">')
+              show(4,end+4)
+              emit('<g>')
+              xy=[f'{25+18*x} {75+18*y}' for x,y in route]
+              vals=';'.join([xy[0]]+xy+[xy[-1]])
+              times=';'.join(f'{t/total:.6f}' for t in [0,*range(4,end),total])
+              emit(f'<animateTransform attributeName="transform" type="translate" dur="25s" calcMode="discrete" keyTimes="{times}" values="{vals}" repeatCount="indefinite"/>')
+              rect(-2,-2,18,18,'#e1cbff',6)
+              for x in (4,10): emit(f'<circle cx="{x}" cy="6" r="1.8" fill="#281448"/>')
+              emit('</g></g>')
+              label(25,232,'Placar por extensão',19)
+              label(975,231,'Arquivos únicos  /  Linhas adicionadas',15,'class="muted" text-anchor="end"')
+              colors={'html':'#ff7957','css':'#a78bfa','py':'#64baff','js':'#ffe16a','md':'#c1cce2'}
+              def fmt(n): return f'{n:,}'.replace(',','.')
+              for k,e in enumerate(order):
+                  x,y=25+320*(k%3),248+68*(k//3)
+                  rect(x,y,310,58,'#18253a',9)
+                  rect(x+10,y+11,4,36,colors.get(e,'#58d8bc'),2)
+                  title={'py':'Python (.py)','js':'JavaScript (.js)','sem ext.':'Sem extensão'}.get(e,'.'+e)
+                  title=re.sub(r'[^\w .()+#-]','_',title)
+                  label(x+25,y+22,title[:30],16)
+                  rows=[(0,0,0)]+events[e]
+                  for j,(t,f,n) in enumerate(rows):
+                      last=j==len(rows)-1
+                      emit(f'<g opacity="{int(last)}">')
+                      label(x+25,y+44,fmt(f)+(' arquivo' if f==1 else ' arquivos')+'   /   '+fmt(n)+(' linha' if n==1 else ' linhas'),15,'class="muted"')
+                      if j==0: anim('opacity',[(0,1),(rows[1][0],0),(total,0)])
+                      else: show(t,total if last else rows[j+1][0])
+                      emit('</g>')
+              emit('</svg>')
+              return '\n'.join(out)
+
+          if __name__=='__main__':
+              sample='--demo' in sys.argv
+              demo() if sample else collect()
+              Path('previa.svg' if sample else 'cobrinha.svg').write_text(render(sample),encoding='utf8')
+          PY
+          cp cobrinha.svg publicado/cobrinha.svg
+
+      - name: Atualizar somente a imagem
+        working-directory: publicado
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- cobrinha.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualizar cobrinha e placar"
+            git push origin HEAD:output
+          fi
+
