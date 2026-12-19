@@ -1,1 +1,24 @@
 
+name: Gerar cobrinha
+
+on:
+  workflow_dispatch:
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Gerar imagem da cobrinha
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Thinbs87
+          outputs: dist/cobrinha.svg
+      - name: Salvar imagem no repositorio
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
