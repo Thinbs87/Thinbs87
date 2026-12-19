@@ -8,7 +8,7 @@ Estoy en transición al desarrollo de software en São Paulo, Brasil. Creo sitio
 
 - **[Fabiana Matos](https://thinbs87.github.io/Fabiana-Matos/) · [GitHub](https://github.com/Thinbs87/Fabiana-Matos)** · HTML, CSS  
   Sitio profesional en desarrollo. Trabajo en el contenido, la navegación y la identidad visual.
-- **[DevQuest](https://github.com/Thinbs87/Thinbs87/tree/main/devquest)** · Python, GitHub  
+- **[DevQuest](https://github.com/Thinbs87/DevQuest)** · Python, GitHub  
   Definí las reglas de este panel de aprendizaje y usé IA para implementar la automatización y las imágenes SVG.
 
 ## Tecnologías en uso
@@ -78,4 +78,4 @@ El XP de práctica incluye código, archivos y actividad. El segundo gráfico cu
 
 ![GitHub · Snake](https://raw.githubusercontent.com/Thinbs87/Thinbs87/output/cobrinha.svg)
 
-[Sobre el proyecto · DevQuest](devquest/README.md) · [MIT](devquest/LICENSE)
+[Sobre el proyecto · DevQuest](https://github.com/Thinbs87/DevQuest/blob/main/devquest/README.md) · [MIT](https://github.com/Thinbs87/DevQuest/blob/main/LICENSE)

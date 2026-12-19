@@ -8,7 +8,7 @@ I’m moving into software development in São Paulo, Brazil. I build websites w
 
 - **[Fabiana Matos](https://thinbs87.github.io/Fabiana-Matos/) · [GitHub](https://github.com/Thinbs87/Fabiana-Matos)** · HTML, CSS  
   Professional website in progress. I’m organizing the content and building the navigation and visual design.
-- **[DevQuest](https://github.com/Thinbs87/Thinbs87/tree/main/devquest)** · Python, GitHub  
+- **[DevQuest](https://github.com/Thinbs87/DevQuest)** · Python, GitHub  
   I designed this GitHub learning tracker and used AI to implement the automation and SVG panels.
 
 ## Skills in practice
@@ -78,4 +78,4 @@ Practice XP counts code, files and activity. The second chart counts commits by 
 
 ![GitHub · Snake](https://raw.githubusercontent.com/Thinbs87/Thinbs87/output/cobrinha.svg)
 
-[About this project · DevQuest](devquest/README.md) · [MIT](devquest/LICENSE)
+[About this project · DevQuest](https://github.com/Thinbs87/DevQuest/blob/main/devquest/README.md) · [MIT](https://github.com/Thinbs87/DevQuest/blob/main/LICENSE)
