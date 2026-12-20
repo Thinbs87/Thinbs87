@@ -4,6 +4,10 @@
 
 I’m moving into software development in São Paulo, Brazil. I build websites with HTML and CSS and study Python.
 
+I’m studying Systems Analysis and Development at FIAP. I also hold a bachelor’s degree in Sport from the University of São Paulo (USP) and a bachelor’s degree in Business Administration from Universidade Paulista (UNIP).
+
+I’m building my programming foundation through courses at Curso em Vídeo, including HTML and CSS, programming logic, Git and GitHub, and Python.
+
 ## Selected work
 
 - **[Fabiana Matos](https://thinbs87.github.io/Fabiana-Matos/) · [GitHub](https://github.com/Thinbs87/Fabiana-Matos)** · HTML, CSS  
