@@ -1974,7 +1974,7 @@
 </g>
 <rect x="961" y="75" width="14" height="14" rx="4" fill="#223049"/>
 <g>
-<rect x="961" y="75" width="14" height="14" rx="4" fill="#3ad991"/>
+<rect x="961" y="75" width="14" height="14" rx="4" fill="#91f9b7"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.781316;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
@@ -2023,7 +2023,7 @@
 <circle cx="4" cy="6" r="1.8" fill="#281448"/>
 <circle cx="10" cy="6" r="1.8" fill="#281448"/>
 </g></g>
-<text x="25" y="232" font-size="18" >18 days    +1546 practice XP    16 badges</text>
+<text x="25" y="232" font-size="18" >18 days    +1566 practice XP    16 badges</text>
 <text x="975" y="231" font-size="15" text-anchor="end" class="muted">Files / Added lines</text>
 <rect x="25" y="248" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="35" y="259" width="4" height="36" rx="2" fill="#ff7957"/>
@@ -2101,7 +2101,7 @@
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.766454;0.781316;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
-<text x="50" y="292" font-size="15" class="muted">143 files   /   7.089 lines</text>
+<text x="50" y="292" font-size="15" class="muted">145 files   /   7.176 lines</text>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.781316;1.000000" values="0;1;1"/>
 </g>
 <rect x="345" y="248" width="310" height="58" rx="9" fill="#18253a"/>

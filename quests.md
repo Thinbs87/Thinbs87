@@ -113,7 +113,7 @@
 
 
 <details>
-<summary>HTML · Shield · 6/10 · 1305 XP</summary>
+<summary>HTML · Shield · 6/10 · 1320 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Links, lists and images · evidence recorded
@@ -266,7 +266,7 @@
 
 
 <details>
-<summary>Git · Boots · 1/10 · 691 XP</summary>
+<summary>Git · Boots · 1/10 · 696 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First commit · evidence recorded
 - ○ 2 · Novice · 40 XP · History · pending
@@ -439,16 +439,16 @@
 
 | Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |
 |---|---:|---:|---:|---:|---:|
-| HTML | 375 | 350 | 580 | 0 | 1305 |
+| HTML | 375 | 350 | 595 | 0 | 1320 |
 | CSS | 375 | 350 | 185 | 0 | 910 |
 | Python | 250 | 0 | 58 | 0 | 308 |
 | JavaScript | 0 | 0 | 12 | 0 | 12 |
-| Git | 250 | 0 | 441 | 0 | 691 |
+| Git | 250 | 0 | 446 | 0 | 696 |
 | GitHub | 250 | 700 | 270 | 0 | 1220 |
 | Logic | 500 | 0 | 0 | 0 | 500 |
 | Accessibility | 0 | 0 | 0 | 10 | 10 |
 
-Skills: 4956 XP · General project credit: 700 XP · Badges: 875 XP · Total: 6531 XP
+Skills: 4976 XP · General project credit: 700 XP · Badges: 875 XP · Total: 6551 XP
 - DevQuest: 700 XP toward character only
 
 ## Courses
@@ -467,4 +467,4 @@ Skills: 4956 XP · General project credit: 700 XP · Badges: 875 XP · Total: 65
 
 ## Monthly change
 
-Practice XP vs previous month (partial month): -714
+Practice XP vs previous month (partial month): -694
