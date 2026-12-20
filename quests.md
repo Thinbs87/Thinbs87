@@ -1,6 +1,6 @@
 # DevQuest · Quest book
 
-2026-12-19 · UTC−3 · Thinbs87
+2026-12-20 · UTC−3 · Thinbs87
 
 ## Level requirements
 
@@ -27,7 +27,7 @@
 - ✓ LV 19 · 4,725 XP · Reach 9 combined skill levels
 - ✓ LV 20 · 5,225 XP · Publish an original project
 - ✓ LV 21 · 5,750 XP · Earn 7 badges
-- ○ LV 22 · 6,300 XP · Reach 11 combined skill levels
+- ✓ LV 22 · 6,300 XP · Reach 11 combined skill levels
 - ○ LV 23 · 6,875 XP · Reach 23 active days
 - ○ LV 24 · 7,475 XP · Earn 8 badges
 - ○ LV 25 · 8,100 XP · Reach 12 combined skill levels
@@ -113,14 +113,14 @@
 
 
 <details>
-<summary>HTML · Shield · 4/10 · 1045 XP</summary>
+<summary>HTML · Shield · 6/10 · 1305 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Links, lists and images · evidence recorded
 - ✓ 3 · Apprentice · 110 XP · Semantic layout · evidence recorded
 - ✓ 4 · Explorer · 220 XP · Tables and forms · evidence recorded
-- ○ 5 · Builder · 400 XP · Publish an original site · pending
-- ○ 6 · Developer · 700 XP · Multi-page navigation · pending
+- ✓ 5 · Builder · 400 XP · Publish an original site · evidence recorded
+- ✓ 6 · Developer · 700 XP · Multi-page navigation · evidence recorded
 - ○ 7 · Specialist · 1100 XP · Keyboard accessibility audit · pending
 - ○ 8 · Expert · 1700 XP · Metadata and SEO · pending
 - ○ 9 · Master · 2500 XP · Validate and optimize · pending
@@ -130,14 +130,14 @@
 
 
 <details>
-<summary>CSS · Cloak · 4/10 · 552 XP</summary>
+<summary>CSS · Cloak · 6/10 · 910 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Style a page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Color and typography · evidence recorded
 - ✓ 3 · Apprentice · 110 XP · Box model · evidence recorded
 - ✓ 4 · Explorer · 220 XP · Position and backgrounds · evidence recorded
-- ○ 5 · Builder · 400 XP · Publish an original design · pending
-- ○ 6 · Developer · 700 XP · Flex layout · evidence recorded
+- ✓ 5 · Builder · 400 XP · Publish an original design · evidence recorded
+- ✓ 6 · Developer · 700 XP · Flex layout · evidence recorded
 - ○ 7 · Specialist · 1100 XP · Grid layout · evidence recorded
 - ○ 8 · Expert · 1700 XP · Responsive layout · evidence recorded
 - ○ 9 · Master · 2500 XP · Reusable motion with reduced motion · pending
@@ -147,14 +147,14 @@
 
 
 <details>
-<summary>Python · Familiar · 6/10 · 1088 XP</summary>
+<summary>Python · Familiar · 4/10 · 308 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First program · evidence recorded
 - ✓ 2 · Novice · 40 XP · Variables and operators · evidence recorded
 - ✓ 3 · Apprentice · 110 XP · Conditionals · evidence recorded
 - ✓ 4 · Explorer · 220 XP · Loops · evidence recorded
-- ✓ 5 · Builder · 400 XP · Release a working tool · evidence recorded
-- ✓ 6 · Developer · 700 XP · Functions and collections · evidence recorded
+- ○ 5 · Builder · 400 XP · Release a working tool · pending
+- ○ 6 · Developer · 700 XP · Functions and collections · pending
 - ○ 7 · Specialist · 1100 XP · Files and exceptions · pending
 - ○ 8 · Expert · 1700 XP · API automation · pending
 - ○ 9 · Master · 2500 XP · Persistence and tests · pending
@@ -164,9 +164,9 @@
 
 
 <details>
-<summary>JavaScript · Sword · 0/10 · 7 XP</summary>
+<summary>JavaScript · Sword · 1/10 · 12 XP</summary>
 
-- ○ 1 · Initiate · 10 XP · First script · evidence recorded
+- ✓ 1 · Initiate · 10 XP · First script · evidence recorded
 - ○ 2 · Novice · 40 XP · Variables and operators · evidence recorded
 - ○ 3 · Apprentice · 110 XP · Loops and conditions · pending
 - ○ 4 · Explorer · 220 XP · DOM events · evidence recorded
@@ -266,7 +266,7 @@
 
 
 <details>
-<summary>Git · Boots · 1/10 · 666 XP</summary>
+<summary>Git · Boots · 1/10 · 691 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First commit · evidence recorded
 - ○ 2 · Novice · 40 XP · History · pending
@@ -283,7 +283,7 @@
 
 
 <details>
-<summary>GitHub · Beacon · 2/10 · 1205 XP</summary>
+<summary>GitHub · Beacon · 2/10 · 1220 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First public repository · evidence recorded
 - ✓ 2 · Novice · 40 XP · README · evidence recorded
@@ -435,6 +435,22 @@
 </details>
 
 
+## XP breakdown
+
+| Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |
+|---|---:|---:|---:|---:|---:|
+| HTML | 375 | 350 | 580 | 0 | 1305 |
+| CSS | 375 | 350 | 185 | 0 | 910 |
+| Python | 250 | 0 | 58 | 0 | 308 |
+| JavaScript | 0 | 0 | 12 | 0 | 12 |
+| Git | 250 | 0 | 441 | 0 | 691 |
+| GitHub | 250 | 700 | 270 | 0 | 1220 |
+| Logic | 500 | 0 | 0 | 0 | 500 |
+| Accessibility | 0 | 0 | 0 | 10 | 10 |
+
+Skills: 4956 XP · General project credit: 700 XP · Badges: 875 XP · Total: 6531 XP
+- DevQuest: 700 XP toward character only
+
 ## Courses
 
 - Lógica de Programação · — h · 500 XP
@@ -446,10 +462,9 @@
 
 ## Projects
 
-- Fabiana Matos · — · https://thinbs87.github.io/Fabiana-Matos/
-- Portfolio · — · 
-- DevQuest · published, original, docs, api, tests, interactive, multilingual · https://github.com/Thinbs87/DevQuest
+- Fabiana Matos · multilingual, original, published · https://thinbs87.github.io/Fabiana-Matos/
+- DevQuest · api, docs, interactive, multilingual, original, published, tests · https://github.com/Thinbs87/DevQuest
 
 ## Monthly change
 
-Practice XP vs previous month (partial month): -929
+Practice XP vs previous month (partial month): -714

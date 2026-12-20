@@ -12,20 +12,20 @@ Tier 1 of 1. Recorded maximum 1.
 </details>
 
 <details>
-<summary>First commit · Common · Foundations · 70 / 100</summary>
+<summary>First commit · Common · Foundations · 75 / 100</summary>
 
 Public commits · 1 / 100 / 500 / 1000 / 5000
 
-Tier 1 of 5. Recorded maximum 70.
+Tier 1 of 5. Recorded maximum 75.
 
 </details>
 
 <details>
-<summary>Going online · Uncommon · Foundations · 1 / 5</summary>
+<summary>Going online · Uncommon · Foundations · 2 / 5</summary>
 
 Projects published · 1 / 5 / 10 / 25
 
-Tier 1 of 4. Recorded maximum 1.
+Tier 1 of 4. Recorded maximum 2.
 
 </details>
 
@@ -39,38 +39,38 @@ Tier 2 of 4. Recorded maximum 6.
 </details>
 
 <details>
-<summary>Snake charmer · Rare · Skills · 6 / 8</summary>
+<summary>Snake charmer · Uncommon · Skills · 4 / 5</summary>
 
 Python level · 1 / 3 / 5 / 8 / 10
+
+Tier 2 of 5. Recorded maximum 4.
+
+</details>
+
+<details>
+<summary>First design · Rare · Skills · 6 / 8</summary>
+
+CSS level · 1 / 3 / 5 / 8 / 10
 
 Tier 3 of 5. Recorded maximum 6.
 
 </details>
 
 <details>
-<summary>First design · Uncommon · Skills · 4 / 5</summary>
-
-CSS level · 1 / 3 / 5 / 8 / 10
-
-Tier 2 of 5. Recorded maximum 4.
-
-</details>
-
-<details>
-<summary>It’s alive · Common · Skills · 0 / 1</summary>
+<summary>It’s alive · Common · Skills · 1 / 3</summary>
 
 JavaScript level · 1 / 3 / 5 / 8 / 10
 
-Tier 0 of 5. Recorded maximum 0.
+Tier 1 of 5. Recorded maximum 1.
 
 </details>
 
 <details>
-<summary>Page maker · Uncommon · Skills · 4 / 5</summary>
+<summary>Page maker · Rare · Skills · 6 / 8</summary>
 
 HTML level · 1 / 3 / 5 / 8 / 10
 
-Tier 2 of 5. Recorded maximum 4.
+Tier 3 of 5. Recorded maximum 6.
 
 </details>
 
@@ -102,29 +102,29 @@ Tier 1 of 5. Recorded maximum 2.
 </details>
 
 <details>
-<summary>Keyboard warrior · Common · Practice · 70 / 100</summary>
+<summary>Keyboard warrior · Common · Practice · 75 / 100</summary>
 
 Public commits · 100 / 500 / 1000 / 5000
 
-Tier 0 of 4. Recorded maximum 70.
+Tier 0 of 4. Recorded maximum 75.
 
 </details>
 
 <details>
-<summary>Code collector · Uncommon · Practice · 18123 / 50000</summary>
+<summary>Code collector · Uncommon · Practice · 15403 / 50000</summary>
 
 Text lines added · 10000 / 50000 / 100000 / 500000
 
-Tier 1 of 4. Recorded maximum 18123.
+Tier 1 of 4. Recorded maximum 15403.
 
 </details>
 
 <details>
-<summary>Repository keeper · Rare · Practice · 1 / 10</summary>
+<summary>Repository keeper · Rare · Practice · 2 / 10</summary>
 
 Projects marked published · 10
 
-Tier 0 of 1. Recorded maximum 1.
+Tier 0 of 1. Recorded maximum 2.
 
 </details>
 
@@ -138,11 +138,11 @@ Tier 0 of 1. Recorded maximum 4.
 </details>
 
 <details>
-<summary>Skill collector · Rare · Practice · 7 / 10</summary>
+<summary>Skill collector · Rare · Practice · 8 / 10</summary>
 
 Skills with a level · 10
 
-Tier 0 of 1. Recorded maximum 7.
+Tier 0 of 1. Recorded maximum 8.
 
 </details>
 
@@ -165,11 +165,11 @@ Tier 0 of 2. Recorded maximum 5.
 </details>
 
 <details>
-<summary>Discipline · Rare · Consistency · 17 / 100</summary>
+<summary>Discipline · Rare · Consistency · 18 / 100</summary>
 
 Total active days · 100 / 250 / 365
 
-Tier 0 of 3. Recorded maximum 17.
+Tier 0 of 3. Recorded maximum 18.
 
 </details>
 
@@ -264,11 +264,11 @@ Tier 0 of 1. Recorded maximum 0.
 </details>
 
 <details>
-<summary>Global developer · Uncommon · Delivery · Complete  × 1</summary>
+<summary>Global developer · Uncommon · Delivery · Complete  × 2</summary>
 
 Create a multilingual project · 1
 
-Tier 1 of 1. Recorded maximum 1.
+Tier 1 of 1. Recorded maximum 2.
 
 </details>
 
