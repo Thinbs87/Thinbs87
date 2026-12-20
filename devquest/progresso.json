@@ -77,13 +77,18 @@
         "HTML",
         "CSS"
       ],
-      "marcos": [],
+      "marcos": [
+        "published",
+        "original",
+        "multilingual"
+      ],
       "codigo": "https://github.com/Thinbs87/Fabiana-Matos",
       "descricao": [
         "Professional website in progress. I’m organizing the content and building the navigation and visual design.",
         "Site profissional em desenvolvimento. Trabalho na organização do conteúdo, na navegação e na identidade visual.",
         "Sitio profesional en desarrollo. Trabajo en el contenido, la navegación y la identidad visual."
-      ]
+      ],
+      "navegacao_verificada": true
     },
     {
       "nome": "Portfolio",
@@ -115,6 +120,9 @@
         "I designed this GitHub learning tracker and used AI to implement the automation and SVG panels.",
         "Defini as regras deste painel de estudos e usei IA na implementação da automação e das imagens SVG.",
         "Definí las reglas de este panel de aprendizaje y usé IA para implementar la automatización y las imágenes SVG."
+      ],
+      "tecnologias_praticadas": [
+        "GitHub"
       ]
     }
   ],
@@ -146,5 +154,6 @@
     "I’m moving into software development in São Paulo, Brazil. I build websites with HTML and CSS and study Python.",
     "Estou em transição para desenvolvimento de software em São Paulo. Construo sites em HTML e CSS e estudo Python.",
     "Estoy en transición al desarrollo de software en São Paulo, Brasil. Creo sitios con HTML y CSS y estudio Python."
-  ]
+  ],
+  "revisao_pontuacao": 1
 }

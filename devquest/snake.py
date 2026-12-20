@@ -1,3 +1,4 @@
+import scoring
 import os, json, re, time, subprocess, tempfile, sys
 
 from urllib.request import Request, urlopen
@@ -64,13 +65,18 @@ def pages(path):
 
 
 
+published_repos = set()
+
 def collect(ignore, observe, hour):
+    published_repos.clear()
 
     for repo in pages(f'users/{user}/repos?type=owner'):
 
         if repo['private'] or repo['fork'] or repo['name'].lower() in ignore: continue
 
         name = repo['full_name']
+        if repo.get('has_pages'):
+            published_repos.add(repo['name'].lower())
 
         commits = {}
 
@@ -102,42 +108,8 @@ def collect(ignore, observe, hour):
 
                             f'https://github.com/{name}.git',folder],check=True)
 
-            seen=set()
-
-            for sha,date in commits.items():
-
-                activity[date]+=1
-
-                stats=subprocess.check_output(['git','diff-tree','--root','--no-commit-id','-r',
-
-                    '--no-renames','--numstat','-z',sha,'--'],cwd=folder)
-
-                for row in stats.split(b'\0'):
-
-                    if not row: continue
-
-                    add,remove,path=row.split(b'\t',2)
-
-                    if add==b'-' or int(add)+int(remove)==0: continue
-
-                    path=path.decode('utf8','replace')
-
-                    if re.search(r'(^|/)(node_modules|dist|build|vendor|venv|[.]venv|coverage|target|__pycache__|[.]next|out)/|[.]min[.]|(-lock[.]json|[.]lock|[.]map|[.]generated[.]\w+)$',path,re.I): continue
-
-                    if path.lower()=='readme.md':observe(folder,path,name)
-                    if name.lower()==f'{user}/{user}'.lower() and (path.startswith(('devquest/','.github/workflows/')) or path.startswith('README')): continue
-
-                    if path not in seen:
-
-                        seen.add(path)
-
-                        observe(folder,path,name)
-
-                    removed[date]+=int(remove)
-
-                    ext=Path(path).suffix[1:].lower() or 'sem ext.'
-
-                    days[date].append((ext,(name,path),int(add)))
+            activity.update(commits.values())
+            scoring.collect_history(folder, name, user, commits, observe, days, removed)
 
     if not activity: print('No eligible public commits yet.')
 

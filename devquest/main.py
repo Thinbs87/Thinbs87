@@ -5,6 +5,7 @@ from collections import Counter,defaultdict
 from html import escape
 from datetime import timedelta
 import snake as s
+from scoring import python_proof, scored_projects
 from art import tile,stages,inks
 from snake import today, first, activity, days, user
 
@@ -26,7 +27,6 @@ for t,ids in cfg['missoes_comprovadas'].items():
 signals={
 'HTML':[r'<html\b|<!doctype html',r'<a\b.+<img\b.+<[uo]l\b',r'<main\b.+</main>',r'<form\b.+<input\b.+</form>'],
 'CSS':[r'\{[^}]*:',r'color\s*:.+font-',r'(margin|padding)\s*:',r'position\s*:.+background',None,r'display\s*:\s*flex',r'display\s*:\s*grid',r'@media\s*[^(]*\('],
-'Python':[r'\b(print|input)\(',r'\w+\s*=[^=]',r'\bif [^\n]+:',r'\b(for|while) [^\n]+:',None,r'def [^\n]+\(|\bdef\s+\w+',r'open\([^\n]+\)'],
 'JavaScript':[r'console\.|document\.',r'\b(const|let|var) ',r'\b(for|while) .+if\b',r'addeventlistener\(',None,r'(function|=>).+\[',r'fetch\(',r'await .+catch'],
 'Java':[r'class ',r'\bint ',r'\bif\s*\(',r'void '],
 'SQL':[r'select ',r'where ',r'group by',r'join '],
@@ -44,7 +44,10 @@ def inspect(folder,path,name):
     obj='HEAD:'+path
     size=subprocess.run(['git','cat-file','-s',obj],cwd=folder,capture_output=True)
     if size.returncode or int(size.stdout)>350000: return
-    body=subprocess.run(['git','cat-file','blob',obj],cwd=folder,capture_output=True).stdout.decode('utf8','ignore').lower()
+    body=subprocess.run(['git','cat-file','blob',obj],cwd=folder,capture_output=True).stdout.decode('utf8','ignore')
+    if ext=='py':
+        proof['Python'].update(python_proof(body))
+    body=body.lower()
     for t in [exts[ext]]+({'html':['Accessibility'],'js':['Node.js','React','Testing'],'jsx':['React'],'tsx':['React'],'py':['Testing']}.get(ext,[])):
         for i,p in enumerate(signals.get(t,[]),1):
             if not p:continue
@@ -53,8 +56,6 @@ def inspect(folder,path,name):
             for part in parts_rx:
                 if re.search(part.replace('.+', '.{1,3000}'),body,re.I|re.S): found[t,i].add(part)
             if set(parts_rx)<=found[t,i]:
-                if t=='Python' and i==6 and not re.search(r'\[|\{|list\(',body):continue
-                if t=='Python' and i==7 and 'except' not in body:continue
                 proof[t].add(i)
 found=defaultdict(set)
 hours=Counter()
@@ -63,6 +64,13 @@ out=Path('demo' if sample else 'public')
 out.mkdir(exist_ok=True)
 statefile=out/'record.json'
 old=json.loads(statefile.read_text()) if statefile.exists() and not sample else {}
+revision=cfg.get('revisao_pontuacao',0)
+if not isinstance(revision,int) or revision<old.get('revision',0):
+    raise ValueError('revisao_pontuacao deve ser um inteiro e não pode diminuir')
+# The previous output commit stays in Git. Rebuild once, then resume high-water marks.
+if revision>old.get('revision',0):
+    print('Recalculating from eligible history, revision', revision)
+    old={}
 if sample:
     has_readme=True
     s.demo()
@@ -80,7 +88,7 @@ if activity:
     if has_readme:proof['GitHub'].add(2)
 for t,ids in old.get('proof',{}).items(): proof[t].update(ids)
 courses=cfg['cursos_concluidos']
-projects=cfg['projetos']
+projects=list(scored_projects(cfg['projetos'], user, set() if sample else s.published_repos))
 events=cfg['eventos']
 bonus=dict(exercise=10,challenge=30,certificate=1500,semester=2000,degree=10000,pr=100,external=500,
            mini=150,published=500,docs=150,responsive=200,api=300,database=400,fullstack=1000,
@@ -89,26 +97,36 @@ bonus=dict(exercise=10,challenge=30,certificate=1500,semester=2000,degree=10000,
            bug=0,refactor=0,automation=0,independent=0)
 flags=Counter()
 xp=Counter()
-def credit(points,tech):
+general_projects=Counter()
+def credit(points,tech,project=None):
     for i,t in enumerate(tech or ['Logic']):
         assert t in trails,t
-        xp[t]+=points//len(tech or ['Logic'])+int(i<points%len(tech or ['Logic']))
+        share=points//len(tech or ['Logic'])+int(i<points%len(tech or ['Logic']))
+        if project is not None and t not in project['praticadas']:
+            general_projects[project['nome']]+=share
+        else:
+            xp[t]+=share
 for title,pts,tech,h,url in courses: credit(pts,tech)
+course_xp=xp.copy()
 for p in projects:
     marks=set(p['marcos'])
     if 'published' in marks: assert p['url']
     for mark in marks:
-        credit(bonus[mark],p['tecnologias'])
+        credit(bonus[mark],p['tecnologias'],p)
         flags[mark]+=1
     if {'published','original'}<=marks:
         flags['launch']+=1
-        for t in p['tecnologias']:
+        if 'HTML' in p['praticadas'] and p.get('navegacao_verificada') is True:
+            proof['HTML'].add(6)
+        for t in p['praticadas']:
             if t in ('HTML','CSS','Python','JavaScript'):proof[t].add(5)
         if {'docs','tests','maintained','users'}<=marks: flags['capstone']+=1
         if {'responsive','interactive'}<=marks:flags['web']+=1
+project_xp=xp-course_xp
 for mark,tech,count in events:
     flags[mark]+=count
     credit(bonus[mark]*count,tech)
+before_practice=xp.copy()
 seen=set()
 paths=defaultdict(set)
 repos=defaultdict(set)
@@ -143,12 +161,14 @@ for d in sorted(activity):
     for t,n in counts.items():
         xp[t]+=(min(50,n//10)+3*min(new[t],10))*mult//100
     daily[d]=xp.total()-before
+practice_xp=xp-before_practice
 prev=None
 for w in sorted(weeks):
     weekly=weekly+1 if prev and (w-prev).days==7 else 1
     maxweek=max(weekly,maxweek)
     prev=w
-for t,ids in proof.items():
+for t in trails:
+    ids=proof[t]
     if ids and not xp[t] and t in ['Testing','React','Accessibility','Node.js']:xp[t]=10
     xp[t]+=sum(15*i for i in set(cfg['missoes_comprovadas'].get(t,[])))
 for t,value in old.get('xp',{}).items():xp[t]=max(xp[t],value)
@@ -191,7 +211,7 @@ for key,name in [('bug','Bug slayer'),('refactor','Clean code'),('independent','
     badge(name,flags[key],(1,),6)
 badge('Welcome back',sum((b-a).days>=30 for a,b in zip(sorted(activity),sorted(activity)[1:])),(1,),6)
 unlocked=[b for b in badges if b[3]]
-points=xp.total()+sum([25,50,100,250,500,1000,125][b[4]] for b in unlocked)
+points=xp.total()+general_projects.total()+sum([25,50,100,250,500,1000,125][b[4]] for b in unlocked)
 titles=['Novice / Hello World','Apprentice / Code Apprentice','Explorer / Bug Hunter','Adventurer / Code Builder','Warrior / Problem Solver','Expert / System Creator','Master / Code Architect','Grandmaster / System Master','Legendary / Code Legend','Mythic / Digital Creator','Immortal / The Compiler']
 gates=[(len(courses)>0 and bool(activity),'Complete a course and publish a repository'),(flags['launch'],'Publish an original project'),(flags['web'],'Ship a responsive interactive project'),(flags['api'],'Use an API in a project'),(flags['database'],'Build with a database'),(flags['fullstack'],'Release a full-stack app'),(flags['team'],'Ship a team project'),(prs,'Get an external contribution merged'),(any({'users','maintained'}<=set(p['marcos']) for p in projects),'Maintain an app for real users'),(flags['capstone'],'Maintain a tested, documented public app with users')]
 def need(n):return 25*(n-1)*(n+2)//2
@@ -206,7 +226,7 @@ rank=(level-1)//10 if level<100 else 10
 goal=gate(level+1) if level<100 else (True,'All quests complete')
 fresh=[b[0] for b in unlocked if not old.get('badges',{}).get(b[0])]
 latest=(fresh[-1] if fresh else old.get('latest','—'))
-state=dict(level=level,xp=dict(xp),proof={t:sorted(v) for t,v in proof.items()},latest=latest,badges={b[0]:b[1] for b in badges})
+state=dict(revision=revision,general_projects=dict(general_projects),level=level,xp=dict(xp),proof={t:sorted(v) for t,v in proof.items()},latest=latest,badges={b[0]:b[1] for b in badges})
 statefile.write_text(json.dumps(state,sort_keys=True,indent=2))
 # Drawing primitives and original pixel character
 ink='#f3f6ff'
@@ -520,6 +540,15 @@ for t in trails:
     for i,q in enumerate(trails[t],1):
         report.append(f'- {"✓" if levels[t]>=i else "○"} {i} · {names[i]} · {steps[i]} XP · {q} · '+('evidence recorded' if i in proof[t] else 'pending'))
     report+=['','</details>','']
+report+=['','## XP breakdown','','| Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |',
+         '|---|---:|---:|---:|---:|---:|']
+for t in trails:
+    if xp[t]:
+        other=xp[t]-course_xp[t]-project_xp[t]-practice_xp[t]
+        report.append(f'| {t} | {course_xp[t]} | {project_xp[t]} | {practice_xp[t]} | {other} | {xp[t]} |')
+report+=['',f'Skills: {xp.total()} XP · General project credit: {general_projects.total()} XP · Badges: {points-xp.total()-general_projects.total()} XP · Total: {points} XP']
+for name,amount in general_projects.items():
+    report.append(f'- {name}: {amount} XP toward character only')
 report+=['','## Courses','']
 for title,pts,tech,h,url in courses:
     report.append('- '+(f'[{title}]({url})' if url else title)+f' · {h or "—"} h · {pts} XP')

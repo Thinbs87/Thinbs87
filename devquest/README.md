@@ -26,6 +26,10 @@ Abra `demo/hero.svg`, `demo/tree.svg` e `demo/armory.svg` no navegador. Os commi
 
 A publicação usa o GITHUB_TOKEN do próprio Actions e pede contents: write. Revise qualquer código recebido antes de executar. Não execute código de terceiros com credenciais de escrita. O fluxo não usa pull_request_target, não publica em pull requests e não faz push forçado. O agendamento diário está em UTC. O horário pode variar. Repositórios privados, de organizações e forks ficam de fora.
 
+## O que é automático
+
+A rotina diária percorre os commits públicos, acompanha renomeações reconhecidas pelo Git e gera novamente os SVGs. Consulte a seção XP breakdown de output/quests.md para conferir cada parcela. Em projetos cadastrados, o DevQuest pode confirmar a publicação em GitHub Pages. Registre autoria, cursos e participação em progresso.json. O [guia de pontuação](GUIA.md) explica tecnologias_praticadas, navegacao_verificada e a revisão opcional de créditos antigos.
+
 ## O que abrir
 
 | Arquivo | Pergunta respondida |
