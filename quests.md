@@ -23,10 +23,10 @@
 - ✓ LV 15 · 2,975 XP · Earn 5 badges
 - ✓ LV 16 · 3,375 XP · Reach 8 combined skill levels
 - ✓ LV 17 · 3,800 XP · Reach 17 active days
-- ○ LV 18 · 4,250 XP · Earn 6 badges
-- ○ LV 19 · 4,725 XP · Reach 9 combined skill levels
-- ○ LV 20 · 5,225 XP · Publish an original project
-- ○ LV 21 · 5,750 XP · Earn 7 badges
+- ✓ LV 18 · 4,250 XP · Earn 6 badges
+- ✓ LV 19 · 4,725 XP · Reach 9 combined skill levels
+- ✓ LV 20 · 5,225 XP · Publish an original project
+- ✓ LV 21 · 5,750 XP · Earn 7 badges
 - ○ LV 22 · 6,300 XP · Reach 11 combined skill levels
 - ○ LV 23 · 6,875 XP · Reach 23 active days
 - ○ LV 24 · 7,475 XP · Earn 8 badges
@@ -147,14 +147,14 @@
 
 
 <details>
-<summary>Python · Familiar · 4/10 · 388 XP</summary>
+<summary>Python · Familiar · 6/10 · 1088 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First program · evidence recorded
 - ✓ 2 · Novice · 40 XP · Variables and operators · evidence recorded
 - ✓ 3 · Apprentice · 110 XP · Conditionals · evidence recorded
 - ✓ 4 · Explorer · 220 XP · Loops · evidence recorded
-- ○ 5 · Builder · 400 XP · Release a working tool · pending
-- ○ 6 · Developer · 700 XP · Functions and collections · evidence recorded
+- ✓ 5 · Builder · 400 XP · Release a working tool · evidence recorded
+- ✓ 6 · Developer · 700 XP · Functions and collections · evidence recorded
 - ○ 7 · Specialist · 1100 XP · Files and exceptions · pending
 - ○ 8 · Expert · 1700 XP · API automation · pending
 - ○ 9 · Master · 2500 XP · Persistence and tests · pending
@@ -283,7 +283,7 @@
 
 
 <details>
-<summary>GitHub · Beacon · 2/10 · 505 XP</summary>
+<summary>GitHub · Beacon · 2/10 · 1205 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First public repository · evidence recorded
 - ✓ 2 · Novice · 40 XP · README · evidence recorded
@@ -448,7 +448,7 @@
 
 - Fabiana Matos · — · https://thinbs87.github.io/Fabiana-Matos/
 - Portfolio · — · 
-- DevQuest · — · https://github.com/Thinbs87/Thinbs87/tree/main/devquest
+- DevQuest · published, original, docs, api, tests, interactive, multilingual · https://github.com/Thinbs87/DevQuest
 
 ## Monthly change
 

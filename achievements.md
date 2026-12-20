@@ -12,20 +12,20 @@ Tier 1 of 1. Recorded maximum 1.
 </details>
 
 <details>
-<summary>First commit · Common · Foundations · 67 / 100</summary>
+<summary>First commit · Common · Foundations · 70 / 100</summary>
 
 Public commits · 1 / 100 / 500 / 1000 / 5000
 
-Tier 1 of 5. Recorded maximum 67.
+Tier 1 of 5. Recorded maximum 70.
 
 </details>
 
 <details>
-<summary>Going online · Uncommon · Foundations · 0 / 1</summary>
+<summary>Going online · Uncommon · Foundations · 1 / 5</summary>
 
 Projects published · 1 / 5 / 10 / 25
 
-Tier 0 of 4. Recorded maximum 0.
+Tier 1 of 4. Recorded maximum 1.
 
 </details>
 
@@ -39,11 +39,11 @@ Tier 2 of 4. Recorded maximum 6.
 </details>
 
 <details>
-<summary>Snake charmer · Uncommon · Skills · 4 / 5</summary>
+<summary>Snake charmer · Rare · Skills · 6 / 8</summary>
 
 Python level · 1 / 3 / 5 / 8 / 10
 
-Tier 2 of 5. Recorded maximum 4.
+Tier 3 of 5. Recorded maximum 6.
 
 </details>
 
@@ -102,11 +102,11 @@ Tier 1 of 5. Recorded maximum 2.
 </details>
 
 <details>
-<summary>Keyboard warrior · Common · Practice · 67 / 100</summary>
+<summary>Keyboard warrior · Common · Practice · 70 / 100</summary>
 
 Public commits · 100 / 500 / 1000 / 5000
 
-Tier 0 of 4. Recorded maximum 67.
+Tier 0 of 4. Recorded maximum 70.
 
 </details>
 
@@ -120,11 +120,11 @@ Tier 1 of 4. Recorded maximum 18123.
 </details>
 
 <details>
-<summary>Repository keeper · Rare · Practice · 0 / 10</summary>
+<summary>Repository keeper · Rare · Practice · 1 / 10</summary>
 
 Projects marked published · 10
 
-Tier 0 of 1. Recorded maximum 0.
+Tier 0 of 1. Recorded maximum 1.
 
 </details>
 
@@ -210,11 +210,11 @@ Tier 0 of 1. Recorded maximum 0.
 </details>
 
 <details>
-<summary>Storyteller · Common · Learning · 0 / 1</summary>
+<summary>Storyteller · Common · Learning · Complete  × 1</summary>
 
 Document a project · 1
 
-Tier 0 of 1. Recorded maximum 0.
+Tier 1 of 1. Recorded maximum 1.
 
 </details>
 
@@ -246,11 +246,11 @@ Tier 0 of 1. Recorded maximum 0.
 </details>
 
 <details>
-<summary>Quality guardian · Uncommon · Delivery · 0 / 1</summary>
+<summary>Quality guardian · Uncommon · Delivery · Complete  × 1</summary>
 
 Publish tests for a project · 1
 
-Tier 0 of 1. Recorded maximum 0.
+Tier 1 of 1. Recorded maximum 1.
 
 </details>
 
@@ -264,20 +264,20 @@ Tier 0 of 1. Recorded maximum 0.
 </details>
 
 <details>
-<summary>Global developer · Uncommon · Delivery · 0 / 1</summary>
+<summary>Global developer · Uncommon · Delivery · Complete  × 1</summary>
 
 Create a multilingual project · 1
 
-Tier 0 of 1. Recorded maximum 0.
+Tier 1 of 1. Recorded maximum 1.
 
 </details>
 
 <details>
-<summary>Connected · Uncommon · Delivery · 0 / 1</summary>
+<summary>Connected · Uncommon · Delivery · Complete  × 1</summary>
 
 Use an API · 1
 
-Tier 0 of 1. Recorded maximum 0.
+Tier 1 of 1. Recorded maximum 1.
 
 </details>
 
@@ -435,11 +435,11 @@ Tier 0 of 1. Recorded maximum 0.
 </details>
 
 <details>
-<summary>??? · Secret · Secrets · Secret</summary>
+<summary>Automator · Secret · Secrets · Complete  × 1</summary>
 
-Spoiler — Automator · Automate a manual task · 1
+Automate a manual task · 1
 
-Tier 0 of 1. Recorded maximum 0.
+Tier 1 of 1. Recorded maximum 1.
 
 </details>
 
