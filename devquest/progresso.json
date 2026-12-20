@@ -97,12 +97,20 @@
     },
     {
       "nome": "DevQuest",
-      "url": "https://github.com/Thinbs87/Thinbs87/tree/main/devquest",
+      "url": "https://github.com/Thinbs87/DevQuest",
       "tecnologias": [
         "Python",
         "GitHub"
       ],
-      "marcos": [],
+      "marcos": [
+        "published",
+        "original",
+        "docs",
+        "api",
+        "tests",
+        "interactive",
+        "multilingual"
+      ],
       "descricao": [
         "I designed this GitHub learning tracker and used AI to implement the automation and SVG panels.",
         "Defini as regras deste painel de estudos e usei IA na implementação da automação e das imagens SVG.",
@@ -111,8 +119,19 @@
     }
   ],
   "missoes_comprovadas": {},
-  "eventos": [],
-  "ignorar_repos": [],
+  "eventos": [
+    [
+      "automation",
+      [
+        "Python",
+        "GitHub"
+      ],
+      1
+    ]
+  ],
+  "ignorar_repos": [
+    "DevQuest"
+  ],
   "linkedin": "https://www.linkedin.com/in/thiagonbs/",
   "cronologia": [
     "Lógica de Programação",
