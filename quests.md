@@ -1,6 +1,6 @@
 # DevQuest · Quest book
 
-2026-12-20 · UTC−3 · Thinbs87
+2026-12-21 · UTC−3 · Thinbs87
 
 ## Level requirements
 
