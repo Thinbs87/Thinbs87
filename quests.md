@@ -1,6 +1,6 @@
 # DevQuest · Quest book
 
-2026-12-21 · UTC−3 · Thinbs87
+2026-12-22 · UTC−3 · Thinbs87
 
 ## Level requirements
 
@@ -113,7 +113,7 @@
 
 
 <details>
-<summary>HTML · Shield · 6/10 · 1320 XP</summary>
+<summary>HTML · Shield · 6/10 · 1326 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Links, lists and images · evidence recorded
@@ -130,7 +130,7 @@
 
 
 <details>
-<summary>CSS · Cloak · 6/10 · 910 XP</summary>
+<summary>CSS · Cloak · 6/10 · 922 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Style a page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Color and typography · evidence recorded
@@ -266,7 +266,7 @@
 
 
 <details>
-<summary>Git · Boots · 1/10 · 696 XP</summary>
+<summary>Git · Boots · 1/10 · 717 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First commit · evidence recorded
 - ○ 2 · Novice · 40 XP · History · pending
@@ -283,7 +283,7 @@
 
 
 <details>
-<summary>GitHub · Beacon · 2/10 · 1220 XP</summary>
+<summary>GitHub · Beacon · 2/10 · 1235 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First public repository · evidence recorded
 - ✓ 2 · Novice · 40 XP · README · evidence recorded
@@ -439,16 +439,16 @@
 
 | Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |
 |---|---:|---:|---:|---:|---:|
-| HTML | 375 | 350 | 595 | 0 | 1320 |
-| CSS | 375 | 350 | 185 | 0 | 910 |
+| HTML | 375 | 350 | 601 | 0 | 1326 |
+| CSS | 375 | 350 | 197 | 0 | 922 |
 | Python | 250 | 0 | 58 | 0 | 308 |
 | JavaScript | 0 | 0 | 12 | 0 | 12 |
-| Git | 250 | 0 | 446 | 0 | 696 |
-| GitHub | 250 | 700 | 270 | 0 | 1220 |
+| Git | 250 | 0 | 467 | 0 | 717 |
+| GitHub | 250 | 700 | 285 | 0 | 1235 |
 | Logic | 500 | 0 | 0 | 0 | 500 |
 | Accessibility | 0 | 0 | 0 | 10 | 10 |
 
-Skills: 4976 XP · General project credit: 700 XP · Badges: 875 XP · Total: 6551 XP
+Skills: 5030 XP · General project credit: 700 XP · Badges: 875 XP · Total: 6605 XP
 - DevQuest: 700 XP toward character only
 
 ## Courses
@@ -467,4 +467,4 @@ Skills: 4976 XP · General project credit: 700 XP · Badges: 875 XP · Total: 65
 
 ## Monthly change
 
-Practice XP vs previous month (partial month): -694
+Practice XP vs previous month (partial month): -640
