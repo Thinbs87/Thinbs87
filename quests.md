@@ -1,6 +1,6 @@
 # DevQuest · Quest book
 
-2026-12-23 · UTC−3 · Thinbs87
+2026-12-24 · UTC−3 · Thinbs87
 
 ## Level requirements
 
@@ -113,7 +113,7 @@
 
 
 <details>
-<summary>HTML · Shield · 6/10 · 1343 XP</summary>
+<summary>HTML · Shield · 6/10 · 1344 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Links, lists and images · evidence recorded
@@ -266,7 +266,7 @@
 
 
 <details>
-<summary>Git · Boots · 1/10 · 753 XP</summary>
+<summary>Git · Boots · 1/10 · 783 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First commit · evidence recorded
 - ○ 2 · Novice · 40 XP · History · pending
@@ -283,7 +283,7 @@
 
 
 <details>
-<summary>GitHub · Beacon · 2/10 · 1250 XP</summary>
+<summary>GitHub · Beacon · 2/10 · 1280 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First public repository · evidence recorded
 - ✓ 2 · Novice · 40 XP · README · evidence recorded
@@ -439,16 +439,16 @@
 
 | Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |
 |---|---:|---:|---:|---:|---:|
-| HTML | 375 | 350 | 618 | 0 | 1343 |
+| HTML | 375 | 350 | 619 | 0 | 1344 |
 | CSS | 375 | 350 | 210 | 0 | 935 |
 | Python | 250 | 0 | 58 | 0 | 308 |
 | JavaScript | 0 | 0 | 12 | 0 | 12 |
-| Git | 250 | 0 | 503 | 0 | 753 |
-| GitHub | 250 | 700 | 300 | 0 | 1250 |
+| Git | 250 | 0 | 533 | 0 | 783 |
+| GitHub | 250 | 700 | 330 | 0 | 1280 |
 | Logic | 500 | 0 | 0 | 0 | 500 |
 | Accessibility | 0 | 0 | 0 | 10 | 10 |
 
-Skills: 5111 XP · General project credit: 700 XP · Badges: 875 XP · Total: 6686 XP
+Skills: 5172 XP · General project credit: 700 XP · Badges: 875 XP · Total: 6747 XP
 - DevQuest: 700 XP toward character only
 
 ## Courses
@@ -467,4 +467,4 @@ Skills: 5111 XP · General project credit: 700 XP · Badges: 875 XP · Total: 66
 
 ## Monthly change
 
-Practice XP vs previous month (partial month): -559
+Practice XP vs previous month (partial month): -498
