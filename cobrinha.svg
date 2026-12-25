@@ -3,7 +3,7 @@
 <style>text{font-family:Arial,sans-serif;fill:#eef4ff;font-weight:600}.muted{fill:#adbed5;font-weight:400}</style>
 <rect x="0" y="0" width="1000" height="542" rx="18" fill="#0d1422"/>
 <text x="25" y="34" font-size="21" >@Thinbs87   /   Public commits</text>
-<text x="976" y="33" font-size="16" text-anchor="end" class="muted">25/12/2025  —  24/12/2026</text>
+<text x="976" y="33" font-size="16" text-anchor="end" class="muted">26/12/2025  —  25/12/2026</text>
 <text x="61" y="63" font-size="12" class="muted">JAN</text>
 <text x="133" y="63" font-size="12" class="muted">FEB</text>
 <text x="205" y="63" font-size="12" class="muted">MAR</text>
@@ -36,7 +36,7 @@
 <rect x="24" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.014862;0.023355;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="25" y="147" width="14" height="14" rx="4" fill="#223049"/>
+<rect x="25" y="147" width="14" height="14" rx="4" fill="#141e30"/>
 <g opacity="0">
 <rect x="24" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.016985;0.025478;1.000000" values="0;1;0;0"/>
@@ -2026,7 +2026,7 @@
 </g>
 <rect x="961" y="147" width="14" height="14" rx="4" fill="#223049"/>
 <g>
-<rect x="961" y="147" width="14" height="14" rx="4" fill="#177353"/>
+<rect x="961" y="147" width="14" height="14" rx="4" fill="#91f9b7"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
@@ -2037,7 +2037,7 @@
 <rect x="960" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;0.804671;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="961" y="165" width="14" height="14" rx="4" fill="#141e30"/>
+<rect x="961" y="165" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="960" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.791932;0.804671;1.000000" values="0;1;0;0"/>
@@ -2055,7 +2055,7 @@
 <circle cx="4" cy="6" r="1.8" fill="#281448"/>
 <circle cx="10" cy="6" r="1.8" fill="#281448"/>
 </g></g>
-<text x="25" y="232" font-size="18" >22 days    +1762 practice XP    16 badges</text>
+<text x="25" y="232" font-size="18" >22 days    +1816 practice XP    16 badges</text>
 <text x="975" y="231" font-size="15" text-anchor="end" class="muted">Files / Added lines</text>
 <rect x="25" y="248" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="35" y="259" width="4" height="36" rx="2" fill="#ff7957"/>
@@ -2149,7 +2149,7 @@
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.787686;0.789809;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
-<text x="50" y="292" font-size="15" class="muted">149 files   /   7.310 lines</text>
+<text x="50" y="292" font-size="15" class="muted">150 files   /   7.349 lines</text>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;1.000000" values="0;1;1"/>
 </g>
 <rect x="345" y="248" width="310" height="58" rx="9" fill="#18253a"/>
@@ -2229,9 +2229,13 @@
 <text x="50" y="360" font-size="15" class="muted">15 files   /   1.541 lines</text>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.783439;0.785563;1.000000" values="0;1;0;0"/>
 </g>
-<g opacity="1">
+<g opacity="0">
 <text x="50" y="360" font-size="15" class="muted">18 files   /   1.585 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.785563;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.785563;0.789809;1.000000" values="0;1;0;0"/>
+</g>
+<g opacity="1">
+<text x="50" y="360" font-size="15" class="muted">21 files   /   1.750 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;1.000000" values="0;1;1"/>
 </g>
 <rect x="345" y="316" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="355" y="327" width="4" height="36" rx="2" fill="#c1cce2"/>
