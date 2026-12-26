@@ -3,7 +3,7 @@
 <style>text{font-family:Arial,sans-serif;fill:#eef4ff;font-weight:600}.muted{fill:#adbed5;font-weight:400}</style>
 <rect x="0" y="0" width="1000" height="542" rx="18" fill="#0d1422"/>
 <text x="25" y="34" font-size="21" >@Thinbs87   /   Public commits</text>
-<text x="976" y="33" font-size="16" text-anchor="end" class="muted">26/12/2025  —  25/12/2026</text>
+<text x="976" y="33" font-size="16" text-anchor="end" class="muted">27/12/2025  —  26/12/2026</text>
 <text x="61" y="63" font-size="12" class="muted">JAN</text>
 <text x="133" y="63" font-size="12" class="muted">FEB</text>
 <text x="205" y="63" font-size="12" class="muted">MAR</text>
@@ -41,7 +41,7 @@
 <rect x="24" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.016985;0.025478;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="25" y="165" width="14" height="14" rx="4" fill="#223049"/>
+<rect x="25" y="165" width="14" height="14" rx="4" fill="#141e30"/>
 <g opacity="0">
 <rect x="24" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.019108;0.027601;1.000000" values="0;1;0;0"/>
@@ -2042,7 +2042,7 @@
 <rect x="960" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.791932;0.804671;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="961" y="183" width="14" height="14" rx="4" fill="#141e30"/>
+<rect x="961" y="183" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="960" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.794055;0.804671;1.000000" values="0;1;0;0"/>
