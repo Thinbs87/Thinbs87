@@ -3,45 +3,45 @@
 <style>text{font-family:Arial,sans-serif;fill:#eef4ff;font-weight:600}.muted{fill:#adbed5;font-weight:400}</style>
 <rect x="0" y="0" width="1000" height="542" rx="18" fill="#0d1422"/>
 <text x="25" y="34" font-size="21" >@Thinbs87   /   Public commits</text>
-<text x="976" y="33" font-size="16" text-anchor="end" class="muted">27/12/2025  —  26/12/2026</text>
-<text x="61" y="63" font-size="12" class="muted">JAN</text>
-<text x="133" y="63" font-size="12" class="muted">FEB</text>
-<text x="205" y="63" font-size="12" class="muted">MAR</text>
-<text x="295" y="63" font-size="12" class="muted">APR</text>
-<text x="367" y="63" font-size="12" class="muted">MAY</text>
-<text x="457" y="63" font-size="12" class="muted">JUN</text>
-<text x="529" y="63" font-size="12" class="muted">JUL</text>
-<text x="601" y="63" font-size="12" class="muted">AUG</text>
-<text x="691" y="63" font-size="12" class="muted">SEP</text>
-<text x="763" y="63" font-size="12" class="muted">OCT</text>
-<text x="835" y="63" font-size="12" class="muted">NOV</text>
-<text x="925" y="63" font-size="12" class="muted">DEC</text>
-<rect x="25" y="75" width="14" height="14" rx="4" fill="#141e30"/>
+<text x="976" y="33" font-size="16" text-anchor="end" class="muted">28/12/2025  —  27/12/2026</text>
+<text x="43" y="63" font-size="12" class="muted">JAN</text>
+<text x="115" y="63" font-size="12" class="muted">FEB</text>
+<text x="187" y="63" font-size="12" class="muted">MAR</text>
+<text x="277" y="63" font-size="12" class="muted">APR</text>
+<text x="349" y="63" font-size="12" class="muted">MAY</text>
+<text x="439" y="63" font-size="12" class="muted">JUN</text>
+<text x="511" y="63" font-size="12" class="muted">JUL</text>
+<text x="583" y="63" font-size="12" class="muted">AUG</text>
+<text x="673" y="63" font-size="12" class="muted">SEP</text>
+<text x="745" y="63" font-size="12" class="muted">OCT</text>
+<text x="817" y="63" font-size="12" class="muted">NOV</text>
+<text x="907" y="63" font-size="12" class="muted">DEC</text>
+<rect x="25" y="75" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="24" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.008493;0.016985;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="25" y="93" width="14" height="14" rx="4" fill="#141e30"/>
+<rect x="25" y="93" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="24" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.010616;0.019108;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="25" y="111" width="14" height="14" rx="4" fill="#141e30"/>
+<rect x="25" y="111" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="24" y="110" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.012739;0.021231;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="25" y="129" width="14" height="14" rx="4" fill="#141e30"/>
+<rect x="25" y="129" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="24" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.014862;0.023355;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="25" y="147" width="14" height="14" rx="4" fill="#141e30"/>
+<rect x="25" y="147" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="24" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.016985;0.025478;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="25" y="165" width="14" height="14" rx="4" fill="#141e30"/>
+<rect x="25" y="165" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="24" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.019108;0.027601;1.000000" values="0;1;0;0"/>
@@ -1549,61 +1549,93 @@
 <rect x="799" y="93" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="798" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.658174;0.666667;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.658174;0.668790;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="799" y="75" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="798" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.660297;0.668790;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.660297;0.673036;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="817" y="75" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="816" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.662420;0.670913;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.662420;0.675159;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="817" y="93" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="816" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.664544;0.673036;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.664544;0.683652;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="817" y="111" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="817" y="111" width="14" height="14" rx="4" fill="#91f9b7"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="814" y="108" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;0.670913;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="816" y="110" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;0.675159;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;0.685775;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="817" y="129" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="816" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.668790;0.677282;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.668790;0.687898;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="817" y="147" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="817" y="147" width="14" height="14" rx="4" fill="#3ad991"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.670913;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="814" y="144" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.670913;0.675159;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="816" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.670913;0.679406;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.670913;0.690021;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="817" y="165" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="816" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.673036;0.683652;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.673036;0.696391;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="817" y="183" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="816" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.675159;0.687898;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.675159;0.698514;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="835" y="183" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="835" y="183" width="14" height="14" rx="4" fill="#177353"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.677282;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="832" y="180" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.677282;0.681529;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="834" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.677282;0.690021;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.677282;0.707006;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="835" y="165" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="835" y="165" width="14" height="14" rx="4" fill="#177353"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.679406;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="832" y="162" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.679406;0.683652;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="834" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.679406;0.692144;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.679406;0.709130;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="835" y="147" width="14" height="14" rx="4" fill="#223049"/>
 <g>
-<rect x="835" y="147" width="14" height="14" rx="4" fill="#3ad991"/>
+<rect x="835" y="147" width="14" height="14" rx="4" fill="#177353"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
@@ -1612,59 +1644,67 @@
 </g>
 <g opacity="0">
 <rect x="834" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;0.694268;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;0.711253;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="835" y="129" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="834" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.683652;0.696391;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.683652;0.715499;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="835" y="111" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="835" y="111" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="832" y="108" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;0.690021;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="834" y="110" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;0.698514;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;0.719745;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="835" y="93" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="834" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.687898;0.713376;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.687898;0.721868;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="835" y="75" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="834" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.690021;0.715499;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.690021;0.723992;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="853" y="75" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="853" y="75" width="14" height="14" rx="4" fill="#177353"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.692144;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="850" y="72" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.692144;0.696391;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="852" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.692144;0.721868;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.692144;0.726115;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="853" y="93" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="853" y="93" width="14" height="14" rx="4" fill="#177353"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.694268;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="850" y="90" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.694268;0.698514;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="852" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.694268;0.726115;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.694268;0.732484;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="853" y="111" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="852" y="110" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.696391;0.730361;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.696391;0.734607;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="853" y="129" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="852" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.698514;0.732484;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.698514;0.736730;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="853" y="147" width="14" height="14" rx="4" fill="#223049"/>
 <g>
-<rect x="853" y="147" width="14" height="14" rx="4" fill="#177353"/>
+<rect x="853" y="147" width="14" height="14" rx="4" fill="#91f9b7"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
@@ -1673,11 +1713,11 @@
 </g>
 <g opacity="0">
 <rect x="852" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;0.734607;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;0.743100;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="853" y="165" width="14" height="14" rx="4" fill="#223049"/>
 <g>
-<rect x="853" y="165" width="14" height="14" rx="4" fill="#177353"/>
+<rect x="853" y="165" width="14" height="14" rx="4" fill="#91f9b7"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
@@ -1686,11 +1726,11 @@
 </g>
 <g opacity="0">
 <rect x="852" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;0.736730;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;0.745223;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="853" y="183" width="14" height="14" rx="4" fill="#223049"/>
 <g>
-<rect x="853" y="183" width="14" height="14" rx="4" fill="#177353"/>
+<rect x="853" y="183" width="14" height="14" rx="4" fill="#91f9b7"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
@@ -1699,56 +1739,40 @@
 </g>
 <g opacity="0">
 <rect x="852" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;0.738854;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;0.747346;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="871" y="183" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="871" y="183" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="868" y="180" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.711253;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="870" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.745223;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.749469;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="871" y="165" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="871" y="165" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.709130;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="868" y="162" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.709130;0.713376;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="870" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.709130;0.747346;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.709130;0.751592;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="871" y="147" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="871" y="147" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="868" y="144" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;0.715499;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="870" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;0.749469;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;0.753715;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="871" y="129" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="871" y="129" width="14" height="14" rx="4" fill="#91f9b7"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.713376;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="868" y="126" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.713376;0.717622;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="870" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.713376;0.751592;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.713376;0.755839;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="871" y="111" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="870" y="110" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.715499;0.753715;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.715499;0.757962;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="871" y="93" width="14" height="14" rx="4" fill="#223049"/>
 <g>
@@ -1761,35 +1785,19 @@
 </g>
 <g opacity="0">
 <rect x="870" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.717622;0.755839;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.717622;0.760085;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="871" y="75" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="871" y="75" width="14" height="14" rx="4" fill="#177353"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.719745;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="868" y="72" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.719745;0.723992;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="870" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.719745;0.757962;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.719745;0.762208;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="889" y="75" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="888" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.721868;0.764331;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.721868;0.766454;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="889" y="93" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="889" y="93" width="14" height="14" rx="4" fill="#177353"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.723992;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="886" y="90" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.723992;0.728238;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="888" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.723992;0.768577;1.000000" values="0;1;0;0"/>
@@ -1797,7 +1805,7 @@
 <rect x="889" y="111" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="888" y="110" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.726115;0.770701;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.726115;0.781316;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="889" y="129" width="14" height="14" rx="4" fill="#223049"/>
 <g>
@@ -1810,22 +1818,30 @@
 </g>
 <g opacity="0">
 <rect x="888" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.728238;0.772824;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.728238;0.783439;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="889" y="147" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="889" y="147" width="14" height="14" rx="4" fill="#91f9b7"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.730361;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="886" y="144" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.730361;0.734607;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="888" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.730361;0.774947;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.730361;0.785563;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="889" y="165" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="888" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.732484;0.777070;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.732484;0.787686;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="889" y="183" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
 <rect x="888" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.734607;0.779193;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.734607;0.789809;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="907" y="183" width="14" height="14" rx="4" fill="#223049"/>
 <g opacity="0">
@@ -1833,13 +1849,21 @@
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.736730;0.791932;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="907" y="165" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="907" y="165" width="14" height="14" rx="4" fill="#1fa66c"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.738854;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="904" y="162" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.738854;0.743100;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="906" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.738854;0.794055;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="907" y="147" width="14" height="14" rx="4" fill="#223049"/>
 <g>
-<rect x="907" y="147" width="14" height="14" rx="4" fill="#91f9b7"/>
+<rect x="907" y="147" width="14" height="14" rx="4" fill="#177353"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.740977;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
@@ -1851,14 +1875,6 @@
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.740977;0.796178;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="907" y="129" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="907" y="129" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.743100;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="904" y="126" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.743100;0.747346;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="906" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.743100;0.798301;1.000000" values="0;1;0;0"/>
@@ -1899,45 +1915,29 @@
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.757962;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="925" y="147" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="925" y="147" width="14" height="14" rx="4" fill="#177353"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.760085;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="922" y="144" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.760085;0.764331;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="924" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.760085;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="925" y="165" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="925" y="165" width="14" height="14" rx="4" fill="#1fa66c"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.762208;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="922" y="162" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.762208;0.766454;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="924" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.762208;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="925" y="183" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="925" y="183" width="14" height="14" rx="4" fill="#91f9b7"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.764331;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="922" y="180" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.764331;0.768577;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="924" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.764331;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="943" y="183" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="943" y="183" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.766454;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="940" y="180" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.766454;0.770701;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="942" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.766454;0.804671;1.000000" values="0;1;0;0"/>
@@ -1948,101 +1948,101 @@
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.768577;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="943" y="147" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="943" y="147" width="14" height="14" rx="4" fill="#91f9b7"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.770701;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="940" y="144" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.770701;0.774947;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="942" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.770701;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="943" y="129" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="943" y="129" width="14" height="14" rx="4" fill="#177353"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.772824;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="940" y="126" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.772824;0.777070;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="942" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.772824;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="943" y="111" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="943" y="111" width="14" height="14" rx="4" fill="#91f9b7"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.774947;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="940" y="108" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.774947;0.779193;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="942" y="110" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.774947;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="943" y="93" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="943" y="93" width="14" height="14" rx="4" fill="#1fa66c"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.777070;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="940" y="90" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.777070;0.781316;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="942" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.777070;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="943" y="75" width="14" height="14" rx="4" fill="#223049"/>
+<g>
+<rect x="943" y="75" width="14" height="14" rx="4" fill="#91f9b7"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.779193;1.000000" values="1;0;0"/>
+</g>
+<g opacity="0">
+<rect x="940" y="72" width="20" height="20" rx="6" fill="#ffdb80"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.779193;0.783439;1.000000" values="0;1;0;0"/>
+</g>
 <g opacity="0">
 <rect x="942" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.779193;0.804671;1.000000" values="0;1;0;0"/>
 </g>
 <rect x="961" y="75" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="961" y="75" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.781316;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="958" y="72" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.781316;0.785563;1.000000" values="0;1;0;0"/>
-</g>
 <g opacity="0">
 <rect x="960" y="74" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.781316;0.804671;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="961" y="93" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="961" y="93" width="14" height="14" rx="4" fill="#1fa66c"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.783439;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="958" y="90" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.783439;0.787686;1.000000" values="0;1;0;0"/>
-</g>
+<rect x="961" y="93" width="14" height="14" rx="4" fill="#141e30"/>
 <g opacity="0">
 <rect x="960" y="92" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.783439;0.804671;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="961" y="111" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="961" y="111" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.785563;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="958" y="108" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.785563;0.789809;1.000000" values="0;1;0;0"/>
-</g>
+<rect x="961" y="111" width="14" height="14" rx="4" fill="#141e30"/>
 <g opacity="0">
 <rect x="960" y="110" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.785563;0.804671;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="961" y="129" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="961" y="129" width="14" height="14" rx="4" fill="#177353"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.787686;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="958" y="126" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.787686;0.791932;1.000000" values="0;1;0;0"/>
-</g>
+<rect x="961" y="129" width="14" height="14" rx="4" fill="#141e30"/>
 <g opacity="0">
 <rect x="960" y="128" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.787686;0.804671;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="961" y="147" width="14" height="14" rx="4" fill="#223049"/>
-<g>
-<rect x="961" y="147" width="14" height="14" rx="4" fill="#91f9b7"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;1.000000" values="1;0;0"/>
-</g>
-<g opacity="0">
-<rect x="958" y="144" width="20" height="20" rx="6" fill="#ffdb80"/>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;0.794055;1.000000" values="0;1;0;0"/>
-</g>
+<rect x="961" y="147" width="14" height="14" rx="4" fill="#141e30"/>
 <g opacity="0">
 <rect x="960" y="146" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;0.804671;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="961" y="165" width="14" height="14" rx="4" fill="#223049"/>
+<rect x="961" y="165" width="14" height="14" rx="4" fill="#141e30"/>
 <g opacity="0">
 <rect x="960" y="164" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.791932;0.804671;1.000000" values="0;1;0;0"/>
 </g>
-<rect x="961" y="183" width="14" height="14" rx="4" fill="#223049"/>
+<rect x="961" y="183" width="14" height="14" rx="4" fill="#141e30"/>
 <g opacity="0">
 <rect x="960" y="182" width="16" height="16" rx="5" fill="#63e5bf"/>
 <animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.794055;0.804671;1.000000" values="0;1;0;0"/>
@@ -2062,289 +2062,289 @@
 <text x="50" y="270" font-size="16" >.html</text>
 <g opacity="0">
 <text x="50" y="292" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">1 file   /   14 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;0.685775;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">68 files   /   2.118 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;0.670913;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="292" font-size="15" class="muted">69 files   /   2.132 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;0.700637;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.670913;0.677282;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">77 files   /   2.359 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;0.702760;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">73 files   /   2.404 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.677282;0.679406;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">80 files   /   2.502 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;0.704883;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">77 files   /   2.547 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.679406;0.681529;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="292" font-size="15" class="muted">84 files   /   2.774 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;0.707006;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;0.692144;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">113 files   /   4.829 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.709130;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">84 files   /   2.824 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.692144;0.694268;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">113 files   /   5.243 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.709130;0.711253;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">84 files   /   2.900 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.694268;0.700637;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">113 files   /   5.289 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;0.717622;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">85 files   /   2.946 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;0.702760;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">113 files   /   5.365 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.717622;0.719745;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">94 files   /   3.360 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;0.704883;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="292" font-size="15" class="muted">113 files   /   5.415 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.719745;0.723992;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;0.713376;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">113 files   /   5.508 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.723992;0.728238;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">121 files   /   6.303 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.713376;0.717622;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="292" font-size="15" class="muted">121 files   /   6.396 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.728238;0.740977;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.717622;0.728238;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">129 files   /   6.527 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.740977;0.743100;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">128 files   /   6.646 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.728238;0.730361;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="292" font-size="15" class="muted">135 files   /   6.777 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.743100;0.760085;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.730361;0.738854;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">136 files   /   6.795 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.760085;0.762208;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">138 files   /   6.876 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.738854;0.740977;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="292" font-size="15" class="muted">139 files   /   6.894 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.762208;0.766454;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.740977;0.764331;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="292" font-size="15" class="muted">142 files   /   7.046 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.766454;0.781316;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.764331;0.770701;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">145 files   /   7.176 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.781316;0.783439;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">145 files   /   7.093 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.770701;0.772824;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">146 files   /   7.209 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.783439;0.785563;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">145 files   /   7.103 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.772824;0.774947;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">149 files   /   7.292 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.785563;0.787686;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">146 files   /   7.186 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.774947;0.777070;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="292" font-size="15" class="muted">149 files   /   7.302 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.787686;0.789809;1.000000" values="0;1;0;0"/>
+<text x="50" y="292" font-size="15" class="muted">147 files   /   7.219 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.777070;0.779193;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="50" y="292" font-size="15" class="muted">150 files   /   7.349 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.779193;1.000000" values="0;1;1"/>
 </g>
 <rect x="345" y="248" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="355" y="259" width="4" height="36" rx="2" fill="#58d8bc"/>
 <text x="370" y="270" font-size="16" >.pdf</text>
 <g opacity="0">
 <text x="370" y="292" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
-<text x="370" y="292" font-size="15" class="muted">2 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.709130;1.000000" values="0;1;0;0"/>
+<text x="370" y="292" font-size="15" class="muted">2 files   /   3.183 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;0.704883;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="370" y="292" font-size="15" class="muted">2 files   /   3.183 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.709130;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;1.000000" values="0;1;1"/>
 </g>
 <rect x="665" y="248" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="675" y="259" width="4" height="36" rx="2" fill="#58d8bc"/>
 <text x="690" y="270" font-size="16" >.alg</text>
 <g opacity="0">
 <text x="690" y="292" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;1.000000" values="1;0;0"/>
 </g>
 <g opacity="1">
 <text x="690" y="292" font-size="15" class="muted">82 files   /   2.445 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;1.000000" values="0;1;1"/>
 </g>
 <rect x="25" y="316" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="35" y="327" width="4" height="36" rx="2" fill="#a78bfa"/>
 <text x="50" y="338" font-size="16" >.css</text>
 <g opacity="0">
 <text x="50" y="360" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="360" font-size="15" class="muted">4 files   /   110 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;0.700637;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;0.679406;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="360" font-size="15" class="muted">5 files   /   144 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;0.702760;1.000000" values="0;1;0;0"/>
+<text x="50" y="360" font-size="15" class="muted">5 files   /   152 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.679406;0.681529;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="360" font-size="15" class="muted">6 files   /   186 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;0.707006;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;0.692144;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="360" font-size="15" class="muted">9 files   /   692 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.709130;1.000000" values="0;1;0;0"/>
+<text x="50" y="360" font-size="15" class="muted">7 files   /   284 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.692144;0.694268;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="360" font-size="15" class="muted">9 files   /   996 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.709130;0.711253;1.000000" values="0;1;0;0"/>
+<text x="50" y="360" font-size="15" class="muted">7 files   /   356 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.694268;0.700637;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="360" font-size="15" class="muted">9 files   /   1.060 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;0.717622;1.000000" values="0;1;0;0"/>
+<text x="50" y="360" font-size="15" class="muted">8 files   /   420 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;0.702760;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="360" font-size="15" class="muted">10 files   /   1.132 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.717622;0.719745;1.000000" values="0;1;0;0"/>
+<text x="50" y="360" font-size="15" class="muted">8 files   /   724 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;0.704883;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="360" font-size="15" class="muted">10 files   /   1.230 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.719745;0.740977;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;0.730361;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="360" font-size="15" class="muted">12 files   /   1.321 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.740977;0.781316;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.730361;0.770701;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="360" font-size="15" class="muted">13 files   /   1.473 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.781316;0.783439;1.000000" values="0;1;0;0"/>
+<text x="50" y="360" font-size="15" class="muted">15 files   /   1.486 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.770701;0.774947;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="360" font-size="15" class="muted">15 files   /   1.541 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.783439;0.785563;1.000000" values="0;1;0;0"/>
+<text x="50" y="360" font-size="15" class="muted">18 files   /   1.530 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.774947;0.777070;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="360" font-size="15" class="muted">18 files   /   1.585 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.785563;0.789809;1.000000" values="0;1;0;0"/>
+<text x="50" y="360" font-size="15" class="muted">20 files   /   1.598 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.777070;0.779193;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="50" y="360" font-size="15" class="muted">21 files   /   1.750 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.789809;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.779193;1.000000" values="0;1;1"/>
 </g>
 <rect x="345" y="316" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="355" y="327" width="4" height="36" rx="2" fill="#c1cce2"/>
 <text x="370" y="338" font-size="16" >.md</text>
 <g opacity="0">
 <text x="370" y="360" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
-<text x="370" y="360" font-size="15" class="muted">1 file   /   6 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;0.685775;1.000000" values="0;1;0;0"/>
+<text x="370" y="360" font-size="15" class="muted">2 files   /   57 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;0.670913;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="370" y="360" font-size="15" class="muted">3 files   /   63 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;0.707006;1.000000" values="0;1;0;0"/>
-</g>
-<g opacity="0">
-<text x="370" y="360" font-size="15" class="muted">4 files   /   63 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.711253;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.670913;0.700637;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="370" y="360" font-size="15" class="muted">4 files   /   527 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;0.728238;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;0.704883;1.000000" values="0;1;0;0"/>
+</g>
+<g opacity="0">
+<text x="370" y="360" font-size="15" class="muted">4 files   /   527 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;0.713376;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="370" y="360" font-size="15" class="muted">4 files   /   529 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.728238;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.713376;1.000000" values="0;1;1"/>
 </g>
 <rect x="665" y="316" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="675" y="327" width="4" height="36" rx="2" fill="#64baff"/>
 <text x="690" y="338" font-size="16" >Python (.py)</text>
 <g opacity="0">
 <text x="690" y="360" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
 <text x="690" y="360" font-size="15" class="muted">17 files   /   285 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;0.700637;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;0.681529;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="690" y="360" font-size="15" class="muted">17 files   /   294 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;1.000000" values="0;1;1"/>
 </g>
 <rect x="25" y="384" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="35" y="395" width="4" height="36" rx="2" fill="#58d8bc"/>
 <text x="50" y="406" font-size="16" >.txt</text>
 <g opacity="0">
 <text x="50" y="428" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="428" font-size="15" class="muted">9 files   /   145 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.685775;0.704883;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.666667;0.677282;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="428" font-size="15" class="muted">10 files   /   208 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;0.707006;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.677282;0.702760;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="0">
-<text x="50" y="428" font-size="15" class="muted">11 files   /   275 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.709130;1.000000" values="0;1;0;0"/>
+<text x="50" y="428" font-size="15" class="muted">10 files   /   208 lines</text>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.702760;0.704883;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="50" y="428" font-size="15" class="muted">11 files   /   275 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.709130;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;1.000000" values="0;1;1"/>
 </g>
 <rect x="345" y="384" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="355" y="395" width="4" height="36" rx="2" fill="#ffe16a"/>
 <text x="370" y="406" font-size="16" >JavaScript (.js)</text>
 <g opacity="0">
 <text x="370" y="428" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
 <text x="370" y="428" font-size="15" class="muted">1 file   /   44 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.707006;0.781316;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.704883;0.779193;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="370" y="428" font-size="15" class="muted">2 files   /   69 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.781316;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.779193;1.000000" values="0;1;1"/>
 </g>
 <rect x="665" y="384" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="675" y="395" width="4" height="36" rx="2" fill="#58d8bc"/>
 <text x="690" y="406" font-size="16" >Sem extensão</text>
 <g opacity="0">
 <text x="690" y="428" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.670913;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
 <text x="690" y="428" font-size="15" class="muted">1 file   /   21 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.681529;0.766454;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.670913;0.764331;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="690" y="428" font-size="15" class="muted">2 files   /   42 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.766454;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.764331;1.000000" values="0;1;1"/>
 </g>
 <rect x="25" y="452" width="310" height="58" rx="9" fill="#18253a"/>
 <rect x="35" y="463" width="4" height="36" rx="2" fill="#58d8bc"/>
 <text x="50" y="474" font-size="16" >.gitattributes</text>
 <g opacity="0">
 <text x="50" y="496" font-size="15" class="muted">0 files   /   0 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;1.000000" values="1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;1.000000" values="1;0;0"/>
 </g>
 <g opacity="0">
 <text x="50" y="496" font-size="15" class="muted">1 file   /   2 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.711253;0.766454;1.000000" values="0;1;0;0"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.700637;0.764331;1.000000" values="0;1;0;0"/>
 </g>
 <g opacity="1">
 <text x="50" y="496" font-size="15" class="muted">2 files   /   4 lines</text>
-<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.766454;1.000000" values="0;1;1"/>
+<animate attributeName="opacity" dur="25s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.000000;0.764331;1.000000" values="0;1;1"/>
 </g>
 </svg>
