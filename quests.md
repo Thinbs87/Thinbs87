@@ -1,6 +1,6 @@
 # DevQuest · Quest book
 
-2026-12-29 · UTC−3 · Thinbs87
+2026-12-30 · UTC−3 · Thinbs87
 
 ## Level requirements
 
@@ -28,7 +28,7 @@
 - ✓ LV 20 · 5,225 XP · Publish an original project
 - ✓ LV 21 · 5,750 XP · Earn 7 badges
 - ✓ LV 22 · 6,300 XP · Reach 11 combined skill levels
-- ○ LV 23 · 6,875 XP · Reach 23 active days
+- ✓ LV 23 · 6,875 XP · Reach 23 active days
 - ○ LV 24 · 7,475 XP · Earn 8 badges
 - ○ LV 25 · 8,100 XP · Reach 12 combined skill levels
 - ○ LV 26 · 8,750 XP · Reach 26 active days
@@ -113,7 +113,7 @@
 
 
 <details>
-<summary>HTML · Shield · 6/10 · 1357 XP</summary>
+<summary>HTML · Shield · 6/10 · 1363 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Links, lists and images · evidence recorded
@@ -130,7 +130,7 @@
 
 
 <details>
-<summary>CSS · Cloak · 6/10 · 970 XP</summary>
+<summary>CSS · Cloak · 6/10 · 979 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Style a page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Color and typography · evidence recorded
@@ -266,7 +266,7 @@
 
 
 <details>
-<summary>Git · Boots · 1/10 · 839 XP</summary>
+<summary>Git · Boots · 1/10 · 890 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First commit · evidence recorded
 - ○ 2 · Novice · 40 XP · History · pending
@@ -283,7 +283,7 @@
 
 
 <details>
-<summary>GitHub · Beacon · 2/10 · 1295 XP</summary>
+<summary>GitHub · Beacon · 2/10 · 1325 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First public repository · evidence recorded
 - ✓ 2 · Novice · 40 XP · README · evidence recorded
@@ -439,16 +439,16 @@
 
 | Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |
 |---|---:|---:|---:|---:|---:|
-| HTML | 375 | 350 | 632 | 0 | 1357 |
-| CSS | 375 | 350 | 245 | 0 | 970 |
+| HTML | 375 | 350 | 638 | 0 | 1363 |
+| CSS | 375 | 350 | 254 | 0 | 979 |
 | Python | 250 | 0 | 58 | 0 | 308 |
 | JavaScript | 0 | 0 | 12 | 0 | 12 |
-| Git | 250 | 0 | 589 | 0 | 839 |
-| GitHub | 250 | 700 | 345 | 0 | 1295 |
+| Git | 250 | 0 | 640 | 0 | 890 |
+| GitHub | 250 | 700 | 375 | 0 | 1325 |
 | Logic | 500 | 0 | 0 | 0 | 500 |
 | Accessibility | 0 | 0 | 0 | 10 | 10 |
 
-Skills: 5291 XP · General project credit: 700 XP · Badges: 875 XP · Total: 6866 XP
+Skills: 5387 XP · General project credit: 700 XP · Badges: 925 XP · Total: 7012 XP
 - DevQuest: 700 XP toward character only
 
 ## Courses
@@ -467,4 +467,4 @@ Skills: 5291 XP · General project credit: 700 XP · Badges: 875 XP · Total: 68
 
 ## Monthly change
 
-Practice XP vs previous month (partial month): -379
+Practice XP vs previous month (partial month): -283
