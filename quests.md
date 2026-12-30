@@ -109,6 +109,88 @@
 
 </details>
 
+## Next challenges
+
+### HTML · 7/10 · Keyboard accessibility audit
+
+Use Tab and Shift+Tab to visit links and controls. Check the focus indicator. Open the menu with Enter or Space, then close it and check where focus goes. An ARIA attribute alone cannot verify this test.
+
+This audit requires confirmation. After testing, add 7 to the HTML list in missoes_comprovadas.
+
+XP requirement met. Evidence pending.
+
+### CSS · 7/10 · Grid layout
+
+Evidence already recorded. Continue practicing to earn the remaining XP.
+
+Still needed: 113 XP.
+
+### Python · 5/10 · Release a working tool
+
+Publish a working Python project you wrote. Add a README with a command to run it, sample input and expected output. Design credit alone does not count as Python practice.
+
+Still needed: 92 XP. Evidence pending.
+
+### JavaScript · 2/10 · Variables and operators
+
+Evidence already recorded. Continue practicing to earn the remaining XP.
+
+Still needed: 28 XP.
+
+### Git · 2/10 · History
+
+XP requirement met. Evidence pending.
+
+### GitHub · 3/10 · Issues
+
+XP requirement met. Evidence pending.
+
+### Logic · 4/10 · Loops
+
+XP requirement met. Evidence pending.
+
+### Accessibility · 2/10 · Labels
+
+Evidence already recorded. Continue practicing to earn the remaining XP.
+
+Still needed: 30 XP.
+
+## Guild
+
+**Mago** · Torre do Zênite · Coruja
+
+Your highest unlocked skill level determines the displayed set. XP breaks ties.
+
+| Skill | Tier | Weapon | Outfit | Accessory |
+|---|---:|---|---|---|
+| **HTML** | 6 | Grimório de prata | Manto de seda | Chapéu de luas |
+| CSS | 6 | Grimório de prata | Manto de seda | Chapéu de luas |
+| Python | 4 | Tomo com fecho | Robe com capuz | Chapéu com pluma |
+| JavaScript | 1 | Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
+| Git | 1 | Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
+| GitHub | 2 | Caderno de couro | Túnica de aprendiz | Chapéu com fita |
+| Logic | 3 | Tomo encadernado | Robe de veludo | Chapéu com fivela |
+| Accessibility | 1 | Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
+
+### Ten stages
+
+| Tier | Weapon | Outfit | Accessory | Companion | Commits |
+|---:|---|---|---|---|---:|
+| 1 | Caderno de feitiços | Túnica de viagem | Chapéu de feltro | Corujinha na casca | 0 |
+| 2 | Caderno de couro | Túnica de aprendiz | Chapéu com fita | Filhote de penugem | 5 |
+| 3 | Tomo encadernado | Robe de veludo | Chapéu com fivela | Primeiro bater de asas | 15 |
+| 4 | Tomo com fecho | Robe com capuz | Chapéu com pluma | Coruja com anilha | 30 |
+| 5 | Grimório de runas | Manto bordado | Faixa de estrelas | Coruja de cachecol | 60 |
+| 6 | Grimório de prata | Manto de seda | Chapéu de luas | Coruja do medalhão | 100 |
+| 7 | Tomo de tinta viva | Manto de luas | Chapéu de astros | Coruja da meia-lua | 200 |
+| 8 | Livro de páginas flutuantes | Manto celeste | Chapéu com órbita | Coruja de voo astral | 350 |
+| 9 | Mapa das estrelas | Vestes da aurora | Diadema lunar | Coruja das constelações | 600 |
+| 10 | Atlas das Constelações | Vestes da Via Láctea | Coroa do Zênite | Soberana do Zênite | 1000 |
+
+Gear uses the skill tiers. Only the companion uses the commit thresholds above.
+
+- Códice · OpenAI Codex · 2 credited commits · 1/10 · Folha
+
 ## Skills
 
 
@@ -130,7 +212,7 @@
 
 
 <details>
-<summary>CSS · Cloak · 6/10 · 979 XP</summary>
+<summary>CSS · Cloak · 6/10 · 987 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Style a page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Color and typography · evidence recorded
@@ -440,7 +522,7 @@
 | Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |
 |---|---:|---:|---:|---:|---:|
 | HTML | 375 | 350 | 638 | 0 | 1363 |
-| CSS | 375 | 350 | 254 | 0 | 979 |
+| CSS | 375 | 350 | 262 | 0 | 987 |
 | Python | 250 | 0 | 58 | 0 | 308 |
 | JavaScript | 0 | 0 | 12 | 0 | 12 |
 | Git | 250 | 0 | 640 | 0 | 890 |
@@ -448,7 +530,7 @@
 | Logic | 500 | 0 | 0 | 0 | 500 |
 | Accessibility | 0 | 0 | 0 | 10 | 10 |
 
-Skills: 5387 XP · General project credit: 700 XP · Badges: 925 XP · Total: 7012 XP
+Skills: 5395 XP · General project credit: 700 XP · Badges: 925 XP · Total: 7020 XP
 - DevQuest: 700 XP toward character only
 
 ## Courses
@@ -467,4 +549,4 @@ Skills: 5387 XP · General project credit: 700 XP · Badges: 925 XP · Total: 70
 
 ## Monthly change
 
-Practice XP vs previous month (partial month): -283
+Practice XP vs previous month (partial month): -275
