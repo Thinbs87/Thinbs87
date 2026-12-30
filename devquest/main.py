@@ -5,12 +5,15 @@ from collections import Counter,defaultdict
 from html import escape
 from datetime import timedelta
 import snake as s
+import guild
+import art
 from scoring import python_proof, scored_projects
 from art import tile,stages,inks
 from snake import today, first, activity, days, user
 
 base=Path(__file__).parent
 cfg=json.loads((base/'progresso.json').read_text(encoding='utf-8-sig'))
+player=guild.choose(cfg)
 trails={}
 gear={}
 for row in (base/'trilhas.txt').read_text(encoding='utf-8-sig').splitlines():
@@ -79,6 +82,7 @@ if sample:
     import random
     hours.update(random.Random(42).choices(range(8,23),weights=[2,3,3,6,4,2,1,3,4,2,5,4,2,2,1],k=activity.total()))
 else:
+    s.guild_only = {n.lower() for n in cfg.get('repos_da_guilda', [])}
     s.collect({n.lower() for n in cfg['ignorar_repos']},inspect,hours)
 if any(c[0]=='Python Mundo 1' for c in cfg['cursos_concluidos']):proof['Python'].add(1)
 if any(c[0]=='Lógica de Programação' for c in cfg['cursos_concluidos']):proof['Logic'].update([1,2,3])
@@ -227,8 +231,15 @@ goal=gate(level+1) if level<100 else (True,'All quests complete')
 fresh=[b[0] for b in unlocked if not old.get('badges',{}).get(b[0])]
 latest=(fresh[-1] if fresh else old.get('latest','—'))
 state=dict(revision=revision,general_projects=dict(general_projects),level=level,xp=dict(xp),proof={t:sorted(v) for t,v in proof.items()},latest=latest,badges={b[0]:b[1] for b in badges})
+party=s.party.summary(today, old.get('guild'))
+if sample:
+    # Only the local demo uses a generated activity history.
+    total=activity.total()
+    party=dict(commits=total,active=sum(today-timedelta(days=27)<=d<=today for d in activity),
+               bond=guild.stage(total,guild.BONDS),aides={})
+state['guild']=party
 statefile.write_text(json.dumps(state,sort_keys=True,indent=2))
-# Drawing primitives and original pixel character
+# Drawing primitives and guild panels
 ink='#f3f6ff'
 muted='#a8b6d1'
 gold='#ffd57c'
@@ -258,50 +269,12 @@ def begin(h,title,sub):
     txt(970,41,('DEMO    /    ' if sample else '')+sub,13 if len(sub)>43 else 15,muted,600,'end')
 def end(name):
     draw('</svg>')
-    (out/(name+'.svg')).write_text(''.join(parts),encoding='utf8')
-def avatar(x,y,lv,scale=5):
-    draw(f'<g transform="translate({x} {y}) scale({scale})" shape-rendering="crispEdges">')
-    def px(x,y,w,h,c):box(x,y,w,h,c,0)
-    def spr(x,y,rows,palette):
-        for j,row in enumerate(rows.split('/')):
-            for i,a in enumerate(row):
-                if a!='.':px(x+i,y+j,1,1,palette[a])
-    dark='#10142b'
-    for j in range(3):
-        px(10+j*2,42+j,38-4*j,1,['#7453c1','#403579','#272446'][j])
-    for j in range(25):
-        px((j*17+5)%57,2+(j*13)%38,1,1,['#485897','#303e69','#59609a'][j%3])
-    for i,t in enumerate(['React','TypeScript','REST','Node.js','Cloud','Testing','Accessibility','PostgreSQL','Linux','Docker','Logic']):
-        if lv[t]:
-            a=i*math.pi/10
-            X,Y=round(28-24*math.cos(a)),round(28-24*math.sin(a))
-            draw(tile(t,lv[t],X-3,Y-3,6,True))
-    if lv['CSS']:
-        for i in range(13+lv['CSS']):
-            px(21-i//2,20+i,20+i//2,1,['#53368d','#7449c8',inks[lv['CSS']]][i%3])
-    spr(18,8,'.....hhhhhhh...../...hhfffffffhh.../..hfffffffffffh../.hffffwwfffffffh./.hffwwffffffffffh/hfffffffffffffffh/hfffdffffdfffffdh/hffdddddffddddddh/.hddsssssssssssdh/.hdsddsssddssssh./.hdswds sswds sssh./.hdssssssssssssh./..hdsssssppsssh../...hddsssssddh.../.....ddddddd.....'.replace(' ',''),
-        dict(h=dark,f='#493468',w='#fdf3eb',d='#261d39',s='#f0a670',p='#bd654b'))
-    spr(17,22,'...bbbbbbbbbbbbb.../..baaccaaacccaabb../.baafffffffffaabb./baabbbbaaaaabbbbaab/baabbbbaaaaabbbbaab/baabccbaaaaabccbaab/bssbbaaaaaaaaabbssb/.ppbdddddddddddbpp./...bgggggygggggb.../...bbbbbbbbbbbbb.../....baaaabbaaaab.../....baaaabbaaaab.../....bddddbbddddb.../....bddddbbddddb.../...bfffffb.bfffffb../...bbbbbbb.bbbbbbb..',
-        dict(b=dark,a='#40549a',c='#96c7ff',f=colors[lv['Git']] if lv['Git'] else '#9275ce',s='#ffa575',p='#b9674c',d='#2a3260',g='#aa672e',y=gold))
-    px(20,38,6,4,dark);px(28,38,6,4,dark)
-    for t,X,Y,size in [('Git',16,34,10),('Git',24,34,10),('Java',14,0,25),('HTML',3,17,24),('JavaScript',28,11,22),('Python',36,24,21),('SQL',27,27,10),('GitHub',21,21,10)]:
-        if lv[t]:draw(tile(t,lv[t],X,Y,size,True))
-    draw('</g>')
-begin(332,'DEVQUEST   /   '+cfg.get('nome',user)[:20],f'@{user}     •     {today}')
-box(23,65,298,244,'#191c3c',15)
-avatar(28,69,levels)
-txt(349,96,'LV '+str(level).zfill(2)+'    '+titles[rank],26,gold,700)
-txt(350,133,f'{points:,} XP',22,ink,700)
-txt(968,131,('MAX' if level==100 else ('XP ready · quest required' if points>=need(level+1) else f'{need(level+1)-points:,} XP to next level')),16,muted,500,'end')
-bar(350,150,618,(points-need(level))/(need(level+1)-need(level)),violet)
-txt(350,188,('READY    ' if goal[0] else 'QUEST    ')+goal[1],17,mint if goal[0] else gold,600)
-for i,(v,k) in enumerate([(len(activity),'active days'),(len(courses),'courses / modules'),(len(unlocked),'badges'),(sum(v>0 for v in levels.values()),'active skills')]):
-    X=350+i*157
-    box(X,205,146,66,panel)
-    txt(X+13,233,v,22,ink,700);txt(X+13,255,k,14,muted)
-txt(350,299,'Latest badge   /   '+latest,16,violet,600)
-txt(968,299,'Focus   /   '+(ranking or ['—'])[0],16,muted,500,'end')
-end('hero')
+    (out/(name+'.svg')).write_text(art.pack(''.join(parts)),encoding='utf8')
+note=('DEMO   /   ' if sample else '') + f'@{user}     ·     {today}'
+art.hero(out,player,party,name=cfg.get('nome',user)[:36],note=note,
+         level=level,title=titles[rank],points=points,floor=need(level),target=need(level+1),
+         goal=goal,levels=levels,xp=xp,badges=len(unlocked),days=len(activity),
+         courses=len(courses),latest=latest)
 names=['Locked','Initiate','Novice','Apprentice','Explorer','Builder','Developer','Specialist','Expert','Master','Legendary']
 active=[t for t in trails if levels[t] or xp[t] or proof[t]]
 begin(121+92*len(ranking),'Technology ranking','365 DAYS  /  SHARE OF ADDED LINES')
@@ -360,13 +333,9 @@ for i,t in enumerate(gear):
         if n==levels[t]:
             box(x,y+3,74,74,inks[n]);box(x+2,y+5,70,70,bg)
         draw(tile(t,n,x,y+3,74))
-txt(30,y+126,'Each technology unlocks its own equipment. The hero wears primary gear and carries secondary runes.',16,muted)
+txt(30,y+126,'Each skill has its own emblem and unlocks a class set at the same tier. The outline marks your current tier.',16,muted)
 end('armory')
-begin(308,'Character evolution','ILLUSTRATION    /    SKILL LEVELS')
-for i,l in enumerate([1,5,10]):
-    avatar(60+i*330,51,Counter({t:l for t in trails}),4.5)
-    txt(188+i*330,287,'LV '+str(l)+'    '+names[l],17,inks[l],700,'middle')
-end('evolution')
+art.evolution(out,player,party,levels,xp,note)
 
 axes={'Front-end':['HTML','CSS','JavaScript','React','TypeScript'],'Back-end':['Python','Node.js','Java','REST'],'Data':['SQL','PostgreSQL'],'DevOps':['Linux','Docker','Cloud'],'Quality':['Testing'],'Collaboration':['Git','GitHub'],'Accessibility':['Accessibility'],'Logic':['Logic']}
 begin(930,'Skill constellations','19 SKILLS   /   8 PATHS')
@@ -397,7 +366,7 @@ for t,(x,y) in coords.items():
     txt(x,y+52,f'{t}  {n:02}',15,c if n else muted,700,'middle')
 for r,c in [(116,'#211d42'),(112,gold),(109,bg),(102,'#241f46')]:
     draw(f'<circle cx="500" cy="452" r="{r}" fill="{c}"/>')
-avatar(410,369,levels,3.1)
+draw(art.picture(player['portrait'],player['image'],420,362,160,True))
 txt(500,533,f'LV {level:02}',17,gold,700,'middle')
 txt(30,861,'LEVEL',15,muted,700)
 for n in range(11):
@@ -534,7 +503,9 @@ report=['# DevQuest · Quest book','',f'{today} · UTC−3 · '+('DEMO' if sampl
 for n in range(2,101):
     ok,what=gate(n)
     report.append(f'- {"✓" if n<=level else "○"} LV {n} · {need(n):,} XP · {what}')
-report+=['','</details>','','## Skills','']
+report+=['','</details>','']
+report+=guild.journal(player,party,levels,xp,proof,trails,steps)
+report+=['## Skills','']
 for t in trails:
     report+=['','<details>',f'<summary>{t} · {gear[t]} · {levels[t]}/10 · {xp[t]} XP</summary>','']
     for i,q in enumerate(trails[t],1):

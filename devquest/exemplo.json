@@ -1,4 +1,5 @@
 {
+  "personagem": {"classe": "mago", "sexo": "feminino"},
   "nome": "Developer",
   "intro": [
     "Learning in public.",

@@ -45,7 +45,7 @@ Os marcos mini, published, docs, responsive, api, database, fullstack, client, t
 
 ## 5. Arte e estatísticas
 
-Em art.py, sprites descreve cada objeto como linhas de letras. O ponto é transparente. Cada letra corresponde a uma cor. A função tile acrescenta detalhes por nível e transforma pixels da mesma cor em caminhos SVG. O arsenal é o catálogo completo. O personagem usa peças principais e mostra equipamentos secundários em miniatura. As conexões no mapa são afinidades visuais, não pré-requisitos.
+Em art.py, a função tile escolhe a ilustração da tecnologia dentro de miniatures.zip e desenha os detalhes de cada nível. A função pack incorpora os retratos usados pelo painel uma única vez. O arsenal exibe os emblemas das trilhas. A área de evolução mostra o conjunto da classe e os estágios do companheiro. As conexões do mapa indicam afinidades visuais.
 
 O radar usa o maior nível em cada grupo, de 0 a 10. As oito áreas são uma escolha deste perfil, não uma classificação universal. Front-end inclui HTML, CSS, JavaScript, React e TypeScript. Back-end reúne Python, Node.js, Java e REST. Dados junta SQL e PostgreSQL. DevOps trata de ambiente, automação e publicação com Linux, Docker e nuvem. Qualidade registra testes. Colaboração usa Git e GitHub. Acessibilidade aborda o uso por pessoas com diferentes necessidades. Lógica acompanha raciocínio e algoritmos.
 
@@ -60,6 +60,6 @@ Se o histórico já acumulou pontos incorretos, corrija a origem e aumente uma v
 ## 7. Exercícios para estudar o projeto
 
 1. Execute a demonstração e localize a barra de HTML. Preveja o resultado se marcar apenas a missão 5 e teste em uma cópia de progresso.json.
-2. Em art.py, troque um pixel do escudo. Compare armory.svg antes e depois. Verifique se os dez estágios continuam distintos com check.py.
+2. Em art.py, troque a cor de um estágio na lista inks. Compare armory.svg antes e depois. Confira os dez estágios com check.py.
 3. No teste local, altere o segundo commit para incluir um segundo arquivo. Antes de rodar, escreva quantos arquivos e linhas espera encontrar.
 4. Leia **gate**. Descubra por que um personagem com milhares de XP ainda pode estar no nível 19. Proponha uma missão alternativa e explique qual evidência seria necessária.

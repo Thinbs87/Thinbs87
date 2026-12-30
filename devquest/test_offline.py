@@ -120,3 +120,5 @@ with tempfile.TemporaryDirectory() as tmp, contextlib.chdir(tmp):
             baseline=result['state']
     os.chdir(root)
 print('OK: moves, line endings, project attribution, migration and repeat runs.')
+
+subprocess.run([sys.executable, str(root / "devquest" / "test_guild.py")], check=True)

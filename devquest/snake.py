@@ -1,4 +1,5 @@
 import scoring
+import guild
 import os, json, re, time, subprocess, tempfile, sys
 
 from urllib.request import Request, urlopen
@@ -66,19 +67,26 @@ def pages(path):
 
 
 published_repos = set()
+party = guild.Party()
+guild_only = set()
 
 def collect(ignore, observe, hour):
+    global party
+    party = guild.Party()
     published_repos.clear()
 
     for repo in pages(f'users/{user}/repos?type=owner'):
 
-        if repo['private'] or repo['fork'] or repo['name'].lower() in ignore: continue
+        if repo['private'] or repo['fork']: continue
+        cosmetic = repo['name'].lower() in ignore
+        if cosmetic and repo['name'].lower() not in guild_only: continue
 
         name = repo['full_name']
-        if repo.get('has_pages'):
+        if not cosmetic and repo.get('has_pages'):
             published_repos.add(repo['name'].lower())
 
         commits = {}
+        messages = {}
 
         try:
 
@@ -90,6 +98,13 @@ def collect(ignore, observe, hour):
 
                     commits[c['sha']]=date
 
+                    author = c.get('author') or {}
+                    login = author.get('login', '')
+                    if (login.casefold() == user.casefold() and author.get('type') != 'Bot'
+                            and not login.casefold().endswith('[bot]')):
+                        messages[c['sha']] = c['commit'].get('message','')
+                    if cosmetic:
+                        continue
                     hour[datetime.fromisoformat(c['commit']['author']['date'].replace('Z','+00:00')).astimezone(zone).hour]+=1
 
         except HTTPError as e:
@@ -108,6 +123,9 @@ def collect(ignore, observe, hour):
 
                             f'https://github.com/{name}.git',folder],check=True)
 
+            party.record(folder, commits, messages)
+            if cosmetic:
+                continue
             activity.update(commits.values())
             scoring.collect_history(folder, name, user, commits, observe, days, removed)
 

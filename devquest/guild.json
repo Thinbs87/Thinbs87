@@ -1,0 +1,1326 @@
+{
+  "classes": {
+    "guerreiro": {
+      "image": 0,
+      "names": [
+        "Guerreiro",
+        "Guerreira"
+      ],
+      "home": "Cidadela Rubra",
+      "pet": "Leão",
+      "gear": [
+        [
+          "Espada de treino",
+          "Espada de ferro",
+          "Espada de aço",
+          "Espada de aço azul",
+          "Lâmina com runas",
+          "Gume rubro",
+          "Lâmina incandescente",
+          "Fio de brasa",
+          "Presa do leão solar",
+          "Espada do Sol Partido"
+        ],
+        [
+          "Gibão de couro",
+          "Couro com ombreiras",
+          "Cota de malha",
+          "Malha de aço",
+          "Peitoral escarlate",
+          "Peitoral do leão",
+          "Couraça de escamas",
+          "Placas com brasão",
+          "Placas de ouro solar",
+          "Armadura do Leão Solar"
+        ],
+        [
+          "Broquel de tábua",
+          "Escudo de carvalho",
+          "Escudo com rebites",
+          "Escudo de ferro",
+          "Escudo do leão",
+          "Escudo de bronze",
+          "Escudo de juba dourada",
+          "Escudo de rubi",
+          "Escudo da alvorada",
+          "Bastião do Amanhecer"
+        ],
+        [
+          "Leão filhote",
+          "Leão brincalhão",
+          "Leão de coleira",
+          "Leão de patas largas",
+          "Leão de juba ruiva",
+          "Leão de juba cheia",
+          "Leão com braceletes",
+          "Leão com peitoral",
+          "Leão de juba em brasa",
+          "Leão de fogo"
+        ]
+      ]
+    },
+    "anao": {
+      "image": 1,
+      "names": [
+        "Anão Ferreiro",
+        "Anã Ferreira"
+      ],
+      "home": "Forjas de Basalto",
+      "pet": "Texugo",
+      "gear": [
+        [
+          "Machado de ferro",
+          "Machado de aço",
+          "Machado de aço duplo",
+          "Machado com entalhes",
+          "Gume com runas",
+          "Machado de cobre vivo",
+          "Gumes de obsidiana",
+          "Machado de magma",
+          "Machado do vulcão",
+          "Coração da Montanha"
+        ],
+        [
+          "Avental de couro",
+          "Avental com fivela",
+          "Avental com rebites",
+          "Colete de malha",
+          "Cota de cobre",
+          "Placas de bronze",
+          "Peitoral de basalto",
+          "Couraça vulcânica",
+          "Placas de lava viva",
+          "Armadura da Forja Eterna"
+        ],
+        [
+          "Óculos de oficina",
+          "Óculos com tiras",
+          "Lentes de bronze",
+          "Lentes de vidro fumê",
+          "Lentes de quartzo",
+          "Lentes de cristal",
+          "Visor de cobre",
+          "Visor de âmbar",
+          "Visor de lava",
+          "Olhos da Caldeira"
+        ],
+        [
+          "Texugo curioso",
+          "Texugo de focinho preto",
+          "Texugo com alforje",
+          "Texugo com martelinho",
+          "Texugo de cobre",
+          "Texugo com broche",
+          "Texugo com elmo",
+          "Texugo de armadura",
+          "Texugo de basalto",
+          "Texugo de obsidiana"
+        ]
+      ]
+    },
+    "elfo": {
+      "image": 2,
+      "names": [
+        "Elfo Arqueiro",
+        "Elfa Arqueira"
+      ],
+      "home": "Bosque das Flechas",
+      "pet": "Falcão",
+      "gear": [
+        [
+          "Arco de freixo",
+          "Arco de teixo",
+          "Arco recurvo",
+          "Arco com entalhes",
+          "Arco de folhas de prata",
+          "Arco de galhos vivos",
+          "Arco de seda lunar",
+          "Arco de luar",
+          "Arco do bosque sagrado",
+          "Arco da Árvore-Mãe"
+        ],
+        [
+          "Túnica de arqueiro",
+          "Túnica com cinto",
+          "Colete de camurça",
+          "Colete de couro verde",
+          "Capa de folhas",
+          "Capa do bosque",
+          "Capa de orvalho",
+          "Manto de névoa",
+          "Manto da árvore sagrada",
+          "Traje da Floresta Antiga"
+        ],
+        [
+          "Aljava de couro",
+          "Aljava com franja",
+          "Flechas de penas verdes",
+          "Aljava de carvalho",
+          "Aljava de prata",
+          "Flechas de folha",
+          "Aljava de cristal",
+          "Flechas de cristal",
+          "Flechas de estrelas",
+          "Aljava de estrelas"
+        ],
+        [
+          "Falcão jovem",
+          "Falcão de primeiro voo",
+          "Falcão de capuz",
+          "Falcão com sinos",
+          "Falcão de penas verdes",
+          "Falcão de cauda longa",
+          "Falcão de peito verde",
+          "Falcão de asas prateadas",
+          "Falcão de olhos lunares",
+          "Falcão do luar"
+        ]
+      ]
+    },
+    "mago": {
+      "image": 3,
+      "names": [
+        "Mago",
+        "Maga"
+      ],
+      "home": "Torre do Zênite",
+      "pet": "Coruja",
+      "gear": [
+        [
+          "Caderno de feitiços",
+          "Caderno de couro",
+          "Tomo encadernado",
+          "Tomo com fecho",
+          "Grimório de runas",
+          "Grimório de prata",
+          "Tomo de tinta viva",
+          "Livro de páginas flutuantes",
+          "Mapa das estrelas",
+          "Atlas das Constelações"
+        ],
+        [
+          "Túnica de viagem",
+          "Túnica de aprendiz",
+          "Robe de veludo",
+          "Robe com capuz",
+          "Manto bordado",
+          "Manto de seda",
+          "Manto de luas",
+          "Manto celeste",
+          "Vestes da aurora",
+          "Vestes da Via Láctea"
+        ],
+        [
+          "Chapéu de feltro",
+          "Chapéu com fita",
+          "Chapéu com fivela",
+          "Chapéu com pluma",
+          "Faixa de estrelas",
+          "Chapéu de luas",
+          "Chapéu de astros",
+          "Chapéu com órbita",
+          "Diadema lunar",
+          "Coroa do Zênite"
+        ],
+        [
+          "Corujinha na casca",
+          "Filhote de penugem",
+          "Primeiro bater de asas",
+          "Coruja com anilha",
+          "Coruja de cachecol",
+          "Coruja do medalhão",
+          "Coruja da meia-lua",
+          "Coruja de voo astral",
+          "Coruja das constelações",
+          "Soberana do Zênite"
+        ]
+      ]
+    },
+    "halfling": {
+      "image": 4,
+      "names": [
+        "Halfling Ladino",
+        "Halfling Ladina"
+      ],
+      "home": "Becos da Lua",
+      "pet": "Gato das sombras",
+      "gear": [
+        [
+          "Faca de bolso",
+          "Faca de caçador",
+          "Adaga curva",
+          "Adaga serrilhada",
+          "Adaga de prata negra",
+          "Adaga de ônix",
+          "Garras gêmeas",
+          "Presa do eclipse",
+          "Adagas do crepúsculo",
+          "Fragmento da Noite"
+        ],
+        [
+          "Colete leve",
+          "Colete com capuz",
+          "Manto de veludo",
+          "Gibão escuro",
+          "Couro violeta",
+          "Capa da viela",
+          "Capa de sombras",
+          "Capa de fumaça",
+          "Traje de névoa negra",
+          "Traje da Meia-Noite"
+        ],
+        [
+          "Chave de cobre",
+          "Chave de latão",
+          "Chaveiro de latão",
+          "Chave de prata",
+          "Chave de ônix",
+          "Chave do segredo",
+          "Chave de sombra",
+          "Chave espectral",
+          "Chave do submundo",
+          "Chave das Mil Portas"
+        ],
+        [
+          "Gato de rua",
+          "Gato de patas brancas",
+          "Gato com guizo",
+          "Gato de botas leves",
+          "Gato de olhos lilás",
+          "Gato com chave",
+          "Gato de capa",
+          "Gato encapuzado",
+          "Gato de olhos de lua",
+          "Gato de sombra"
+        ]
+      ]
+    },
+    "orc": {
+      "image": 5,
+      "names": [
+        "Orc Bárbaro",
+        "Orc Bárbara"
+      ],
+      "home": "Picos da Tempestade",
+      "pet": "Lobo",
+      "gear": [
+        [
+          "Malho de pedra",
+          "Malho de pedra polida",
+          "Malho de ferro",
+          "Martelo de aço",
+          "Martelo do trovão",
+          "Martelo com runas",
+          "Malho de raios",
+          "Malho de tempestade",
+          "Martelo do furacão",
+          "Quebra-Céus"
+        ],
+        [
+          "Pele de caça",
+          "Pele costurada",
+          "Pele com fivelas",
+          "Colete de peles",
+          "Ombreira de osso",
+          "Placas de osso",
+          "Cota da montanha",
+          "Armadura de rocha",
+          "Couraça do trovão",
+          "Manto do Primeiro Trovão"
+        ],
+        [
+          "Cordão de presas",
+          "Dente de javali",
+          "Dentes polidos",
+          "Colar de ossos",
+          "Colar de pedra azul",
+          "Pingente de quartzo",
+          "Pedra do trovão",
+          "Relâmpago em âmbar",
+          "Raio cristalizado",
+          "Amuleto da Tempestade"
+        ],
+        [
+          "Lobinho cinzento",
+          "Lobo das colinas",
+          "Lobo com faixa",
+          "Lobo de pelo denso",
+          "Lobo de pelo branco",
+          "Lobo das neves",
+          "Lobo de garras azuis",
+          "Lobo com ombreiras",
+          "Lobo da tempestade",
+          "Lobo de raios"
+        ]
+      ]
+    },
+    "paladino": {
+      "image": 6,
+      "names": [
+        "Paladino",
+        "Paladina"
+      ],
+      "home": "Guarda da Aurora",
+      "pet": "Grifo",
+      "gear": [
+        [
+          "Lança de vigia",
+          "Lança de aço",
+          "Lança alada",
+          "Lança de prata",
+          "Lança dourada",
+          "Lança do templo",
+          "Lança de asas de luz",
+          "Lança da alvorada",
+          "Lança do horizonte",
+          "Raio da Aurora"
+        ],
+        [
+          "Cota clara",
+          "Cota reforçada",
+          "Peitoral de aço",
+          "Peitoral polido",
+          "Placas douradas",
+          "Couraça solar",
+          "Armadura com asas",
+          "Armadura de marfim",
+          "Placas de luz",
+          "Armadura do Sol Nascente"
+        ],
+        [
+          "Escudo redondo",
+          "Escudo de ferro",
+          "Escudo de latão",
+          "Escudo polido",
+          "Escudo com sol",
+          "Escudo do templo",
+          "Escudo de luz",
+          "Escudo radiante",
+          "Escudo da manhã",
+          "Disco da Aurora"
+        ],
+        [
+          "Grifo filhote",
+          "Grifo de crista",
+          "Grifo com fita",
+          "Grifo de asas curtas",
+          "Grifo de bico dourado",
+          "Grifo de plumagem real",
+          "Grifo com arreio",
+          "Grifo de sela real",
+          "Grifo de asas de ouro",
+          "Grifo solar"
+        ]
+      ]
+    },
+    "clerigo": {
+      "image": 7,
+      "names": [
+        "Clérigo",
+        "Clériga"
+      ],
+      "home": "Templo do Alvorecer",
+      "pet": "Pomba",
+      "gear": [
+        [
+          "Maça de madeira",
+          "Maça de ferro",
+          "Maça de bronze",
+          "Maça de prata",
+          "Maça do templo",
+          "Maça com sinos",
+          "Maça de luz",
+          "Sol de cristal",
+          "Estrela do templo",
+          "Relicário da Luz"
+        ],
+        [
+          "Hábito de algodão",
+          "Hábito de linho",
+          "Estola vermelha",
+          "Túnica bordada",
+          "Túnica de marfim",
+          "Túnica de seda",
+          "Estola de prata",
+          "Estola com fios de ouro",
+          "Manto do coro",
+          "Vestes do Alvorecer"
+        ],
+        [
+          "Medalhão de cobre",
+          "Medalhão polido",
+          "Medalhão gravado",
+          "Medalhão de prata",
+          "Relicário de prata",
+          "Relicário do coro",
+          "Relicário dourado",
+          "Relicário com gema",
+          "Emblema da luz",
+          "Selo dos Sete Sóis"
+        ],
+        [
+          "Pomba jovem",
+          "Pomba de asas brancas",
+          "Pomba com fita",
+          "Pomba com ramo",
+          "Pomba de luz",
+          "Pomba de peito dourado",
+          "Pomba com auréola",
+          "Pomba de asas douradas",
+          "Pomba de raios solares",
+          "Pomba da aurora"
+        ]
+      ]
+    },
+    "bardo": {
+      "image": 8,
+      "names": [
+        "Bardo",
+        "Barda"
+      ],
+      "home": "Estrada das Canções",
+      "pet": "Rouxinol",
+      "gear": [
+        [
+          "Alaúde de pinho",
+          "Alaúde de bordo",
+          "Alaúde de cerejeira",
+          "Alaúde entalhado",
+          "Cordas de prata",
+          "Alaúde de madrepérola",
+          "Alaúde de vidro",
+          "Alaúde de cristal",
+          "Alaúde das marés",
+          "Voz dos Sete Ventos"
+        ],
+        [
+          "Camisa de viagem",
+          "Camisa de linho",
+          "Gibão bordado",
+          "Colete de gala",
+          "Casaco esmeralda",
+          "Casaco com franjas",
+          "Capa de veludo",
+          "Capa de seda",
+          "Traje da ópera",
+          "Traje do Grande Teatro"
+        ],
+        [
+          "Chapéu simples",
+          "Chapéu com fita",
+          "Pena vermelha",
+          "Pena de faisão",
+          "Pluma de pavão",
+          "Pluma de prata",
+          "Pluma de seda",
+          "Pluma de cristal",
+          "Pluma de brasa",
+          "Pluma de fênix"
+        ],
+        [
+          "Rouxinol jovem",
+          "Rouxinol cantor",
+          "Rouxinol com fita",
+          "Rouxinol com guizo",
+          "Rouxinol azul",
+          "Rouxinol de papo azul",
+          "Rouxinol com plumagem real",
+          "Rouxinol de cauda longa",
+          "Rouxinol de asas solares",
+          "Rouxinol de ouro"
+        ]
+      ]
+    },
+    "druida": {
+      "image": 9,
+      "names": [
+        "Druida",
+        "Druida"
+      ],
+      "home": "Clareira das Raízes",
+      "pet": "Cervo",
+      "gear": [
+        [
+          "Galho de carvalho",
+          "Vara de aveleira",
+          "Cajado com brotos",
+          "Cajado de vinhas",
+          "Cajado florido",
+          "Cajado de frutos",
+          "Cajado de seiva",
+          "Cajado de raízes vivas",
+          "Cajado da árvore anciã",
+          "Árvore do Mundo"
+        ],
+        [
+          "Túnica de linho",
+          "Túnica de folhas",
+          "Manto de musgo",
+          "Capa de casca",
+          "Couro de cortiça",
+          "Traje de vinhas",
+          "Traje do bosque",
+          "Manto de pétalas",
+          "Manto das raízes",
+          "Vestes das Quatro Estações"
+        ],
+        [
+          "Coroa de ramos",
+          "Coroa de hera",
+          "Coroa com folhas",
+          "Coroa de carvalho",
+          "Galhada de cedro",
+          "Galhada de musgo",
+          "Galhada de botões",
+          "Galhada florida",
+          "Galhada de frutos",
+          "Coroa da Primavera"
+        ],
+        [
+          "Filhote de cervo",
+          "Cervo malhado",
+          "Cervo com sineta",
+          "Cervo de chifres curtos",
+          "Cervo de musgo",
+          "Cervo de casca",
+          "Cervo de galhada verde",
+          "Cervo de galhada florida",
+          "Cervo das quatro estações",
+          "Cervo da floresta ancestral"
+        ]
+      ]
+    },
+    "monge": {
+      "image": 10,
+      "names": [
+        "Monge",
+        "Monja"
+      ],
+      "home": "Mosteiro do Vento",
+      "pet": "Macaco",
+      "gear": [
+        [
+          "Faixas de linho",
+          "Faixas de algodão",
+          "Faixas trançadas",
+          "Ataduras tingidas",
+          "Ataduras com selos",
+          "Faixas de oração",
+          "Manoplas de bambu",
+          "Punhos de jade",
+          "Punhos de escamas",
+          "Punhos do Dragão"
+        ],
+        [
+          "Túnica simples",
+          "Túnica com faixa",
+          "Faixa açafrão",
+          "Hábito de treino",
+          "Hábito do vale",
+          "Hábito bordado",
+          "Túnica do cume",
+          "Túnica de nuvens",
+          "Manto de seda branca",
+          "Manto do Vento Celeste"
+        ],
+        [
+          "Contas de madeira",
+          "Contas polidas",
+          "Contas de sândalo",
+          "Rosário de âmbar",
+          "Rosário de jade",
+          "Contas de cristal",
+          "Rosário do vento",
+          "Rosário flutuante",
+          "Contas em órbita",
+          "Círculo do Equilíbrio"
+        ],
+        [
+          "Macaco jovem",
+          "Macaco curioso",
+          "Macaco com faixa",
+          "Macaco de rabo longo",
+          "Macaco de pelo branco",
+          "Macaco com sino",
+          "Macaco de manto",
+          "Macaco com rosário",
+          "Macaco do vento",
+          "Macaco das nuvens"
+        ]
+      ]
+    },
+    "gnomo": {
+      "image": 11,
+      "names": [
+        "Gnomo Inventor",
+        "Gnoma Inventora"
+      ],
+      "home": "Oficina das Engrenagens",
+      "pet": "Besouro mecânico",
+      "gear": [
+        [
+          "Chave de oficina",
+          "Chave de ferro",
+          "Chave de latão",
+          "Chave de catraca",
+          "Chave articulada",
+          "Chave de torque",
+          "Chave de vapor",
+          "Chave de núcleo azul",
+          "Chave astronômica",
+          "Engrenagem do Tempo"
+        ],
+        [
+          "Avental com bolsos",
+          "Avental de oficina",
+          "Colete de ferramentas",
+          "Colete com correias",
+          "Placas de cobre",
+          "Couraça de pistões",
+          "Armadura a vapor",
+          "Exoesqueleto leve",
+          "Exoesqueleto de precisão",
+          "Armadura de relojoaria"
+        ],
+        [
+          "Lupa simples",
+          "Lupa de latão",
+          "Óculos de precisão",
+          "Óculos de relojoeiro",
+          "Monóculo de cristal",
+          "Lente de aumento duplo",
+          "Visor de engrenagens",
+          "Visor telescópico",
+          "Visor astronômico",
+          "Lente do Tempo"
+        ],
+        [
+          "Besouro de lata",
+          "Besouro de latão",
+          "Besouro de corda",
+          "Besouro com pinças",
+          "Besouro de asas móveis",
+          "Besouro a vapor",
+          "Besouro de asas de vidro",
+          "Besouro de cristal",
+          "Besouro astronômico",
+          "Besouro do Tempo"
+        ]
+      ]
+    },
+    "necromante": {
+      "image": 12,
+      "names": [
+        "Necromante",
+        "Necromante"
+      ],
+      "home": "Criptas de Sal",
+      "pet": "Corvo",
+      "gear": [
+        [
+          "Crânio de osso",
+          "Crânio gravado",
+          "Crânio com runas",
+          "Caveira de ônix",
+          "Caveira com chamas",
+          "Crânio de espectro",
+          "Caveira de cristal",
+          "Caveira do véu",
+          "Crânio coroado",
+          "Oráculo das Almas"
+        ],
+        [
+          "Túnica cinza",
+          "Túnica com capuz",
+          "Manto de luto",
+          "Capa de veludo negro",
+          "Traje de ossos",
+          "Manto de cinzas",
+          "Capa de névoa",
+          "Veste espectral",
+          "Manto dos espíritos",
+          "Vestes do Além"
+        ],
+        [
+          "Fivela de osso",
+          "Broche de marfim",
+          "Broche de crânio",
+          "Fivela de ônix",
+          "Broche de jade",
+          "Selo da névoa",
+          "Broche do véu",
+          "Selo espectral",
+          "Olho das almas",
+          "Selo do Silêncio"
+        ],
+        [
+          "Corvo no ninho",
+          "Corvo curioso",
+          "Corvo de bico cinza",
+          "Corvo de anilha",
+          "Corvo de olhos verdes",
+          "Corvo da cripta",
+          "Corvo de penas de jade",
+          "Corvo de bruma",
+          "Corvo de asas espectrais",
+          "Arauto do Além"
+        ]
+      ]
+    },
+    "bruxo": {
+      "image": 13,
+      "names": [
+        "Bruxo",
+        "Bruxa"
+      ],
+      "home": "Pântano da Lua",
+      "pet": "Gato da lua",
+      "gear": [
+        [
+          "Panela de ferro",
+          "Caldeirão de barro",
+          "Caldeirão de cobre",
+          "Caldeirão de bronze",
+          "Caldeirão de lua",
+          "Caldeirão borbulhante",
+          "Caldeirão de névoa",
+          "Caldeirão de prata",
+          "Caldeirão encantado",
+          "Fonte das Poções"
+        ],
+        [
+          "Traje de linho",
+          "Túnica verde",
+          "Capa de ervas",
+          "Traje de salgueiro",
+          "Manto de musgo lunar",
+          "Capa de poções",
+          "Manto de folhas vivas",
+          "Capa da noite",
+          "Traje de eclipse",
+          "Vestes da Lua Cheia"
+        ],
+        [
+          "Vassoura de palha",
+          "Vassoura de vime",
+          "Cabo de carvalho",
+          "Vassoura de bétula",
+          "Vassoura de heras",
+          "Vassoura de brumas",
+          "Vassoura alada",
+          "Vassoura de luar",
+          "Feixe de estrelas",
+          "Vento da Meia-Noite"
+        ],
+        [
+          "Gatinho preto",
+          "Gato de olhos verdes",
+          "Gato com sino",
+          "Gato de fita verde",
+          "Gato de chapéu",
+          "Gato da poção",
+          "Gato de lua",
+          "Gato entre bolhas",
+          "Gato de rastro verde",
+          "Guardião do Caldeirão"
+        ]
+      ]
+    },
+    "feiticeiro": {
+      "image": 14,
+      "names": [
+        "Feiticeiro",
+        "Feiticeira"
+      ],
+      "home": "Ilhas da Faísca",
+      "pet": "Salamandra",
+      "gear": [
+        [
+          "Esfera de vidro",
+          "Esfera de quartzo",
+          "Orbe com centelha",
+          "Orbe elétrico",
+          "Orbe com arco de luz",
+          "Orbe de plasma",
+          "Orbe de tempestade",
+          "Orbe de dois polos",
+          "Orbe do firmamento",
+          "Coração do Trovão"
+        ],
+        [
+          "Túnica azul",
+          "Túnica de seda",
+          "Manto com bordas",
+          "Casaco de índigo",
+          "Manto de faíscas",
+          "Traje do relâmpago",
+          "Veste do vendaval",
+          "Manto de raios",
+          "Manto ionizado",
+          "Traje dos Céus"
+        ],
+        [
+          "Fita de testa",
+          "Aro de cobre",
+          "Tiara de prata",
+          "Tiara de safira",
+          "Diadema de arco",
+          "Coroa elétrica",
+          "Tiara de tempestade",
+          "Coroa de raios",
+          "Aurora de safira",
+          "Coroa dos Polos"
+        ],
+        [
+          "Salamandra bebê",
+          "Salamandra azul",
+          "Salamandra de pintas",
+          "Salamandra de cauda clara",
+          "Salamandra de faíscas",
+          "Salamandra de cristal",
+          "Salamandra elétrica",
+          "Salamandra de fogo azul",
+          "Salamandra de plasma",
+          "Centelha dos Céus"
+        ]
+      ]
+    },
+    "cavaleiro": {
+      "image": 15,
+      "names": [
+        "Cavaleiro",
+        "Cavaleira"
+      ],
+      "home": "Muralhas do Poente",
+      "pet": "Cavalo",
+      "gear": [
+        [
+          "Espada de pajem",
+          "Espada de escudeiro",
+          "Espada de cavalaria",
+          "Espada de guarda larga",
+          "Espada de torneio",
+          "Lâmina de aço real",
+          "Fio de prata",
+          "Lâmina do brasão",
+          "Espada da ordem",
+          "Juramento Real"
+        ],
+        [
+          "Gibão de montaria",
+          "Colete com fivela",
+          "Cota de cavaleiro",
+          "Peitoral de torneio",
+          "Placas do castelo",
+          "Armadura com capa",
+          "Placas de prata",
+          "Armadura do brasão",
+          "Armadura da ordem",
+          "Placas da Coroa"
+        ],
+        [
+          "Flâmula simples",
+          "Flâmula vermelha",
+          "Bandeirola bordada",
+          "Estandarte listrado",
+          "Estandarte de leão",
+          "Bandeira de seda",
+          "Estandarte da muralha",
+          "Bandeira do reino",
+          "Estandarte da ordem",
+          "Pavilhão Real"
+        ],
+        [
+          "Potro branco",
+          "Potro de crina longa",
+          "Cavalo de rédea",
+          "Cavalo com sela",
+          "Cavalo de torneio",
+          "Cavalo com caparazão",
+          "Cavalo de armadura",
+          "Cavalo da ordem",
+          "Cavalo de crina dourada",
+          "Corcel do Poente"
+        ]
+      ]
+    },
+    "alquimista": {
+      "image": 16,
+      "names": [
+        "Alquimista",
+        "Alquimista"
+      ],
+      "home": "Botica dos Cristais",
+      "pet": "Autômato",
+      "gear": [
+        [
+          "Frasco de ensaio",
+          "Ampola de vidro",
+          "Frasco de cobre",
+          "Frasco de destilação",
+          "Frasco de rubi",
+          "Elixir borbulhante",
+          "Elixir iridescente",
+          "Poção de cristal",
+          "Elixir da transmutação",
+          "Essência Filosofal"
+        ],
+        [
+          "Avental branco",
+          "Avental de lona",
+          "Traje de botica",
+          "Jaleco com bolsos",
+          "Avental alquímico",
+          "Traje de vapor",
+          "Jaleco de cobre",
+          "Capa de reagentes",
+          "Traje de transmutação",
+          "Vestes da Grande Obra"
+        ],
+        [
+          "Cinto de corda",
+          "Cinto de couro",
+          "Cinto de frascos",
+          "Cinto de tubos",
+          "Bolsa de reagentes",
+          "Cinto de cristais",
+          "Cinto de essências",
+          "Cinto de elixires",
+          "Cinto de ouro vivo",
+          "Ouroboros"
+        ],
+        [
+          "Autômato de mola",
+          "Autômato de cobre",
+          "Autômato de lupa",
+          "Autômato de frascos",
+          "Autômato de caldeira",
+          "Autômato destilador",
+          "Autômato de cristal",
+          "Autômato de núcleo rosa",
+          "Autômato dourado",
+          "Coração de Ouro"
+        ]
+      ]
+    },
+    "samurai": {
+      "image": 17,
+      "names": [
+        "Samurai",
+        "Samurai"
+      ],
+      "home": "Vale do Bordo",
+      "pet": "Raposa",
+      "gear": [
+        [
+          "Espada de bambu",
+          "Espada de madeira",
+          "Katana de treino",
+          "Katana de aço",
+          "Katana temperada",
+          "Lâmina escarlate",
+          "Katana de seda",
+          "Lâmina do outono",
+          "Katana do nascente",
+          "Corte do Sol Vermelho"
+        ],
+        [
+          "Traje de algodão",
+          "Traje de treino",
+          "Colete de couro",
+          "Couraça de lâminas",
+          "Armadura de laca",
+          "Placas escarlates",
+          "Armadura com brasão",
+          "Placas do bordo",
+          "Armadura do clã",
+          "Traje do Sol Nascente"
+        ],
+        [
+          "Faixa de testa",
+          "Faixa bordada",
+          "Elmo de couro",
+          "Elmo de ferro",
+          "Elmo com crista",
+          "Elmo de laca",
+          "Elmo com chifres",
+          "Elmo de lua",
+          "Elmo de ouro",
+          "Coroa do Bordo"
+        ],
+        [
+          "Raposinha",
+          "Raposa ruiva",
+          "Raposa com folha",
+          "Raposa de patas negras",
+          "Raposa de cachecol",
+          "Raposa de cauda dupla",
+          "Raposa de três caudas",
+          "Raposa de cinco caudas",
+          "Raposa de sete caudas",
+          "Raposa de Nove Caudas"
+        ]
+      ]
+    },
+    "ninja": {
+      "image": 18,
+      "names": [
+        "Ninja",
+        "Ninja"
+      ],
+      "home": "Telhados da Lua",
+      "pet": "Pantera",
+      "gear": [
+        [
+          "Estrela de treino",
+          "Estrela de ferro",
+          "Estrela de aço",
+          "Shuriken de prata",
+          "Shuriken de quatro pontas",
+          "Shuriken de obsidiana",
+          "Lâminas gêmeas",
+          "Estrela do eclipse",
+          "Shuriken do vazio",
+          "Estrela da Noite Eterna"
+        ],
+        [
+          "Traje leve",
+          "Traje de índigo",
+          "Traje de infiltração",
+          "Túnica acolchoada",
+          "Capa de sombra",
+          "Traje de fumaça",
+          "Véu de névoa",
+          "Manto do eclipse",
+          "Traje sem reflexo",
+          "Manto da Noite Eterna"
+        ],
+        [
+          "Lenço simples",
+          "Lenço escuro",
+          "Máscara de tecido",
+          "Máscara de couro",
+          "Máscara de ônix",
+          "Máscara da lua",
+          "Máscara silenciosa",
+          "Máscara do eclipse",
+          "Máscara do vazio",
+          "Rosto Invisível"
+        ],
+        [
+          "Pantera filhote",
+          "Pantera curiosa",
+          "Pantera de passos leves",
+          "Pantera de olhos de ouro",
+          "Pantera de lenço",
+          "Pantera de garras longas",
+          "Pantera da névoa",
+          "Pantera do eclipse",
+          "Pantera de sombra",
+          "Sentinela do Vazio"
+        ]
+      ]
+    },
+    "cacador": {
+      "image": 19,
+      "names": [
+        "Caçador",
+        "Caçadora"
+      ],
+      "home": "Trilha dos Pinheiros",
+      "pet": "Cão",
+      "gear": [
+        [
+          "Besta de madeira",
+          "Besta de freixo",
+          "Besta de ferro",
+          "Besta com mira",
+          "Besta de repetição",
+          "Besta com manivela",
+          "Besta de aço verde",
+          "Besta da mata",
+          "Besta da grande trilha",
+          "Olho da Floresta"
+        ],
+        [
+          "Camisa de trilha",
+          "Colete de linho",
+          "Jaqueta de couro",
+          "Colete com bolsos",
+          "Capa de peles",
+          "Traje de camuflagem",
+          "Manto de pinheiros",
+          "Traje do vale",
+          "Capa do rastreador",
+          "Vestes da Mata Profunda"
+        ],
+        [
+          "Laço de corda",
+          "Armadilha de galhos",
+          "Armadilha de rede",
+          "Rede de contrapeso",
+          "Armadilha de mola",
+          "Rede de seda",
+          "Laço de vento",
+          "Rede de vinhas",
+          "Laço da floresta",
+          "Teia do Horizonte"
+        ],
+        [
+          "Cachorrinho",
+          "Cão de orelhas longas",
+          "Cão de coleira verde",
+          "Cão farejador",
+          "Cão com alforjes",
+          "Cão de resgate",
+          "Cão com capa",
+          "Cão de faro mágico",
+          "Cão de pegadas de luz",
+          "Guardião da Trilha"
+        ]
+      ]
+    }
+  },
+  "guides": {
+    "ChatGPT": {
+      "image": 0,
+      "name": "Prosa",
+      "items": [
+        "Centelha",
+        "Pavio",
+        "Chama",
+        "Lamparina",
+        "Lanterna de cobre",
+        "Cristal de voz",
+        "Luz de âmbar",
+        "Chamas gêmeas",
+        "Farol de cristal",
+        "Luz das Mil Vozes"
+      ]
+    },
+    "GitHub Copilot": {
+      "image": 1,
+      "name": "Asa",
+      "items": [
+        "Broche",
+        "Hélice",
+        "Óculos de voo",
+        "Cachecol",
+        "Asas de cobre",
+        "Asas duplas",
+        "Avião de prata",
+        "Rastro de vento",
+        "Asas de luz",
+        "Asas do Horizonte"
+      ]
+    },
+    "OpenAI Codex": {
+      "image": 2,
+      "name": "Códice",
+      "items": [
+        "Folha",
+        "Caderno",
+        "Fita de leitura",
+        "Capa de couro",
+        "Fecho de bronze",
+        "Páginas douradas",
+        "Capa de runas",
+        "Tomo flutuante",
+        "Letras de luz",
+        "Livro das Mil Páginas"
+      ]
+    },
+    "Google Gemini": {
+      "image": 3,
+      "name": "Castor e Pólux",
+      "items": [
+        "Poeira estelar",
+        "Duas faíscas",
+        "Estrelas gêmeas",
+        "Órbita de cobre",
+        "Órbita de prata",
+        "Astrolábio",
+        "Anéis celestes",
+        "Coroa binária",
+        "Eclipse duplo",
+        "Constelação de Gêmeos"
+      ]
+    },
+    "Claude": {
+      "image": 4,
+      "name": "Soneto",
+      "items": [
+        "Gota de tinta",
+        "Ponta de pena",
+        "Pena lilás",
+        "Tinteiro",
+        "Pena de prata",
+        "Verso dourado",
+        "Pluma de cristal",
+        "Tinta lunar",
+        "Verso de luz",
+        "Soneto das Estrelas"
+      ]
+    },
+    "Cursor": {
+      "image": 5,
+      "name": "Seta",
+      "items": [
+        "Ponto",
+        "Traço",
+        "Ponta de aço",
+        "Seta de cobre",
+        "Seta de prata",
+        "Duplo contorno",
+        "Fio de luz",
+        "Prisma",
+        "Rastro de estrelas",
+        "Seta do Infinito"
+      ]
+    },
+    "Perplexity": {
+      "image": 6,
+      "name": "Enigma",
+      "items": [
+        "Ponto de luz",
+        "Interrogação",
+        "Vidro polido",
+        "Lente de bronze",
+        "Lente dupla",
+        "Lente de prata",
+        "Cristal verde",
+        "Lente da noite",
+        "Prisma solar",
+        "Enigma das Mil Faces"
+      ]
+    },
+    "DeepSeek": {
+      "image": 7,
+      "name": "Sonda",
+      "items": [
+        "Bolha",
+        "Visor",
+        "Capacete de cobre",
+        "Farol marinho",
+        "Cristal azul",
+        "Concha de prata",
+        "Visor profundo",
+        "Cristal das marés",
+        "Luz abissal",
+        "Pérola do Abismo"
+      ]
+    }
+  },
+  "milestones": [
+    1,
+    3,
+    5,
+    10,
+    15,
+    25,
+    40,
+    60,
+    80,
+    100
+  ]
+}

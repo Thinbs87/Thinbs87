@@ -1,8 +1,14 @@
-# DevQuest 2 · GitHub profile kit
+# DevQuest · Guilda do desenvolvedor
 
 Transforme a prática registrada no Git em uma jornada de aprendizado. Quem visita o perfil vê primeiro projetos e tecnologias. Quem quer explorar o jogo pode abrir o diário, conferir o radar, comparar equipamentos e conhecer as conquistas. Projeto educacional desenvolvido com assistência de IA.
 
 **[Como funciona por dentro](GUIA.md)** · [Exemplo de configuração](exemplo.json) · [Como contribuir](CONTRIBUTING.md) · [Licença MIT](LICENSE)
+
+## Personagem e desafios
+
+Escolha a classe e o sexo em `personagem`, no arquivo [progresso.json](progresso.json). A ilustração, o companheiro e o conjunto de equipamentos acompanham a escolha. Veja [as 20 classes, os auxiliares e os critérios](GUILDA.md). Mantenha o arquivo miniatures.zip junto ao gerador. As imagens são lidas diretamente do pacote.
+
+O diário em quests.md mostra desafios pendentes e quanto XP falta. Se aparecer “Evidence already recorded”, a evidência está salva. Continue praticando até a meta de XP. Uma auditoria por teclado ainda exige confirmação de quem testou a página.
 
 ## Experimente em cinco minutos
 

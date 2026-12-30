@@ -1,4 +1,6 @@
 {
+  "personagem": {"classe": "mago", "sexo": "masculino"},
+  "repos_da_guilda": ["DevQuest"],
   "cursos_concluidos": [
     [
       "Lógica de Programação",
