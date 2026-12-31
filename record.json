@@ -14,10 +14,10 @@
     "Consistency": 9,
     "Data architect": 0,
     "Data keeper": 0,
-    "Discipline": 25,
+    "Discipline": 26,
     "Final quest": 0,
     "First class": 0,
-    "First commit": 104,
+    "First commit": 105,
     "First contract": 0,
     "First design": 6,
     "From scratch": 0,
@@ -28,14 +28,14 @@
     "Hello World": 1,
     "International": 0,
     "It\u2019s alive": 1,
-    "Keyboard warrior": 104,
+    "Keyboard warrior": 105,
     "Knowledge seeker": 6,
     "Live audience": 0,
     "Maintainer": 0,
     "Mentor": 0,
     "On fire": 0,
     "Open source": 0,
-    "Page maker": 6,
+    "Page maker": 7,
     "Polyglot": 4,
     "Practice": 0,
     "Quality guardian": 1,
@@ -57,10 +57,10 @@
   "guild": {
     "active": 12,
     "aides": {
-      "OpenAI Codex": 2
+      "OpenAI Codex": 4
     },
     "bond": 6,
-    "commits": 111
+    "commits": 113
   },
   "latest": "Automator",
   "level": 23,
@@ -95,7 +95,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ],
     "Java": [],
     "JavaScript": [
@@ -131,7 +132,7 @@
     "Docker": 0,
     "Git": 890,
     "GitHub": 1325,
-    "HTML": 1363,
+    "HTML": 1468,
     "Java": 0,
     "JavaScript": 12,
     "Linux": 0,

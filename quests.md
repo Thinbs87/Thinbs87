@@ -1,6 +1,6 @@
 # DevQuest · Quest book
 
-2026-12-30 · UTC−3 · Thinbs87
+2026-12-31 · UTC−3 · Thinbs87
 
 ## Level requirements
 
@@ -111,13 +111,11 @@
 
 ## Next challenges
 
-### HTML · 7/10 · Keyboard accessibility audit
+### HTML · 8/10 · Metadata and SEO
 
-Use Tab and Shift+Tab to visit links and controls. Check the focus indicator. Open the menu with Enter or Space, then close it and check where focus goes. An ARIA attribute alone cannot verify this test.
+Write a descriptive page title, a meta description and the correct document language. Check the published page.
 
-This audit requires confirmation. After testing, add 7 to the HTML list in missoes_comprovadas.
-
-XP requirement met. Evidence pending.
+Still needed: 232 XP. Evidence pending.
 
 ### CSS · 7/10 · Grid layout
 
@@ -163,14 +161,14 @@ Your highest unlocked skill level determines the displayed set. XP breaks ties.
 
 | Skill | Tier | Weapon | Outfit | Accessory |
 |---|---:|---|---|---|
-| **HTML** | 6 | Grimório de prata | Manto de seda | Chapéu de luas |
-| CSS | 6 | Grimório de prata | Manto de seda | Chapéu de luas |
-| Python | 4 | Tomo com fecho | Robe com capuz | Chapéu com pluma |
-| JavaScript | 1 | Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
-| Git | 1 | Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
-| GitHub | 2 | Caderno de couro | Túnica de aprendiz | Chapéu com fita |
-| Logic | 3 | Tomo encadernado | Robe de veludo | Chapéu com fivela |
-| Accessibility | 1 | Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
+| **HTML** | 7 | Grimório das Estruturas · Tomo de tinta viva | Manto de luas | Chapéu de astros |
+| CSS | 6 | Grimório das Cascatas · Grimório de prata | Manto de seda | Chapéu de luas |
+| Python | 4 | Grimório da Serpente · Tomo com fecho | Robe com capuz | Chapéu com pluma |
+| JavaScript | 1 | Grimório da Centelha · Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
+| Git | 1 | Grimório dos Ramos · Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
+| GitHub | 2 | Grimório da Lua de Prata · Caderno de couro | Túnica de aprendiz | Chapéu com fita |
+| Logic | 3 | Grimório do Labirinto · Tomo encadernado | Robe de veludo | Chapéu com fivela |
+| Accessibility | 1 | Grimório da Luz Aberta · Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
 
 ### Ten stages
 
@@ -189,13 +187,13 @@ Your highest unlocked skill level determines the displayed set. XP breaks ties.
 
 Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
-- Códice · OpenAI Codex · 2 credited commits · 1/10 · Folha
+- Códice · OpenAI Codex · 4 credited commits · 2/10 · Caderno
 
 ## Skills
 
 
 <details>
-<summary>HTML · Shield · 6/10 · 1363 XP</summary>
+<summary>HTML · Grimório das Estruturas · 7/10 · 1468 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Links, lists and images · evidence recorded
@@ -203,7 +201,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 - ✓ 4 · Explorer · 220 XP · Tables and forms · evidence recorded
 - ✓ 5 · Builder · 400 XP · Publish an original site · evidence recorded
 - ✓ 6 · Developer · 700 XP · Multi-page navigation · evidence recorded
-- ○ 7 · Specialist · 1100 XP · Keyboard accessibility audit · pending
+- ✓ 7 · Specialist · 1100 XP · Keyboard accessibility audit · evidence recorded
 - ○ 8 · Expert · 1700 XP · Metadata and SEO · pending
 - ○ 9 · Master · 2500 XP · Validate and optimize · pending
 - ○ 10 · Legendary · 3600 XP · Maintain an accessible site · pending
@@ -212,7 +210,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>CSS · Cloak · 6/10 · 987 XP</summary>
+<summary>CSS · Grimório das Cascatas · 6/10 · 987 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Style a page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Color and typography · evidence recorded
@@ -229,7 +227,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Python · Familiar · 4/10 · 308 XP</summary>
+<summary>Python · Grimório da Serpente · 4/10 · 308 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First program · evidence recorded
 - ✓ 2 · Novice · 40 XP · Variables and operators · evidence recorded
@@ -246,7 +244,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>JavaScript · Sword · 1/10 · 12 XP</summary>
+<summary>JavaScript · Grimório da Centelha · 1/10 · 12 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First script · evidence recorded
 - ○ 2 · Novice · 40 XP · Variables and operators · evidence recorded
@@ -263,7 +261,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>TypeScript · Crystal · 0/10 · 0 XP</summary>
+<summary>TypeScript · Grimório dos Prismas · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · Typed variable · pending
 - ○ 2 · Novice · 40 XP · Interfaces · pending
@@ -280,7 +278,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>React · Orbit · 0/10 · 0 XP</summary>
+<summary>React · Grimório das Órbitas · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · First component · pending
 - ○ 2 · Novice · 40 XP · Props · pending
@@ -297,7 +295,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Node.js · Rune · 0/10 · 0 XP</summary>
+<summary>Node.js · Grimório dos Brotos · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · Run a script · pending
 - ○ 2 · Novice · 40 XP · Modules · pending
@@ -314,7 +312,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>SQL · Tome · 0/10 · 0 XP</summary>
+<summary>SQL · Grimório dos Registros · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · First query · pending
 - ○ 2 · Novice · 40 XP · Filters · pending
@@ -331,7 +329,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Java · Helm · 0/10 · 0 XP</summary>
+<summary>Java · Grimório da Chama · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · First class · pending
 - ○ 2 · Novice · 40 XP · Types · pending
@@ -348,7 +346,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Git · Boots · 1/10 · 890 XP</summary>
+<summary>Git · Grimório dos Ramos · 1/10 · 890 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First commit · evidence recorded
 - ○ 2 · Novice · 40 XP · History · pending
@@ -365,7 +363,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>GitHub · Beacon · 2/10 · 1325 XP</summary>
+<summary>GitHub · Grimório da Lua de Prata · 2/10 · 1325 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First public repository · evidence recorded
 - ✓ 2 · Novice · 40 XP · README · evidence recorded
@@ -382,7 +380,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Logic · Insight · 3/10 · 500 XP</summary>
+<summary>Logic · Grimório do Labirinto · 3/10 · 500 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Sequence · evidence recorded
 - ✓ 2 · Novice · 40 XP · Variables · evidence recorded
@@ -399,7 +397,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>PostgreSQL · Key · 0/10 · 0 XP</summary>
+<summary>PostgreSQL · Grimório do Marfim · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · Create database · pending
 - ○ 2 · Novice · 40 XP · Tables · pending
@@ -416,7 +414,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Docker · Gauntlet · 0/10 · 0 XP</summary>
+<summary>Docker · Grimório dos Mares · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · Run container · pending
 - ○ 2 · Novice · 40 XP · Image · pending
@@ -433,7 +431,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Linux · Compass · 0/10 · 0 XP</summary>
+<summary>Linux · Grimório do Sol Negro · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · Shell · pending
 - ○ 2 · Novice · 40 XP · Paths · pending
@@ -450,7 +448,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>REST · Portal · 0/10 · 0 XP</summary>
+<summary>REST · Grimório dos Elos · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · HTTP request · pending
 - ○ 2 · Novice · 40 XP · Methods · pending
@@ -467,7 +465,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Testing · Lens · 0/10 · 0 XP</summary>
+<summary>Testing · Grimório da Inspeção · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · First test · pending
 - ○ 2 · Novice · 40 XP · Assertions · pending
@@ -484,7 +482,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Cloud · Wings · 0/10 · 0 XP</summary>
+<summary>Cloud · Grimório dos Céus · 0/10 · 0 XP</summary>
 
 - ○ 1 · Initiate · 10 XP · First deployment · pending
 - ○ 2 · Novice · 40 XP · Storage · pending
@@ -501,7 +499,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Accessibility · Halo · 1/10 · 10 XP</summary>
+<summary>Accessibility · Grimório da Luz Aberta · 1/10 · 10 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Image alternatives · evidence recorded
 - ○ 2 · Novice · 40 XP · Labels · evidence recorded
@@ -521,7 +519,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 | Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |
 |---|---:|---:|---:|---:|---:|
-| HTML | 375 | 350 | 638 | 0 | 1363 |
+| HTML | 375 | 350 | 638 | 105 | 1468 |
 | CSS | 375 | 350 | 262 | 0 | 987 |
 | Python | 250 | 0 | 58 | 0 | 308 |
 | JavaScript | 0 | 0 | 12 | 0 | 12 |
@@ -530,7 +528,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 | Logic | 500 | 0 | 0 | 0 | 500 |
 | Accessibility | 0 | 0 | 0 | 10 | 10 |
 
-Skills: 5395 XP · General project credit: 700 XP · Badges: 925 XP · Total: 7020 XP
+Skills: 5500 XP · General project credit: 700 XP · Badges: 925 XP · Total: 7125 XP
 - DevQuest: 700 XP toward character only
 
 ## Courses
