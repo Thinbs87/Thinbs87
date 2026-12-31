@@ -117,6 +117,7 @@ HINTS = {
 
 
 def journal(player, party, levels, xp, proof, trails, steps):
+    from guild_view import weapon
     focus = featured(levels, xp)
     lines = ["## Next challenges", ""]
     for t in trails:
@@ -139,7 +140,7 @@ def journal(player, party, levels, xp, proof, trails, steps):
               "", "| Skill | Tier | Weapon | Outfit | Accessory |", "|---|---:|---|---|---|"]
     for t, lv in levels.items():
         if lv:
-            gear = " | ".join(slot[lv-1] for slot in player["gear"][:3])
+            gear = weapon(player, t) + " · " + " | ".join(slot[lv-1] for slot in player["gear"][:3])
             lines.append(f"| {'**'+t+'**' if t == focus else t} | {lv} | {gear} |")
     lines += ["", "### Ten stages", "", "| Tier | Weapon | Outfit | Accessory | Companion | Commits |",
               "|---:|---|---|---|---|---:|"]

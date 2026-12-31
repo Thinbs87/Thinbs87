@@ -30,7 +30,12 @@ I’m building my programming foundation through courses at Curso em Vídeo, inc
 
 ## My learning journey
 
-![DevQuest · XP](https://raw.githubusercontent.com/Thinbs87/Thinbs87/output/hero.svg)
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Thinbs87/Thinbs87/output/hero-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Thinbs87/Thinbs87/output/hero.svg" alt="DevQuest · XP">
+</picture>
+
+[Download the interactive guild · Open the HTML file in your browser](https://github.com/Thinbs87/Thinbs87/raw/refs/heads/output/Guilda.html)
 
 These personal goals combine practice and recorded milestones. They do not indicate professional seniority.
 

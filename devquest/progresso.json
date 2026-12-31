@@ -128,7 +128,7 @@
       ]
     }
   ],
-  "missoes_comprovadas": {},
+  "missoes_comprovadas": {"HTML": [7]},
   "eventos": [
     [
       "automation",

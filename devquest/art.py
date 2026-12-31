@@ -7,6 +7,7 @@ import re
 from zipfile import ZipFile
 
 import guild
+import guild_view
 
 ROOT = Path(__file__).resolve().parent
 sprites = [line.split("|")[0] for line in (ROOT/"trilhas.txt").read_text(encoding="utf-8-sig").splitlines()]
@@ -18,13 +19,14 @@ ROMAN = ("–","I","II","III","IV","V","VI","VII","VIII","IX","X")
 
 @lru_cache(maxsize=160)
 def asset(key):
-    with ZipFile(ROOT / "miniatures.zip") as archive:
+    source = "arms" if key.startswith("arm-") else "forms" if key.startswith(("man-", "woman-")) else "miniatures"
+    with ZipFile(ROOT / (source + ".zip")) as archive:
         return b64encode(archive.read(key+".jpg")).decode("ascii")
 
 
 def pack(svg):
     """Include each referenced bitmap once, even in the 190-item armory."""
-    keys = sorted(set(re.findall(r'href="#dq-([a-z]+-\d\d)"', svg)))
+    keys = sorted(set(re.findall(r'href="#dq-([a-z]+-\d\d(?:-\d\d)?)"', svg)))
     if not keys:
         return svg
     defs = '<defs><clipPath id="round"><circle cx="50" cy="50" r="48"/></clipPath>'
@@ -124,52 +126,85 @@ class Panel:
 def hero(folder, player, party, *, name, note, level, title, points, floor, target, goal,
          levels, xp, badges, days, courses, latest):
     aides = sorted(party["aides"].items(), key=lambda item: (-item[1],item[0]))
-    p = Panel("DEVQUEST     /     "+name, 538+118*((len(aides)+2)//3), note)
     image, tier = player["image"], party["bond"]
     focus = guild.featured(levels, xp)
     n = levels[focus]
-    p.add(picture(player["portrait"],image,26,69,248))
-    p.box(26,299,248,51,"#332955",12)
-    p.text(150,332,player["name"],23,GOLD,700,"middle",227)
-    p.text(305,92,"LEVEL "+str(level).zfill(2)+"     /     "+title.upper(),17,LILAC,700,width=655)
-    p.text(303,144,f"{points:,} XP",42,WHITE,700,width=320)
-    remaining = max(0, target-points)
-    p.text(960,141,("Maximum level" if level==100 else f"{remaining:,} XP to level {level+1}" if remaining else "XP ready"),18,MINT,700,"end",300)
-    p.meter(305,162,655,(points-floor)/max(1,target-floor) if level<100 else 1)
-    p.text(305,203,"NEXT CHALLENGE" if level<100 else "JOURNEY COMPLETE",14,GOLD,700)
-    p.text(960,203,"✓ Requirement met" if goal[0] else "In progress",15,MINT if goal[0] else GOLD,600,"end")
-    p.text(305,232,goal[1],21,WHITE,700,width=652)
-    for i,(value,label) in enumerate(((days,"Active days"),(courses,"Courses"),(badges,"Badges"),(sum(bool(v) for v in levels.values()),"Active skills"))):
-        x = 305 + 167*i
-        p.box(x,251,154,67)
-        p.text(x+14,281,value,24,WHITE,700)
-        p.text(x+14,305,label,15,DIM)
-    p.text(305,345,"Latest badge   ·   "+latest,16,DIM,500,width=620)
+    featured = list(dict.fromkeys(t for t in [focus, *sprites] if levels.get(t)))[:3]
     idx = sum(party["active"] >= start for start,*_ in guild.FINISHES)-1
     _,finish,color = guild.FINISHES[idx]
-    p.box(25,370,421,145,"#111930")
     pet = ("owl",tier-1) if image==3 else ("pet",image)
-    p.add(seal(*pet,tier,35,378,127,color,idx))
-    p.text(175,400,"COMPANION    /    "+ROMAN[tier],14,color,700)
-    p.text(175,431,player["gear"][3][tier-1],20,WHITE,700,width=253)
-    p.text(175,462,f"{party['commits']:,} commits",17,DIM,600)
-    p.text(175,491,f"{finish}  ·  {party['active']}/28 days",16,color,600,width=253)
-    p.box(460,370,515,145,"#111930")
-    p.text(480,399,"EQUIPPED    /    "+(focus+"    ·    "+ROMAN[n] if n else "Locked"),15,GOLD,700)
-    for j,kind in enumerate(("weapon","outfit","relic")):
-        x = 550+j*166
-        p.add(seal(kind,image,n,x-36,407,72))
-        p.text(x,499,player["gear"][j][n-1] if n else "—",15,WHITE,600,"middle",154)
-    for k,(tool,amount) in enumerate(aides):
-        rank = guild.stage(amount,guild.GUIDE_MARKS)
-        guide = guild.GUIDES[tool]
-        x,y = 25+321*(k%3),531+118*(k//3)
-        p.box(x,y,308,103,"#171f39")
-        p.add(seal("aid",guide["image"],rank,x+8,y+9,85))
-        p.text(x+101,y+29,guide["name"]+"  ·  "+ROMAN[rank],18,inks[rank],700,width=195)
-        p.text(x+101,y+55,guide["items"][rank-1],16,WHITE,600,width=195)
-        p.text(x+101,y+80,tool+"  ·  "+str(amount),15,DIM,width=195)
-    p.save(folder,"hero")
+    body = "woman" if player["portrait"]=="female" else "man"
+    remaining = max(0, target-points)
+    next_level = "Maximum level" if level==100 else f"{remaining:,} XP to level {level+1}" if remaining else "XP ready"
+
+    for mobile in (False, True):
+        columns = 1 if mobile else 2
+        start = 1240 if mobile else 722
+        height = start + 110*((len(aides)+columns-1)//columns) + 12
+        p = Panel("DEVQUEST     /     "+name, height*(2 if mobile else 1), note)
+        if mobile:
+            p.add('<g transform="scale(2)">')
+        # Each illustration is 4:5. Keep the boots and companion inside the frame.
+        h = 414 if mobile else 483
+        x = 250 if mobile else 225
+        top = 40 if mobile else 70
+        p.box(x-.40*h,top,.8*h,h,"#0b1125",18)
+        p.add(picture(body,image,x-h*.5,top,h))
+        p.box(x-116,top+h-32,232,40,"#35284e",18)
+        p.text(x,top+h-5,player["name"],24,GOLD,700,"middle",210)
+
+        start_x, y, w = (20,502,460) if mobile else (445,98,525)
+        p.text(start_x,y,f"LEVEL {level:02}    /    {title.upper()}",18,LILAC,700,width=w)
+        p.text(start_x,y+46,f"{points:,} XP",36,WHITE,700,width=205)
+        p.text(start_x+w,y+44,next_level,18,MINT,700,"end",w-215)
+        p.meter(start_x,y+62,w,(points-floor)/max(1,target-floor) if level<100 else 1)
+        p.text(start_x,y+104,"NEXT CHALLENGE" if level<100 else "JOURNEY COMPLETE",15,GOLD,700)
+        p.text(start_x+w,y+104,"Requirement met" if goal[0] else "In progress",16,MINT if goal[0] else GOLD,600,"end")
+        p.text(start_x,y+132,goal[1],20,WHITE,700,width=w)
+        for i,t in enumerate(featured):
+            x = start_x+i*(w+9)/3
+            width = (w-18)/3
+            p.box(x,y+151,width,222,"#10172d")
+            cx = x+width/2
+            p.text(cx,y+180,t+" · "+ROMAN[levels[t]],19,inks[levels[t]],700,"middle",width-14)
+            p.add(picture(f"arm-{image:02}",sprites.index(t),cx-54,y+189,108))
+            p.text(cx,y+317,guild_view.ATLAS["weapons"][image],18,WHITE,700,"middle",width-12)
+            p.text(cx,y+339,guild_view.ATLAS["trails"][t]["suffix"],16,GOLD,600,"middle",width-12)
+            p.text(cx,y+361,f"{xp[t]:,} XP",16,DIM,600,"middle")
+        if not featured:
+            p.box(start_x,y+151,w,222)
+            p.text(start_x+w/2,y+249,"Locked",25,GOLD,700,"middle")
+            p.text(start_x+w/2,y+285,"Finish a first skill quest to equip a weapon.",17,DIM,500,"middle",w-20)
+        p.text(start_x,y+403,f"{days} active days   ·   {courses} courses   ·   {badges} badges   ·   {sum(bool(v) for v in levels.values())} skills",17,WHITE,600,width=w)
+        p.text(start_x,y+433,"Latest badge   ·   "+latest,16,DIM,500,width=w)
+        y = 958 if mobile else 576
+        x = 18 if mobile else 24
+        p.box(x,y,464 if mobile else 470,132,"#111930")
+        p.add(seal(*pet,tier,x+8,y+8,114,color,idx))
+        p.text(x+134,y+28,"COMPANION    /    "+ROMAN[tier],15,color,700)
+        p.text(x+134,y+58,player["gear"][3][tier-1],21,WHITE,700,width=310)
+        p.text(x+134,y+86,f"{party['commits']:,} commits",18,DIM,600)
+        p.text(x+134,y+112,f"{finish}  ·  {party['active']}/28 days",17,color,600,width=315)
+        if mobile:
+            y += 141
+        p.box(18 if mobile else 506,y,464 if mobile else 470,132,"#111930")
+        for j,kind in enumerate(("outfit","relic"),1):
+            x = (135 if mobile else 625)+230*(j-1)
+            p.add(seal(kind,image,n,x-42,y+7,84))
+            p.text(x,y+113,player["gear"][j][n-1] if n else "Locked",17,WHITE,600,"middle",216)
+        for k,(tool,amount) in enumerate(aides):
+            rank = guild.stage(amount,guild.GUIDE_MARKS)
+            guide = guild.GUIDES[tool]
+            x,y = (18 if mobile else 24)+482*(k%columns),start+110*(k//columns)
+            p.box(x,y,464 if mobile else 470,100,"#171f39")
+            p.add(seal("aid",guide["image"],rank,x+18,y+7,86))
+            p.text(x+134,y+31,guide["name"]+"  ·  "+ROMAN[rank],21,inks[rank],700,width=310)
+            p.text(x+134,y+57,guide["items"][rank-1],17,WHITE,600,width=310)
+            p.text(x+134,y+82,tool+"  ·  "+str(amount),16,DIM,width=310)
+        if mobile:
+            p.add('</g>')
+        p.save(folder,"hero-mobile" if mobile else "hero")
+
 
 
 def evolution(folder, player, party, levels, xp, note):
@@ -177,7 +212,8 @@ def evolution(folder, player, party, levels, xp, note):
     p = Panel(player["name"]+"    /    Equipment",928,note)
     p.text(35,84,"Skill tier",16,DIM,600)
     for i,kind in enumerate(("weapon","outfit","relic")):
-        p.add(picture(kind,player["image"],159+279*i,63,55))
+        group, icon = (kind, player["image"]) if i else ("arm-%02d" % player["image"], sprites.index(focus))
+        p.add(picture(group,icon,159+279*i,63,55))
         p.text(227+279*i,97,["Weapon","Outfit","Accessory"][i],18,WHITE,700)
     for i in range(10):
         n = i+1
@@ -187,7 +223,7 @@ def evolution(folder, player, party, levels, xp, note):
         p.text(39,y+28,f"{n:02}   {stages[n]}",16,inks[n],700)
         for j in range(3):
             p.text(177+274*j,y+28,player["gear"][j][i],16,WHITE if on else DIM,700 if on else 500,width=255)
-    p.text(33,642,("Equipped  ·  "+focus+"  /  "+ROMAN[levels[focus]]) if levels[focus] else "Complete a first skill quest to equip a set.",18,GOLD,700)
+    p.text(33,642,("Equipped  ·  "+guild_view.weapon(player,focus)+"  ·  "+focus+"  /  "+ROMAN[levels[focus]]) if levels[focus] else "Complete a first skill quest to equip a set.",18,GOLD,700)
     p.text(33,696,player["pet"]+"    /    Companion bond",22,WHITE,700)
     p.text(965,696,"PUBLIC COMMITS",14,DIM,600,"end")
     for i,minimum in enumerate(guild.BONDS):

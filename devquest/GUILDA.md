@@ -1,5 +1,13 @@
 # Guilda do DevQuest
 
+## Explore a guilda
+
+Baixe `Guilda.html` da branch `output` do seu perfil e abra o arquivo em um navegador. No modo de demonstração, use `demo/Guilda.html`. A galeria funciona offline e mostra os dados da última geração. Baixe novamente para ver o progresso atualizado.
+
+Use **Trocar personagem** para experimentar as 20 classes nas duas versões de corpo inteiro. Em **Arma por tecnologia**, escolha uma das 19 trilhas ou compare as 380 combinações. O Mago tem o Grimório das Estruturas em HTML, o das Cascatas em CSS e o da Serpente em Python. Cada arma tem dez estágios. O nome da etapa, as marcas e a moldura mostram a evolução. A arte da arma identifica a classe e a tecnologia.
+
+A seleção na galeria é local. Para aplicá-la ao perfil, use **Como trocar no GitHub**. A galeria oferece a linha pronta ou uma cópia atualizada do seu arquivo de progresso. Revise a mudança antes de fazer o commit. O README mostra a trilha de maior nível e desempata pelo XP. A versão compacta entra em telas de até 620 px.
+
 ## Escolha seu personagem
 
 Edite apenas os campos `classe` e `sexo` dentro de `personagem` em [progresso.json](progresso.json). Use o identificador em letras minúsculas da tabela e escolha `feminino` ou `masculino`. Esta é a configuração inicial da Maga com sua coruja.
@@ -75,4 +83,4 @@ Cada ferramenta recebe no máximo um crédito por commit. O companheiro conta es
 
 ## Para desenvolver
 
-O catálogo de nomes está em [guild.json](guild.json). As miniaturas são ilustrações criadas com IA e empacotadas em `miniatures.zip`. O gerador lê o arquivo diretamente e incorpora as imagens em cada SVG. Não é necessário gerar novas ilustrações a cada atualização. Execute `python devquest/test_guild.py` para testar as combinações de aparência e os critérios de contagem sem internet.
+Os arquivos `forms.zip`, `arms.zip` e `extras.zip` contêm as ilustrações de corpo inteiro, as armas e os detalhes do Mago e da Maga. O gerador lê `atlas.json` na ordem de `trilhas.txt`. O catálogo de nomes está em [guild.json](guild.json). As miniaturas são ilustrações criadas com IA e empacotadas em `miniatures.zip`. O gerador lê o arquivo diretamente e incorpora as imagens em cada SVG. Não é necessário gerar novas ilustrações a cada atualização. Execute `python devquest/test_guild.py` para testar as combinações de aparência e os critérios de contagem sem internet.

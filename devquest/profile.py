@@ -10,6 +10,13 @@ def make(user,folder,personal=False):
     cfg=json.loads((base/'progresso.json').read_text(encoding='utf-8-sig'))
     root=f'https://github.com/{user}/{user}'
     raw=f'https://raw.githubusercontent.com/{user}/{user}/output/'
+    def guild_card(index):
+        text = ("Download the interactive guild · Open the HTML file in your browser",
+                "Baixar a guilda interativa · Abra o arquivo HTML no navegador",
+                "Descargar el gremio interactivo · Abre el archivo HTML en el navegador")[index]
+        return (f'<picture>\n  <source media="(max-width: 620px)" srcset="{raw}hero-mobile.svg">\n'
+                f'  <img src="{raw}hero.svg" alt="DevQuest · XP">\n</picture>\n\n'
+                f'[{text}]({root}/raw/refs/heads/output/Guilda.html)')
     def img(n,caption):return f'![{caption}]({raw}{n}.svg)'
     def fold(title,*contents):
         return '<details>\n<summary>'+title+'</summary>\n\n'+'\n\n'.join(contents)+'\n\n</details>'
@@ -30,7 +37,7 @@ def make(user,folder,personal=False):
         if not work:work=['- [DevQuest]('+root+'/tree/main/devquest) · Python, SVG, GitHub Actions']
         content=['# '+cfg.get('nome',user),nav,intro,'## '+proj,'\n'.join(work),'## '+skill,
             img('ranking','Technology ranking · 365 days'),img('attributes',attr),
-            fold(attr+' · +',img('support',attr)), '## '+story,img('hero','DevQuest · XP'),disclaimer,
+            fold(attr+' · +',img('support',attr)), '## '+story,guild_card(i),disclaimer,
             fold(quest,img('quests',quest),'['+book+']('+root+'/blob/output/quests.md)',img('journey','Learning journey')),
             fold(levels,img('tree','Skills'),img('levels','100 levels'),img('armory','Equipment gallery'),img('evolution','Character evolution')),
             fold(medals,'['+reveal+']('+root+'/blob/output/achievements.md)',img('badges',medals)),

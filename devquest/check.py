@@ -4,7 +4,7 @@ import sys,json,re
 from xml.etree import ElementTree as ET
 from art import tile,sprites
 out=Path(sys.argv[1] if len(sys.argv)>1 else 'demo')
-files='attributes support armory levels hero ranking badges tree quests stats months journey pattern evolution cobrinha'.split()
+files='attributes support armory levels hero hero-mobile ranking badges tree quests stats months journey pattern evolution cobrinha'.split()
 for name in files:
     root=ET.parse(out/(name+'.svg')).getroot()
     assert root.tag.endswith('svg')
@@ -19,4 +19,13 @@ for t in sprites:
 assert (out/'achievements.md').read_text(encoding='utf8').count('<summary>')==50
 assert (out/'quests.md').read_text(encoding='utf8').count('<summary>')==20
 assert 1<=json.loads((out/'record.json').read_text())['level']<=100
-print('OK: 15 images, 190 equipment stages, 19 quest chains, 50 badges.')
+from guild_view import assets, ATLAS
+art = assets()
+assert list(ATLAS["trails"]) == sprites
+assert all(len(t["tasks"]) == 10 for t in ATLAS["trails"].values())
+for i in range(20):
+    assert all(f"{body}-{i:02}" in art for body in ("man","woman"))
+    assert len({art[f"arm-{i:02}-{k:02}"] for k in range(19)}) == 19
+page = (out/"Guilda.html").read_text(encoding="utf8")
+assert "{{DATA}}" not in page and "const profile=" in page and "function weapon(" in page
+print('OK: 16 images, 40 characters, 380 weapons, 19 quest chains, 50 badges.')

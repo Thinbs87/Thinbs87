@@ -1,0 +1,409 @@
+{
+  "weapons": [
+    "Espada",
+    "Machado",
+    "Arco",
+    "Grimório",
+    "Adaga",
+    "Martelo",
+    "Lança",
+    "Maça",
+    "Alaúde",
+    "Cajado",
+    "Faixas",
+    "Chave",
+    "Caveira",
+    "Caldeirão",
+    "Orbe",
+    "Montante",
+    "Frasco",
+    "Katana",
+    "Shuriken",
+    "Besta"
+  ],
+  "plural": [
+    "Espadas",
+    "Machados",
+    "Arcos",
+    "Grimórios",
+    "Adagas",
+    "Martelos",
+    "Lanças",
+    "Maças",
+    "Alaúdes",
+    "Cajados",
+    "Faixas",
+    "Chaves",
+    "Caveiras",
+    "Caldeirões",
+    "Orbes",
+    "Montantes",
+    "Frascos",
+    "Katanas",
+    "Shurikens",
+    "Bestas"
+  ],
+  "trails": {
+    "HTML": {
+      "label": "HTML",
+      "suffix": "das Estruturas",
+      "color": "#ffa454",
+      "hint": "Os ângulos de cobre lembram os sinais que abrem e fecham as tags.",
+      "path": "M3 8L9 2M3 8l6 6m4-12 6 6-6 6",
+      "tasks": [
+        "Criar a primeira página",
+        "Combinar links, listas e imagens",
+        "Usar uma estrutura semântica",
+        "Criar tabelas e formulários",
+        "Publicar um site original",
+        "Criar navegação entre páginas",
+        "Testar a navegação pelo teclado",
+        "Definir metadados para a busca",
+        "Validar e otimizar o site",
+        "Manter um site acessível"
+      ]
+    },
+    "CSS": {
+      "label": "CSS",
+      "suffix": "das Cascatas",
+      "color": "#80bdff",
+      "hint": "Ondas azuis sobrepostas representam a cascata de estilos.",
+      "path": "M2 5q4-4 9 0t9 0M2 10q4-4 9 0t9 0M2 15q4-4 9 0t9 0",
+      "tasks": [
+        "Aplicar uma regra de estilo",
+        "Combinar cores e tipografia",
+        "Usar o modelo de caixa",
+        "Posicionar elementos e fundos",
+        "Publicar um design original",
+        "Usar Flexbox",
+        "Montar uma grade com CSS Grid",
+        "Usar consultas de mídia",
+        "Reutilizar animações e respeitar o movimento reduzido",
+        "Documentar um sistema de design"
+      ]
+    },
+    "Python": {
+      "label": "Python",
+      "suffix": "da Serpente",
+      "color": "#ffda67",
+      "hint": "Uma serpente dourada percorre o azul da peça.",
+      "path": "M16 5c0-5-11-4-11 0s12 2 12 7-10 5-11 3M16 5l3 1",
+      "tasks": [
+        "Criar o primeiro programa",
+        "Combinar variáveis e operadores",
+        "Usar condições",
+        "Usar laços de repetição",
+        "Publicar uma ferramenta funcional",
+        "Criar funções e coleções",
+        "Tratar arquivos e exceções",
+        "Automatizar uma tarefa com uma API",
+        "Persistir dados e escrever testes",
+        "Manter versões documentadas"
+      ]
+    },
+    "JavaScript": {
+      "label": "JavaScript",
+      "suffix": "da Centelha",
+      "color": "#fada4f",
+      "hint": "O raio amarelo simboliza uma ação que dispara em resposta a um evento.",
+      "path": "M12 1L4 10h6l-1 8 9-11h-7z",
+      "tasks": [
+        "Executar o primeiro script",
+        "Combinar variáveis e operadores",
+        "Usar laços e condições",
+        "Tratar eventos no DOM",
+        "Publicar um site interativo",
+        "Criar funções e usar arrays",
+        "Buscar dados de uma API",
+        "Tratar erros assíncronos",
+        "Separar módulos e escrever testes",
+        "Manter uma aplicação web"
+      ]
+    },
+    "TypeScript": {
+      "label": "TypeScript",
+      "suffix": "dos Prismas",
+      "color": "#9aafff",
+      "hint": "As faces do cristal representam diferentes tipos de dados.",
+      "path": "M2 6l4-4h10l4 4-9 11zM2 6h18M7 6l4 11 4-11",
+      "tasks": [
+        "Tipar uma variável",
+        "Definir interfaces",
+        "Combinar tipos com união",
+        "Refinar tipos",
+        "Publicar uma ferramenta tipada",
+        "Usar tipos genéricos",
+        "Usar tipos utilitários",
+        "Tipar uma API",
+        "Testar em modo estrito",
+        "Manter uma biblioteca"
+      ]
+    },
+    "React": {
+      "label": "React",
+      "suffix": "das Órbitas",
+      "color": "#65def8",
+      "hint": "Órbitas de luz sugerem componentes em torno de um estado.",
+      "path": "M11 1c-4 0-4 16 0 16s4-16 0-16M2 9c0 4 18 4 18 0S2 5 2 9",
+      "tasks": [
+        "Criar o primeiro componente",
+        "Usar props",
+        "Controlar estado",
+        "Tratar eventos",
+        "Publicar um aplicativo",
+        "Usar hooks",
+        "Configurar rotas",
+        "Exibir os estados de uma requisição",
+        "Testar componentes",
+        "Manter componentes acessíveis"
+      ]
+    },
+    "Node.js": {
+      "label": "Node.js",
+      "suffix": "dos Brotos",
+      "color": "#90e58c",
+      "hint": "Os hexágonos verdes se ligam como módulos.",
+      "path": "M11 1l8 4v8l-8 4-8-4V5zM11 6v6",
+      "tasks": [
+        "Executar um script",
+        "Separar módulos",
+        "Usar pacotes",
+        "Usar operações assíncronas",
+        "Publicar um servidor",
+        "Configurar rotas",
+        "Validar entradas",
+        "Persistir dados",
+        "Escrever testes de integração",
+        "Operar um serviço"
+      ]
+    },
+    "SQL": {
+      "label": "SQL",
+      "suffix": "dos Registros",
+      "color": "#f5b77b",
+      "hint": "Discos de cobre empilhados remetem aos dados de uma tabela.",
+      "path": "M3 4q8-5 16 0v10q-8 5-16 0zM3 4q8 5 16 0M3 9q8 5 16 0",
+      "tasks": [
+        "Executar a primeira consulta",
+        "Filtrar registros",
+        "Agrupar resultados",
+        "Relacionar tabelas com JOIN",
+        "Publicar um esquema",
+        "Usar subconsultas",
+        "Usar transações",
+        "Criar índices",
+        "Ler planos de consulta",
+        "Manter migrações versionadas"
+      ]
+    },
+    "Java": {
+      "label": "Java",
+      "suffix": "da Chama",
+      "color": "#ff927e",
+      "hint": "As curvas do metal se inspiram no vapor de uma xícara de café.",
+      "path": "M10 1Q11 6 5 9T11 17Q21 15 15 7L13 10Z",
+      "tasks": [
+        "Criar a primeira classe",
+        "Definir tipos",
+        "Controlar o fluxo",
+        "Escrever métodos",
+        "Publicar um programa de terminal",
+        "Criar interfaces",
+        "Usar coleções",
+        "Tratar exceções",
+        "Escrever testes com JUnit",
+        "Manter um serviço"
+      ]
+    },
+    "Git": {
+      "label": "Git",
+      "suffix": "dos Ramos",
+      "color": "#ff815c",
+      "hint": "Os ramos dourados mostram um histórico que se divide e volta a se unir.",
+      "path": "M7 3v13M7 12q9 0 9-8m-9 0a1 1 0 1 1 .1 0m9 0a1 1 0 1 1 .1 0",
+      "tasks": [
+        "Criar o primeiro commit",
+        "Consultar o histórico",
+        "Criar uma branch",
+        "Mesclar alterações",
+        "Publicar um repositório",
+        "Resolver conflitos",
+        "Criar tags",
+        "Reverter uma alteração com segurança",
+        "Reorganizar os commits da própria branch",
+        "Documentar o fluxo da equipe"
+      ]
+    },
+    "GitHub": {
+      "label": "GitHub",
+      "suffix": "da Lua de Prata",
+      "color": "#ddddff",
+      "hint": "Escolhemos a lua e as estrelas para lembrar os projetos marcados com estrela.",
+      "path": "M16 2A8 8 0 1 0 18 15 8 8 0 0 1 16 2Z",
+      "tasks": [
+        "Criar um repositório público",
+        "Escrever um README",
+        "Abrir uma issue",
+        "Criar um pull request",
+        "Publicar uma versão",
+        "Configurar o Actions",
+        "Revisar código",
+        "Publicar com Pages",
+        "Executar verificações de integração",
+        "Manter contribuições"
+      ]
+    },
+    "Logic": {
+      "label": "Lógica",
+      "suffix": "do Labirinto",
+      "color": "#d7a1ff",
+      "hint": "Cada curva do labirinto sugere uma decisão do algoritmo.",
+      "path": "M3 15V3h16v12H8V8h6",
+      "tasks": [
+        "Executar uma sequência",
+        "Usar variáveis",
+        "Criar condições",
+        "Usar laços",
+        "Publicar soluções",
+        "Criar funções",
+        "Implementar uma busca",
+        "Ordenar dados",
+        "Analisar complexidade",
+        "Comparar algoritmos"
+      ]
+    },
+    "PostgreSQL": {
+      "label": "PostgreSQL",
+      "suffix": "do Marfim",
+      "color": "#aacfff",
+      "hint": "As presas de marfim evocam o elefante que identifica esse banco de dados.",
+      "path": "M4 3q0 10 6 13L8 3zM18 3q0 10-6 13l2-13z",
+      "tasks": [
+        "Criar um banco",
+        "Criar tabelas",
+        "Definir restrições",
+        "Relacionar tabelas",
+        "Publicar migrações",
+        "Usar transações",
+        "Criar visões",
+        "Criar índices",
+        "Restaurar uma cópia de segurança",
+        "Monitorar a carga"
+      ]
+    },
+    "Docker": {
+      "label": "Docker",
+      "suffix": "dos Mares",
+      "color": "#79deff",
+      "hint": "Peças modulares e ondas lembram contêineres transportados pelo mar.",
+      "path": "M1 11h20l-5 5H6ZM5 10V6h4v4m0-4h4V2h4v8",
+      "tasks": [
+        "Executar um contêiner",
+        "Preparar uma imagem",
+        "Usar volumes",
+        "Configurar redes",
+        "Publicar um Dockerfile",
+        "Usar Compose",
+        "Configurar verificações de saúde",
+        "Criar uma compilação em etapas",
+        "Testar a imagem em integração contínua",
+        "Manter a implantação"
+      ]
+    },
+    "Linux": {
+      "label": "Linux",
+      "suffix": "do Sol Negro",
+      "color": "#ffd463",
+      "hint": "O preto e o amarelo vêm da paleta do pinguim do Linux.",
+      "path": "M6 9a5 5 0 1 1 10 0 5 5 0 1 1-10 0M11 1v1m0 14v1M2 9h1m16 0h1",
+      "tasks": [
+        "Usar o terminal",
+        "Navegar pelos caminhos",
+        "Definir permissões",
+        "Encadear comandos",
+        "Publicar um script",
+        "Gerenciar processos",
+        "Gerenciar serviços",
+        "Consultar registros",
+        "Agendar tarefas",
+        "Manter um servidor"
+      ]
+    },
+    "REST": {
+      "label": "REST",
+      "suffix": "dos Elos",
+      "color": "#78ebd4",
+      "hint": "Os elos unem quem solicita um recurso e o serviço que responde.",
+      "path": "M9 7l4-4c5-4 10 1 5 5l-4 4m-1 0-4 4c-5 4-10-1-5-5l4-4m0 5 6-6",
+      "tasks": [
+        "Fazer uma solicitação HTTP",
+        "Usar os métodos HTTP",
+        "Tratar códigos de status",
+        "Trabalhar com JSON",
+        "Publicar um endpoint",
+        "Validar dados",
+        "Paginar resultados",
+        "Autenticar solicitações",
+        "Testar contratos",
+        "Versionar uma API"
+      ]
+    },
+    "Testing": {
+      "label": "Testes",
+      "suffix": "da Inspeção",
+      "color": "#b6e879",
+      "hint": "A lente verde representa uma verificação do comportamento esperado.",
+      "path": "M2 7a6 6 0 1 1 12 0 6 6 0 1 1-12 0m11 5 6 5",
+      "tasks": [
+        "Escrever o primeiro teste",
+        "Definir asserções",
+        "Preparar dados de teste",
+        "Verificar casos extremos",
+        "Publicar uma suíte",
+        "Isolar testes",
+        "Testar integrações",
+        "Analisar cobertura",
+        "Executar testes na integração contínua",
+        "Manter uma estratégia de testes"
+      ]
+    },
+    "Cloud": {
+      "label": "Nuvem",
+      "suffix": "dos Céus",
+      "color": "#a6dcff",
+      "hint": "As asas brancas destacam a infraestrutura em nuvem.",
+      "path": "M3 14C-1 7 4 6 6 7 6-1 16-1 16 7 22 5 22 15 17 15H4Z",
+      "tasks": [
+        "Fazer a primeira implantação",
+        "Configurar armazenamento",
+        "Configurar DNS",
+        "Configurar TLS",
+        "Publicar um serviço",
+        "Definir permissões",
+        "Monitorar o serviço",
+        "Controlar custos",
+        "Testar a recuperação",
+        "Manter a infraestrutura"
+      ]
+    },
+    "Accessibility": {
+      "label": "Acessibilidade",
+      "suffix": "da Luz Aberta",
+      "color": "#ffa0ce",
+      "hint": "Raios que partem do centro representam caminhos de acesso para diferentes pessoas.",
+      "path": "M3 5l8 2 8-2m-8 2v4l-5 6m5-6 5 6M11 2a1 1 0 1 1-.1 0",
+      "tasks": [
+        "Descrever imagens",
+        "Identificar campos com rótulos",
+        "Definir regiões da página",
+        "Verificar a ordem do foco",
+        "Publicar uma auditoria",
+        "Testar o fluxo pelo teclado",
+        "Conferir contraste",
+        "Respeitar movimento reduzido",
+        "Testar com leitor de tela",
+        "Manter uma interface acessível"
+      ]
+    }
+  }
+}

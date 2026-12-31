@@ -7,6 +7,7 @@ from datetime import timedelta
 import snake as s
 import guild
 import art
+import guild_view
 from scoring import python_proof, scored_projects
 from art import tile,stages,inks
 from snake import today, first, activity, days, user
@@ -20,7 +21,7 @@ for row in (base/'trilhas.txt').read_text(encoding='utf-8-sig').splitlines():
     tech,item,*quests=row.split('|')
     assert len(quests)==10,tech
     trails[tech]=quests
-    gear[tech]=item
+    gear[tech]=guild_view.weapon(player,tech)
 exts=dict(zip('html htm css py js mjs cjs jsx ts tsx sql java'.split(),
     'HTML HTML CSS Python JavaScript JavaScript JavaScript JavaScript TypeScript TypeScript SQL Java'.split()))
 proof=defaultdict(set)
@@ -275,6 +276,8 @@ art.hero(out,player,party,name=cfg.get('nome',user)[:36],note=note,
          level=level,title=titles[rank],points=points,floor=need(level),target=need(level+1),
          goal=goal,levels=levels,xp=xp,badges=len(unlocked),days=len(activity),
          courses=len(courses),latest=latest)
+guild_view.build(out,player,party,user,today,level,points,need(level),need(level+1),
+                 len(unlocked),levels,xp,proof,steps)
 names=['Locked','Initiate','Novice','Apprentice','Explorer','Builder','Developer','Specialist','Expert','Master','Legendary']
 active=[t for t in trails if levels[t] or xp[t] or proof[t]]
 begin(121+92*len(ranking),'Technology ranking','365 DAYS  /  SHARE OF ADDED LINES')
@@ -290,8 +293,8 @@ for i,t in enumerate(ranking):
     txt(322,y+34,f'+{adds[t]:,} lines',17)
     txt(606,y+34,f'{ratio:.1%}',17,c,700,'end')
     bar(322,y+49,284,ratio,c)
-    draw(tile(t,n,642,y+1,82))
-    txt(737,y+34,f'LV {n:02}  ·  {gear[t]}',18,inks[n] if n else muted,700)
+    draw(art.seal("arm-%02d" % player["image"],art.sprites.index(t),n,642,y+1,82))
+    txt(737,y+34,f'LV {n:02}  ·  {gear[t]}',min(16,350//len(gear[t])),inks[n] if n else muted,700)
     txt(737,y+61,f'{stages[n]}   /   {xp[t]:,} XP',15,muted)
 txt(29,99+92*len(ranking),'No tracked code in this period.' if not ranking else 'Rank measures activity. Levels also require quests and XP.',15,muted)
 end('ranking')
@@ -318,7 +321,7 @@ def attributes(items,name,title):
     end(name)
 attributes(ranking,'attributes','Attributes')
 attributes([t for t in trails if t not in ranking],'support','Additional skills')
-begin(218+len(gear)*85,'Armory','10 STAGES PER ITEM    /    CURRENT GEAR HIGHLIGHTED')
+begin(218+len(gear)*85,'Armory · '+guild_view.ATLAS['plural'][player['image']],'10 STAGES PER ITEM    /    CURRENT GEAR HIGHLIGHTED')
 for n in range(1,11):
     x=191+78*(n-1)
     txt(x+37,84,f'{n:02}',17,inks[n],700,'middle')
@@ -327,13 +330,13 @@ for i,t in enumerate(gear):
     y=118+i*85
     box(22,y,955,81,panel,9)
     txt(37,y+34,t,17,ink,700)
-    txt(37,y+58,gear[t],15,muted)
+    txt(37,y+58,guild_view.ATLAS["trails"][t]["suffix"],14,muted)
     for n in range(1,11):
         x=191+78*(n-1)
         if n==levels[t]:
             box(x,y+3,74,74,inks[n]);box(x+2,y+5,70,70,bg)
-        draw(tile(t,n,x,y+3,74))
-txt(30,y+126,'Each skill has its own emblem and unlocks a class set at the same tier. The outline marks your current tier.',16,muted)
+        draw(art.seal("arm-%02d" % player["image"],art.sprites.index(t),n,x,y+3,74))
+txt(30,y+126,'Each skill has its own weapon and unlocks a class set at the same tier. The outline marks your current tier.',16,muted)
 end('armory')
 art.evolution(out,player,party,levels,xp,note)
 
