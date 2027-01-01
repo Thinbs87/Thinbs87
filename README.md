@@ -35,7 +35,7 @@ I’m building my programming foundation through courses at Curso em Vídeo, inc
   <img src="https://raw.githubusercontent.com/Thinbs87/Thinbs87/output/hero.svg" alt="DevQuest · XP">
 </picture>
 
-[Download the interactive guild · Open the HTML file in your browser](https://github.com/Thinbs87/Thinbs87/raw/refs/heads/output/Guilda.html)
+**[Open DevQuest](https://devquest-guilda-thinbs87.brawnysunbird128.chatgpt.site/#biblioteca)** · [Guild](https://devquest-guilda-thinbs87.brawnysunbird128.chatgpt.site/#guilda) · [Download for offline use](https://github.com/Thinbs87/Thinbs87/raw/refs/heads/output/Guilda.html)
 
 These personal goals combine practice and recorded milestones. They do not indicate professional seniority.
 

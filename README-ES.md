@@ -31,7 +31,7 @@ Estoy en transición al desarrollo de software en São Paulo, Brasil. Creo sitio
   <img src="https://raw.githubusercontent.com/Thinbs87/Thinbs87/output/hero.svg" alt="DevQuest · XP">
 </picture>
 
-[Descargar el gremio interactivo · Abre el archivo HTML en el navegador](https://github.com/Thinbs87/Thinbs87/raw/refs/heads/output/Guilda.html)
+**[Abrir DevQuest](https://devquest-guilda-thinbs87.brawnysunbird128.chatgpt.site/#biblioteca)** · [Gremio](https://devquest-guilda-thinbs87.brawnysunbird128.chatgpt.site/#guilda) · [Descargar versión sin conexión](https://github.com/Thinbs87/Thinbs87/raw/refs/heads/output/Guilda.html)
 
 Los objetivos personales combinan práctica e hitos registrados. Los títulos no indican antigüedad profesional.
 

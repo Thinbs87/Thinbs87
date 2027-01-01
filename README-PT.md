@@ -31,7 +31,7 @@ Estou em transição para desenvolvimento de software em São Paulo. Construo si
   <img src="https://raw.githubusercontent.com/Thinbs87/Thinbs87/output/hero.svg" alt="DevQuest · XP">
 </picture>
 
-[Baixar a guilda interativa · Abra o arquivo HTML no navegador](https://github.com/Thinbs87/Thinbs87/raw/refs/heads/output/Guilda.html)
+**[Abrir DevQuest](https://devquest-guilda-thinbs87.brawnysunbird128.chatgpt.site/#biblioteca)** · [Guilda](https://devquest-guilda-thinbs87.brawnysunbird128.chatgpt.site/#guilda) · [Baixar versão offline](https://github.com/Thinbs87/Thinbs87/raw/refs/heads/output/Guilda.html)
 
 As metas pessoais combinam prática e marcos registrados. Os títulos não indicam senioridade profissional.
 
