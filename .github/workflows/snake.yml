@@ -14,7 +14,7 @@ concurrency:
 jobs:
   test:
     if: github.event_name != 'schedule' && github.event.repository.name != github.repository_owner
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
         with:
@@ -31,7 +31,7 @@ jobs:
           "$RUNNER_TEMP/qa/bin/python" tools/test_library.py demo/Guilda.html
   browser:
     if: github.ref == 'refs/heads/main' && github.event.repository.name == github.repository_owner
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
     timeout-minutes: 8
@@ -55,7 +55,7 @@ jobs:
     if: ${{ !cancelled() && github.ref == 'refs/heads/main' && github.event.repository.name == github.repository_owner }}
     permissions:
       contents: write
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v6
