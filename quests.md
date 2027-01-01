@@ -534,7 +534,7 @@ Open the Library tab in Guilda.html to explore the examples.
 - ○ 3 · Apprentice · 110 XP · Landmarks · evidence recorded
 - ○ 4 · Explorer · 220 XP · Focus order · pending
 - ○ 5 · Builder · 400 XP · Publish an audit · pending
-- ○ 6 · Developer · 700 XP · Keyboard flow · pending
+- ○ 6 · Developer · 700 XP · Keyboard flow · evidence recorded
 - ○ 7 · Specialist · 1100 XP · Contrast · pending
 - ○ 8 · Expert · 1700 XP · Reduced motion · pending
 - ○ 9 · Master · 2500 XP · Screen reader test · pending
