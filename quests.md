@@ -1,6 +1,6 @@
 # DevQuest · Quest book
 
-2026-12-31 · UTC−3 · Thinbs87
+2027-01-01 · UTC−3 · Thinbs87
 
 ## Level requirements
 
@@ -115,13 +115,13 @@
 
 Write a descriptive page title, a meta description and the correct document language. Check the published page.
 
-Still needed: 232 XP. Evidence pending.
+Still needed: 229 XP. Evidence pending.
 
 ### CSS · 7/10 · Grid layout
 
 Evidence already recorded. Continue practicing to earn the remaining XP.
 
-Still needed: 113 XP.
+Still needed: 106 XP.
 
 ### Python · 5/10 · Release a working tool
 
@@ -139,11 +139,11 @@ Still needed: 28 XP.
 
 XP requirement met. Evidence pending.
 
-### GitHub · 3/10 · Issues
+### GitHub · 4/10 · Pull request
 
 XP requirement met. Evidence pending.
 
-### Logic · 4/10 · Loops
+### Logic · 5/10 · Publish solutions
 
 XP requirement met. Evidence pending.
 
@@ -166,8 +166,8 @@ Your highest unlocked skill level determines the displayed set. XP breaks ties.
 | Python | 4 | Grimório da Serpente · Tomo com fecho | Robe com capuz | Chapéu com pluma |
 | JavaScript | 1 | Grimório da Centelha · Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
 | Git | 1 | Grimório dos Ramos · Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
-| GitHub | 2 | Grimório da Lua de Prata · Caderno de couro | Túnica de aprendiz | Chapéu com fita |
-| Logic | 3 | Grimório do Labirinto · Tomo encadernado | Robe de veludo | Chapéu com fivela |
+| GitHub | 3 | Grimório da Lua de Prata · Tomo encadernado | Robe de veludo | Chapéu com fivela |
+| Logic | 4 | Grimório do Labirinto · Tomo com fecho | Robe com capuz | Chapéu com pluma |
 | Accessibility | 1 | Grimório da Luz Aberta · Caderno de feitiços | Túnica de viagem | Chapéu de feltro |
 
 ### Ten stages
@@ -189,11 +189,39 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 - Códice · OpenAI Codex · 4 credited commits · 2/10 · Caderno
 
+## Library
+
+Distinct resources found in public commits. Coverage in this catalog is independent of XP.
+
+| Track | Detected | Catalog | Coverage |
+|---|---:|---:|---:|
+| HTML | 136 | 317 | 42.9% |
+| CSS | 110 | 742 | 14.8% |
+| Python | 43 | 1005 | 4.3% |
+| JavaScript | 10 | 266 | 3.8% |
+| TypeScript | 0 | 12 | 0.0% |
+| React | 0 | 12 | 0.0% |
+| Node.js | 0 | 12 | 0.0% |
+| SQL | 0 | 14 | 0.0% |
+| Java | 0 | 12 | 0.0% |
+| Git | 1 | 14 | 7.1% |
+| GitHub | 8 | 14 | 57.1% |
+| Logic | 11 | 13 | 84.6% |
+| PostgreSQL | 0 | 12 | 0.0% |
+| Docker | 0 | 12 | 0.0% |
+| Linux | 0 | 12 | 0.0% |
+| REST | 0 | 12 | 0.0% |
+| Testing | 0 | 14 | 0.0% |
+| Cloud | 0 | 12 | 0.0% |
+| Accessibility | 10 | 14 | 71.4% |
+
+Open the Library tab in Guilda.html to explore the examples.
+
 ## Skills
 
 
 <details>
-<summary>HTML · Grimório das Estruturas · 7/10 · 1468 XP</summary>
+<summary>HTML · Grimório das Estruturas · 7/10 · 1471 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Links, lists and images · evidence recorded
@@ -210,7 +238,7 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>CSS · Grimório das Cascatas · 6/10 · 987 XP</summary>
+<summary>CSS · Grimório das Cascatas · 6/10 · 994 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Style a page · evidence recorded
 - ✓ 2 · Novice · 40 XP · Color and typography · evidence recorded
@@ -346,11 +374,11 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Git · Grimório dos Ramos · 1/10 · 890 XP</summary>
+<summary>Git · Grimório dos Ramos · 1/10 · 921 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First commit · evidence recorded
 - ○ 2 · Novice · 40 XP · History · pending
-- ○ 3 · Apprentice · 110 XP · Branch · pending
+- ○ 3 · Apprentice · 110 XP · Branch · evidence recorded
 - ○ 4 · Explorer · 220 XP · Merge · pending
 - ○ 5 · Builder · 400 XP · Publish repository · pending
 - ○ 6 · Developer · 700 XP · Resolve conflicts · pending
@@ -363,16 +391,16 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>GitHub · Grimório da Lua de Prata · 2/10 · 1325 XP</summary>
+<summary>GitHub · Grimório da Lua de Prata · 3/10 · 1340 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · First public repository · evidence recorded
 - ✓ 2 · Novice · 40 XP · README · evidence recorded
-- ○ 3 · Apprentice · 110 XP · Issues · pending
+- ✓ 3 · Apprentice · 110 XP · Issues · evidence recorded
 - ○ 4 · Explorer · 220 XP · Pull request · pending
-- ○ 5 · Builder · 400 XP · Public release · pending
-- ○ 6 · Developer · 700 XP · Actions · pending
+- ○ 5 · Builder · 400 XP · Public release · evidence recorded
+- ○ 6 · Developer · 700 XP · Actions · evidence recorded
 - ○ 7 · Specialist · 1100 XP · Reviews · pending
-- ○ 8 · Expert · 1700 XP · Pages · pending
+- ○ 8 · Expert · 1700 XP · Pages · evidence recorded
 - ○ 9 · Master · 2500 XP · CI checks · pending
 - ○ 10 · Legendary · 3600 XP · Maintain contributions · pending
 
@@ -380,12 +408,12 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 
 <details>
-<summary>Logic · Grimório do Labirinto · 3/10 · 500 XP</summary>
+<summary>Logic · Grimório do Labirinto · 4/10 · 500 XP</summary>
 
 - ✓ 1 · Initiate · 10 XP · Sequence · evidence recorded
 - ✓ 2 · Novice · 40 XP · Variables · evidence recorded
 - ✓ 3 · Apprentice · 110 XP · Conditions · evidence recorded
-- ○ 4 · Explorer · 220 XP · Loops · pending
+- ✓ 4 · Explorer · 220 XP · Loops · evidence recorded
 - ○ 5 · Builder · 400 XP · Publish solutions · pending
 - ○ 6 · Developer · 700 XP · Functions · pending
 - ○ 7 · Specialist · 1100 XP · Search · pending
@@ -519,16 +547,16 @@ Gear uses the skill tiers. Only the companion uses the commit thresholds above.
 
 | Skill | Courses | Projects | Practice | Other credits and saved minimum | Total |
 |---|---:|---:|---:|---:|---:|
-| HTML | 375 | 350 | 638 | 105 | 1468 |
-| CSS | 375 | 350 | 262 | 0 | 987 |
+| HTML | 375 | 350 | 641 | 105 | 1471 |
+| CSS | 375 | 350 | 269 | 0 | 994 |
 | Python | 250 | 0 | 58 | 0 | 308 |
 | JavaScript | 0 | 0 | 12 | 0 | 12 |
-| Git | 250 | 0 | 640 | 0 | 890 |
-| GitHub | 250 | 700 | 375 | 0 | 1325 |
+| Git | 250 | 0 | 671 | 0 | 921 |
+| GitHub | 250 | 700 | 390 | 0 | 1340 |
 | Logic | 500 | 0 | 0 | 0 | 500 |
 | Accessibility | 0 | 0 | 0 | 10 | 10 |
 
-Skills: 5500 XP · General project credit: 700 XP · Badges: 925 XP · Total: 7125 XP
+Skills: 5556 XP · General project credit: 700 XP · Badges: 950 XP · Total: 7206 XP
 - DevQuest: 700 XP toward character only
 
 ## Courses
@@ -547,4 +575,4 @@ Skills: 5500 XP · General project credit: 700 XP · Badges: 925 XP · Total: 71
 
 ## Monthly change
 
-Practice XP vs previous month (partial month): -275
+Practice XP vs previous month (partial month): -911
