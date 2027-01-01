@@ -1,0 +1,21 @@
+<nav class="wrap dqnav" aria-label="DevQuest">
+<button data-screen="guild">Guild</button><button data-screen="books">Library</button><button data-screen="progress">Journey</button>
+<div id="locale" translate="no"><button lang="en" data-lang="en">EN</button><button lang="pt-BR" data-lang="pt">PT-BR</button></div>
+</nav>
+<main class="wrap shelf" id="libraryView" hidden>
+ <div class="shelfTop"><div><div id="crumb" hidden><a href="#biblioteca">Library</a></div><div class="overline" id="shelfWho"></div><h1 id="shelfTitle" tabindex="-1">Library</h1><p id="shelfNote"></p></div><div class="cover" id="shelfBook" aria-hidden="true"></div></div>
+ <div id="bookcase">
+ <div class="bookBar"><label class="searchfield"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="findBook" type="search" maxlength="90"></label>
+ <div id="kinds"><button data-kind="all"></button><button data-kind="started"></button><button data-kind="saved"></button></div><small id="bookTotal" role="status"></small></div>
+ <div id="bookGrid"></div></div>
+ <div id="reading" hidden>
+ <div class="bookRow"><b id="volumeInfo"></b><a id="volumeDocs" target="_blank" rel="noopener noreferrer"></a></div>
+ <details id="chapters"><summary id="topicCount"></summary><div id="topicIndex"></div></details>
+ <div class="searchbar"><label class="searchfield"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="term" type="search" autocomplete="off" maxlength="120"></label><select id="language"></select><select id="subject"></select></div>
+ <div class="shelfBar"><div id="scopes"><button data-scope="all"></button><button data-scope="used"></button><button data-scope="new"></button><button data-scope="saved"></button></div><small role="status" id="matches"></small></div>
+ <div class="spread"><div class="shelfList"><div id="hits"></div></div><article id="sheet" tabindex="-1"></article></div></div>
+ <div id="trailView" hidden></div>
+ <div id="previewNote"></div>
+ <details class="shelfFoot"><summary id="aboutTitle"></summary><p id="aboutData"></p><p id="sources"></p>
+ <details><summary id="licenseTitle"></summary><pre id="creditsData"></pre></details></details>
+</main>

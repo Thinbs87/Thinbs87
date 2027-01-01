@@ -45,6 +45,8 @@ def collect_history(folder, repo, user, commits, observe, days, removed):
             continue
         day = commits[sha]
         rows = list(changes(folder, sha))
+        if hasattr(observe, 'history'):
+            observe.history(folder, repo, user, sha, day, rows)
         moves = {src: lineage.pop(src, (repo, src)) for src, dest, _, _ in rows if src}
         for src, dest, adds, deletes in rows:
             if dest.lower() == 'readme.md':

@@ -5,15 +5,56 @@ on:
     - cron: '23 9 * * *'
   push:
     branches: [main]
-    paths: ['devquest/**', '.github/workflows/snake.yml']
+    paths: ['devquest/**', 'tools/**', '.github/workflows/snake.yml']
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: cobrinha-output
   cancel-in-progress: false
 jobs:
+  test:
+    if: github.event_name != 'schedule' && github.event.repository.name != github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 devquest/main.py --demo
+      - run: python3 devquest/check.py
+      - run: python3 devquest/test_offline.py
+      - run: python3 devquest/test_reference.py
+      - name: Check the library in Chromium
+        run: |
+          python3 -m venv "$RUNNER_TEMP/qa"
+          "$RUNNER_TEMP/qa/bin/pip" install playwright==1.58.0
+          "$RUNNER_TEMP/qa/bin/playwright" install chromium --only-shell
+          "$RUNNER_TEMP/qa/bin/python" tools/test_library.py demo/Guilda.html
+  browser:
+    if: github.ref == 'refs/heads/main' && github.event.repository.name == github.repository_owner
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 8
+    outputs:
+      checks: ${{ steps.audit.outputs.checks }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Instalar Playwright no ambiente temporário
+        run: |
+          npm install --prefix "$RUNNER_TEMP/dq-web" --ignore-scripts --no-audit --no-fund playwright@1.58.2
+          "$RUNNER_TEMP/dq-web/node_modules/.bin/playwright" install chromium --only-shell
+      - name: Verificar páginas públicas do titular
+        id: audit
+        run: |
+          NODE_PATH="$RUNNER_TEMP/dq-web/node_modules" node devquest/browser.cjs
+          echo "checks=$(base64 -w0 browser.json)" >> "$GITHUB_OUTPUT"
   gerar:
-    if: github.ref == 'refs/heads/main'
+    needs: browser
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && github.event.repository.name == github.repository_owner }}
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -27,6 +68,16 @@ jobs:
           else
             git worktree add --orphan -b output public
           fi
+      - name: Ler verificações do navegador
+        env:
+          BROWSER_CHECKS: ${{ needs.browser.outputs.checks }}
+        run: |
+          if [ -n "$BROWSER_CHECKS" ]; then
+            printf '%s' "$BROWSER_CHECKS" | base64 --decode > "$RUNNER_TEMP/devquest-browser.json"
+            echo "DQ_CHECKS=$RUNNER_TEMP/devquest-browser.json" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Sem resultados do navegador. Progresso anterior preservado."
+          fi
       - name: Calcular e testar os painéis
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -38,9 +89,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- attributes.svg support.svg armory.svg levels.svg achievements.md hero.svg hero-mobile.svg Guilda.html ranking.svg badges.svg tree.svg quests.svg stats.svg months.svg journey.svg pattern.svg evolution.svg cobrinha.svg quests.md record.json
+          git add -- attributes.svg support.svg armory.svg levels.svg achievements.md hero.svg hero-mobile.svg Guilda.html devquest-live.json ranking.svg badges.svg tree.svg quests.svg stats.svg months.svg journey.svg pattern.svg evolution.svg cobrinha.svg quests.md record.json
           if ! git diff --cached --quiet; then
             git commit -m "DevQuest · atualizar perfil"
             git push origin HEAD:refs/heads/output
           fi
-

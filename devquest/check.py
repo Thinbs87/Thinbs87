@@ -28,4 +28,15 @@ for i in range(20):
     assert len({art[f"arm-{i:02}-{k:02}"] for k in range(19)}) == 19
 page = (out/"Guilda.html").read_text(encoding="utf8")
 assert "{{DATA}}" not in page and "const profile=" in page and "function weapon(" in page
+from discovery import INDEX
+assert 'const notebook=' in page and 'id="libraryView"' in page
+assert {v["t"] for v in INDEX.values()} == set(sprites)
+assert all(k==v['t']+'|'+v['k'] and v['u'].startswith('https://') for k,v in INDEX.items())
+print(f"Catalog: {len(INDEX)} resources across {len(sprites)} trails")
 print('OK: 16 images, 40 characters, 380 weapons, 19 quest chains, 50 badges.')
+
+live=json.loads((out/"devquest-live.json").read_text(encoding="utf8"))
+assert live["version"]==1 and live["profile"]["level"]==json.loads((out/'record.json').read_text())['level']
+assert [s["key"] for s in live["stats"]]==sprites and all(0<=s["lv"]<=10 for s in live["stats"])
+assert set(live["notebook"]["seen"])<=INDEX.keys()
+assert all(item["count"]>0 and len(item["links"])<=3 for item in live["notebook"]["seen"].values())

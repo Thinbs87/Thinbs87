@@ -132,7 +132,7 @@ def journal(player, party, levels, xp, proof, trails, steps):
         elif (t, n) in HINTS:
             lines += [HINTS[t, n], ""]
         if pending and (t, n) == ("HTML", 7):
-            lines += ["This audit requires confirmation. After testing, add 7 to the HTML list in missoes_comprovadas.", ""]
+            lines += ["DevQuest checks supported menus with Playwright. If the menu follows a different pattern, you can confirm a successful manual audit with HTML 7 in missoes_comprovadas.", ""]
         lines += [(f"Still needed: {missing:,} XP." if missing else "XP requirement met.") +
                   (" Evidence pending." if pending else ""), ""]
     lines += ["## Guild", "", f"**{player['name']}** · {player['home']} · {player['pet']}",

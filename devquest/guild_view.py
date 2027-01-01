@@ -7,6 +7,7 @@ import re
 from zipfile import ZipFile
 
 import guild
+from discovery import INDEX, LICENSES
 
 ROOT = Path(__file__).resolve().parent
 ATLAS = json.loads((ROOT / "atlas.json").read_text(encoding="utf8"))
@@ -32,7 +33,7 @@ def assets():
     return art
 
 
-def build(folder, player, party, user, date, level, points, floor, target, badges, levels, xp, proof, steps):
+def build(folder, player, party, user, date, level, points, floor, target, badges, levels, xp, proof, steps, notebook):
     if not re.fullmatch(r"[A-Za-z0-9-]+", user):
         raise ValueError("Invalid profile owner")
     trails = ATLAS["trails"]
@@ -45,14 +46,22 @@ def build(folder, player, party, user, date, level, points, floor, target, badge
     profile = dict(party, user=user, cls=list(guild.CLASSES)[player["image"]], sex=int(player["portrait"]=="female"),
                    level=level, points=points, floor=floor, target=target, badges=badges, finish=finish,
                    aides=aides, focus=list(trails).index(guild.featured(levels, xp)), xp=steps[1:], bonds=guild.BONDS)
+    # Public metrics and public links only. Do not include config or code bodies.
+    live = dict(version=1, date=str(date), profile=profile, notebook=notebook,
+                stats=[{k:r[k] for k in ('key','lv','xp','proof')} for r in stats])
+    (folder/'devquest-live.json').write_text(json.dumps(live, separators=(',',':')),encoding='utf8')
     art = dict(assets(), original=url("svg+xml", (folder/"hero.svg").read_bytes()),
                mobile=url("svg+xml", (folder/"hero-mobile.svg").read_bytes()))
     variables = dict(guild=guild.DATA, stats=stats, types=ATLAS["weapons"], plural=ATLAS["plural"],
-                     profile=profile, art=art)
+                     profile=profile, art=art, notebook=dict(notebook, index=INDEX, licenses=LICENSES, volumes=json.loads((ROOT/"volumes.json").read_text(encoding="utf8"))))
     js = "\n".join("const " + key + "=" + json.dumps(value, separators=(",", ":")).replace("<", "\\u003c") + ";"
                    for key, value in variables.items())
     template = (ROOT/"guild_ui.html").read_text(encoding="utf8")
     controller = (ROOT/"guild_ui.js").read_text(encoding="utf8")
+    template = template.replace('<main class="wrap">', (ROOT/'library.html').read_text(encoding='utf8')+'<main class="wrap" id="guildPage">')
+    template = template.replace('</style>', (ROOT/'library.css').read_text(encoding='utf8')+'</style>', 1)
+    template = template.replace('Guilda e arsenal','Guilda e biblioteca')
+    controller += "\n" + (ROOT/'library.js').read_text(encoding='utf8')
     html = template.replace("{{USER}}", user).replace("{{DATE}}", str(date))
     html = html.replace("{{CONTROLLER}}", controller).replace("{{DATA}}", js)
     (folder/"Guilda.html").write_bytes(html.encode("utf8"))

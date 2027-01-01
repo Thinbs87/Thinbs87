@@ -4,11 +4,17 @@ Transforme a prática registrada no Git em uma jornada de aprendizado. Quem visi
 
 **[Como funciona por dentro](GUIA.md)** · [Exemplo de configuração](exemplo.json) · [Como contribuir](CONTRIBUTING.md) · [Licença MIT](LICENSE)
 
+## Biblioteca e jornada
+
+Em `Guilda.html`, selecione **Library** e escolha um dos 19 grimórios. Use **PT-BR** para trocar o idioma. A busca, os assuntos e os favoritos pertencem à tecnologia aberta. **Journey** mostra as missões, o XP, os testes e os assuntos detectados. Leia [como o catálogo é criado e contado](FONTES.md). A página baixada é uma fotografia de uma geração. Baixe a versão atual para atualizar seu progresso.
+
+A geração do perfil também cria `devquest-live.json` na branch pública `output`. Esse arquivo reúne a data, a evolução, os resultados dos testes e links de commits públicos. A edição online do criador lê esse arquivo ao abrir. Cada usuário recebe seu próprio `Guilda.html` na branch `output`.
+
 ## Personagem e desafios
 
 Escolha a classe e o sexo em `personagem`, no arquivo [progresso.json](progresso.json). A ilustração, o companheiro e o conjunto de equipamentos acompanham a escolha. Veja [as 20 classes, os auxiliares e os critérios](GUILDA.md). Mantenha o arquivo miniatures.zip junto ao gerador. As imagens são lidas diretamente do pacote.
 
-O diário em quests.md mostra desafios pendentes e quanto XP falta. Se aparecer “Evidence already recorded”, a evidência está salva. Continue praticando até a meta de XP. Uma auditoria por teclado ainda exige confirmação de quem testou a página.
+O diário em quests.md mostra desafios pendentes e quanto XP falta. Se aparecer “Evidence already recorded”, a evidência está salva. Continue praticando até a meta de XP. O Playwright verifica o teclado em menus compatíveis. Uma auditoria manual continua disponível para outros formatos.
 
 ## Experimente em cinco minutos
 

@@ -1,0 +1,363 @@
+{
+  "HTML": {
+    "slug": "html",
+    "first": "<nav>",
+    "en": "Elements, attributes and forms",
+    "pt": "Elementos, atributos e formulários",
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference",
+    "quests": [
+      "Create your first page",
+      "Combine links, lists and images",
+      "Use semantic markup",
+      "Create tables and forms",
+      "Publish an original site",
+      "Link several pages",
+      "Test keyboard navigation",
+      "Set search metadata",
+      "Validate and optimize the site",
+      "Maintain an accessible site"
+    ]
+  },
+  "CSS": {
+    "slug": "css",
+    "first": "max-width",
+    "en": "Layout, colors and responsive design",
+    "pt": "Layout, cores e responsividade",
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference",
+    "quests": [
+      "Apply a style rule",
+      "Combine colors and typography",
+      "Use the box model",
+      "Position elements and backgrounds",
+      "Publish an original design",
+      "Use Flexbox",
+      "Build a CSS Grid layout",
+      "Use media queries",
+      "Reuse animations and respect reduced motion",
+      "Document a design system"
+    ]
+  },
+  "Python": {
+    "slug": "python",
+    "first": "len()",
+    "en": "Functions, types and modules",
+    "pt": "Funções, tipos e módulos",
+    "docs": "https://docs.python.org/3/library/",
+    "quests": [
+      "Write your first program",
+      "Combine variables and operators",
+      "Use conditions",
+      "Use loops",
+      "Publish a working tool",
+      "Create functions and collections",
+      "Handle files and exceptions",
+      "Automate a task with an API",
+      "Persist data and write tests",
+      "Maintain documented versions"
+    ]
+  },
+  "JavaScript": {
+    "slug": "javascript",
+    "first": "addEventListener()",
+    "en": "Events, the DOM and methods",
+    "pt": "Eventos, DOM e métodos",
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference",
+    "quests": [
+      "Run your first script",
+      "Combine variables and operators",
+      "Use loops and conditions",
+      "Handle DOM events",
+      "Publish an interactive site",
+      "Create functions and use arrays",
+      "Fetch data from an API",
+      "Handle asynchronous errors",
+      "Split modules and write tests",
+      "Maintain a web app"
+    ]
+  },
+  "TypeScript": {
+    "slug": "typescript",
+    "first": "interface",
+    "en": "Types, interfaces and utilities",
+    "pt": "Tipos, interfaces e utilitários",
+    "docs": "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html",
+    "quests": [
+      "Type a variable",
+      "Define interfaces",
+      "Use union types",
+      "Narrow types",
+      "Publish a typed tool",
+      "Use generics",
+      "Use utility types",
+      "Type an API",
+      "Test in strict mode",
+      "Maintain a library"
+    ]
+  },
+  "React": {
+    "slug": "react",
+    "first": "useState()",
+    "en": "Components, state and effects",
+    "pt": "Componentes, estado e efeitos",
+    "docs": "https://react.dev/reference/react",
+    "quests": [
+      "Create your first component",
+      "Use props",
+      "Manage state",
+      "Handle events",
+      "Publish an app",
+      "Use hooks",
+      "Configure routes",
+      "Show request states",
+      "Test components",
+      "Maintain accessible components"
+    ]
+  },
+  "Node.js": {
+    "slug": "nodejs",
+    "first": "require()",
+    "en": "Modules, files and processes",
+    "pt": "Módulos, arquivos e processos",
+    "docs": "https://nodejs.org/api/",
+    "quests": [
+      "Run a script",
+      "Separate modules",
+      "Use packages",
+      "Use asynchronous operations",
+      "Publish a server",
+      "Configure routes",
+      "Validate input",
+      "Persist data",
+      "Write integration tests",
+      "Run a service"
+    ]
+  },
+  "SQL": {
+    "slug": "sql",
+    "first": "SELECT",
+    "en": "Queries, tables and joins",
+    "pt": "Consultas, tabelas e junções",
+    "docs": "https://www.postgresql.org/docs/current/sql.html",
+    "quests": [
+      "Run your first query",
+      "Filter records",
+      "Group results",
+      "Join tables",
+      "Publish a schema",
+      "Use subqueries",
+      "Use transactions",
+      "Create indexes",
+      "Read query plans",
+      "Maintain versioned migrations"
+    ]
+  },
+  "Java": {
+    "slug": "java",
+    "first": "class",
+    "en": "Classes, types and collections",
+    "pt": "Classes, tipos e coleções",
+    "docs": "https://dev.java/learn/",
+    "quests": [
+      "Create your first class",
+      "Define types",
+      "Control program flow",
+      "Write methods",
+      "Publish a command line program",
+      "Create interfaces",
+      "Use collections",
+      "Handle exceptions",
+      "Write JUnit tests",
+      "Maintain a service"
+    ]
+  },
+  "Git": {
+    "slug": "git",
+    "first": "commit",
+    "en": "History, changes and branches",
+    "pt": "Histórico, alterações e branches",
+    "docs": "https://git-scm.com/docs",
+    "quests": [
+      "Make your first commit",
+      "Read the history",
+      "Create a branch",
+      "Merge changes",
+      "Publish a repository",
+      "Resolve conflicts",
+      "Create tags",
+      "Revert a change safely",
+      "Reorganize your own branch commits",
+      "Document the team workflow"
+    ]
+  },
+  "GitHub": {
+    "slug": "github",
+    "first": "Actions",
+    "en": "Collaboration and automation",
+    "pt": "Colaboração e automação",
+    "docs": "https://docs.github.com/en",
+    "quests": [
+      "Create a public repository",
+      "Write a README",
+      "Open an issue",
+      "Create a pull request",
+      "Publish a release",
+      "Configure Actions",
+      "Review code",
+      "Publish with Pages",
+      "Run integration checks",
+      "Maintain contributions"
+    ]
+  },
+  "Logic": {
+    "slug": "logica",
+    "first": "Decisão",
+    "en": "Conditions, loops and expressions",
+    "pt": "Condições, laços e expressões",
+    "docs": "https://docs.python.org/3/tutorial/controlflow.html",
+    "quests": [
+      "Run a sequence",
+      "Use variables",
+      "Create conditions",
+      "Use loops",
+      "Publish solutions",
+      "Create functions",
+      "Implement search",
+      "Sort data",
+      "Analyze complexity",
+      "Compare algorithms"
+    ]
+  },
+  "PostgreSQL": {
+    "slug": "postgresql",
+    "first": "ILIKE",
+    "en": "Filtering, types and results",
+    "pt": "Filtros, tipos e resultados",
+    "docs": "https://www.postgresql.org/docs/current/",
+    "quests": [
+      "Create a database",
+      "Create tables",
+      "Define constraints",
+      "Relate tables",
+      "Publish migrations",
+      "Use transactions",
+      "Create views",
+      "Create indexes",
+      "Restore a backup",
+      "Monitor load"
+    ]
+  },
+  "Docker": {
+    "slug": "docker",
+    "first": "FROM",
+    "en": "Images, builds and containers",
+    "pt": "Imagens, builds e contêineres",
+    "docs": "https://docs.docker.com/reference/dockerfile/",
+    "quests": [
+      "Run a container",
+      "Prepare an image",
+      "Use volumes",
+      "Set up networking",
+      "Publish a Dockerfile",
+      "Use Compose",
+      "Set up health checks",
+      "Create a multi-stage build",
+      "Test the image in CI",
+      "Maintain the deployment"
+    ]
+  },
+  "Linux": {
+    "slug": "linux",
+    "first": "pwd",
+    "en": "Shell commands and files",
+    "pt": "Comandos e arquivos",
+    "docs": "https://www.gnu.org/software/coreutils/manual/coreutils.html",
+    "quests": [
+      "Use the terminal",
+      "Navigate paths",
+      "Set permissions",
+      "Chain commands",
+      "Publish a script",
+      "Manage processes",
+      "Manage services",
+      "Read logs",
+      "Schedule tasks",
+      "Maintain a server"
+    ]
+  },
+  "REST": {
+    "slug": "rest",
+    "first": "GET",
+    "en": "Requests and status codes",
+    "pt": "Requisições e códigos de resposta",
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference",
+    "quests": [
+      "Send an HTTP request",
+      "Use HTTP methods",
+      "Handle status codes",
+      "Work with JSON",
+      "Publish an endpoint",
+      "Validate data",
+      "Paginate results",
+      "Authenticate requests",
+      "Test contracts",
+      "Version an API"
+    ]
+  },
+  "Testing": {
+    "slug": "testes",
+    "first": "Playwright",
+    "en": "Browser and unit tests",
+    "pt": "Testes de navegador e unitários",
+    "docs": "https://playwright.dev/docs/intro",
+    "quests": [
+      "Write your first test",
+      "Define assertions",
+      "Prepare test data",
+      "Check edge cases",
+      "Publish a test suite",
+      "Isolate tests",
+      "Test integrations",
+      "Analyze coverage",
+      "Run tests in CI",
+      "Maintain a test strategy"
+    ]
+  },
+  "Cloud": {
+    "slug": "nuvem",
+    "first": "Terraform",
+    "en": "Infrastructure as code",
+    "pt": "Infraestrutura como código",
+    "docs": "https://developer.hashicorp.com/terraform/language",
+    "quests": [
+      "Deploy for the first time",
+      "Configure storage",
+      "Configure DNS",
+      "Configure TLS",
+      "Publish a service",
+      "Set permissions",
+      "Monitor the service",
+      "Manage costs",
+      "Test recovery",
+      "Maintain infrastructure"
+    ]
+  },
+  "Accessibility": {
+    "slug": "acessibilidade",
+    "first": "Foco visível",
+    "en": "Focus, text and navigation",
+    "pt": "Foco, textos e navegação",
+    "docs": "https://www.w3.org/WAI/tutorials/",
+    "quests": [
+      "Describe images",
+      "Label form fields",
+      "Define page landmarks",
+      "Check focus order",
+      "Publish an audit",
+      "Test the keyboard workflow",
+      "Check contrast",
+      "Respect reduced motion",
+      "Test with a screen reader",
+      "Maintain an accessible interface"
+    ]
+  }
+}

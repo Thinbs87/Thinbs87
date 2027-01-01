@@ -8,6 +8,8 @@ import snake as s
 import guild
 import art
 import guild_view
+from discovery import Journal, parse_html, scan, INDEX
+journal=Journal()
 from scoring import python_proof, scored_projects
 from art import tile,stages,inks
 from snake import today, first, activity, days, user
@@ -51,6 +53,14 @@ def inspect(folder,path,name):
     body=subprocess.run(['git','cat-file','blob',obj],cwd=folder,capture_output=True).stdout.decode('utf8','ignore')
     if ext=='py':
         proof['Python'].update(python_proof(body))
+    if ext in ('html','htm'):
+        page=parse_html(body)
+        if len(page.meta)==3:
+            proof['HTML'].add(8)
+    if ext=='css':
+        clean=re.sub(r'/\*.*?\*/','',body,flags=re.S)
+        if '@keyframes' in clean and 'prefers-reduced-motion' in clean:
+            proof['CSS'].add(9)
     body=body.lower()
     for t in [exts[ext]]+({'html':['Accessibility'],'js':['Node.js','React','Testing'],'jsx':['React'],'tsx':['React'],'py':['Testing']}.get(ext,[])):
         for i,p in enumerate(signals.get(t,[]),1):
@@ -61,6 +71,7 @@ def inspect(folder,path,name):
                 if re.search(part.replace('.+', '.{1,3000}'),body,re.I|re.S): found[t,i].add(part)
             if set(parts_rx)<=found[t,i]:
                 proof[t].add(i)
+inspect.history=journal.history
 found=defaultdict(set)
 hours=Counter()
 sample='--demo' in sys.argv
@@ -85,6 +96,23 @@ if sample:
 else:
     s.guild_only = {n.lower() for n in cfg.get('repos_da_guilda', [])}
     s.collect({n.lower() for n in cfg['ignorar_repos']},inspect,hours)
+checks=[]
+if not sample and os.getenv("DQ_CHECKS"):
+    checks=json.loads(Path(os.environ["DQ_CHECKS"]).read_text(encoding="utf8"))
+    checks=[r for r in checks if isinstance(r,dict) and type(r.get("ok")) is bool and
+            all(isinstance(r.get(k),str) for k in ("name","note","test"))][:30]
+    for row in checks:
+        if row["ok"] and row["test"]=="Teclado":
+            proof["HTML"].add(7)
+            proof["Accessibility"].add(6)
+        if row["ok"] and row["test"]=="Metadados":
+            proof["HTML"].add(8)
+if sample:
+    for path,code in [('demo.html','<main><nav><button aria-expanded="false">Menu</button></nav></main>'),
+                      ('demo.css','main { width:100%; max-width:960px; display:flex; gap:12px; }'),
+                      ('demo.py','trilhas = ["HTML"]\nprint(len(trilhas))')]:
+        scan(path,code,lambda t,k,n:journal.add(t,k))
+        journal.files.add(('demo',path))
 if any(c[0]=='Python Mundo 1' for c in cfg['cursos_concluidos']):proof['Python'].add(1)
 if any(c[0]=='Lógica de Programação' for c in cfg['cursos_concluidos']):proof['Logic'].update([1,2,3])
 if activity:
@@ -92,6 +120,51 @@ if activity:
     proof['GitHub'].add(1)
     if has_readme:proof['GitHub'].add(2)
 for t,ids in old.get('proof',{}).items(): proof[t].update(ids)
+for repo in sorted(s.published_repos):
+    journal.add('GitHub','Pages')
+team=0
+if not sample and os.getenv('GH_TOKEN') and os.getenv('GITHUB_ACTIONS')=='true':
+    from urllib.error import URLError
+    from itertools import islice
+    try:
+        for event in islice(s.pages('users/'+user+'/events/public?'),300):
+            if event.get('type')=='PullRequestEvent' and event.get('payload',{}).get('action')=='opened':
+                team+=1
+            if event.get('type')=='CreateEvent':
+                kind=event.get('payload',{}).get('ref_type')
+                if kind=='branch':
+                    proof['Git'].add(3)
+                if kind=='tag':
+                    proof['Git'].add(7)
+                    journal.add('Git','tag')
+            if event.get('type')=='IssuesEvent' and event.get('payload',{}).get('action')=='opened':
+                proof['GitHub'].add(3)
+            if event.get('type')=='PullRequestReviewEvent':
+                proof['GitHub'].add(7)
+            if event.get('type')=='ReleaseEvent' and event.get('payload',{}).get('action')=='published':
+                proof['GitHub'].add(5)
+    except (URLError,TimeoutError,OSError):
+        team=None
+    if team:
+        proof['GitHub'].add(4)
+        journal.add('GitHub','Pull request')
+elif not sample:
+    team=None
+rules={
+ ('CSS','display: flex'):[('CSS',6)], ('CSS','display: grid'):[('CSS',7)],
+ ('CSS','@media'):[('CSS',8)], ('JavaScript','addEventListener()'):[('JavaScript',4)],
+ ('JavaScript','fetch()'):[('JavaScript',7)], ('Accessibility','Movimento reduzido'):[('Accessibility',8)],
+ ('GitHub','Actions'):[('GitHub',6)], ('GitHub','Pages'):[('GitHub',8)],
+ ('SQL','JOIN'):[('SQL',4)],
+ ('React','useState()'):[('React',3)], ('Java','interface'):[('Java',6)],
+ ('Logic','Decisão'):[('Logic',3)], ('Logic','Repetição'):[('Logic',4)],
+ ('Logic','Sequência'):[('Logic',1)], ('Testing','assert'):[('Testing',2)],
+ ('REST','GET'):[('REST',1)], ('REST','POST'):[('REST',1)],
+}
+for (t,k),steps_found in rules.items():
+    if t+'|'+k in journal.evidence:
+        for trail,step in steps_found:
+            proof[trail].add(step)
 courses=cfg['cursos_concluidos']
 projects=list(scored_projects(cfg['projetos'], user, set() if sample else s.published_repos))
 events=cfg['eventos']
@@ -277,7 +350,9 @@ art.hero(out,player,party,name=cfg.get('nome',user)[:36],note=note,
          goal=goal,levels=levels,xp=xp,badges=len(unlocked),days=len(activity),
          courses=len(courses),latest=latest)
 guild_view.build(out,player,party,user,today,level,points,need(level),need(level+1),
-                 len(unlocked),levels,xp,proof,steps)
+                 len(unlocked),levels,xp,proof,steps,
+                 dict(seen=journal.evidence,checks=checks,files=len(journal.files),days=len(activity),
+                      team=team if team is not None else '—',sample=sample))
 names=['Locked','Initiate','Novice','Apprentice','Explorer','Builder','Developer','Specialist','Expert','Master','Legendary']
 active=[t for t in trails if levels[t] or xp[t] or proof[t]]
 begin(121+92*len(ranking),'Technology ranking','365 DAYS  /  SHARE OF ADDED LINES')
@@ -508,6 +583,13 @@ for n in range(2,101):
     report.append(f'- {"✓" if n<=level else "○"} LV {n} · {need(n):,} XP · {what}')
 report+=['','</details>','']
 report+=guild.journal(player,party,levels,xp,proof,trails,steps)
+report+=['## Library', '', 'Distinct resources found in public commits. Coverage in this catalog is independent of XP.', '',
+         '| Track | Detected | Catalog | Coverage |','|---|---:|---:|---:|']
+for t in trails:
+    total=sum(k.startswith(t+'|') for k in INDEX)
+    used=sum(k.startswith(t+'|') for k in journal.evidence)
+    report.append(f'| {t} | {used} | {total} | {used/total:.1%} |')
+report+=['','Open the Library tab in Guilda.html to explore the examples.','']
 report+=['## Skills','']
 for t in trails:
     report+=['','<details>',f'<summary>{t} · {gear[t]} · {levels[t]}/10 · {xp[t]} XP</summary>','']

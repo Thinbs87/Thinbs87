@@ -181,7 +181,7 @@ function requirement(j){
  let lines=[];
  if(missing)lines.push('Faltam '+fmt(missing)+' XP em '+tracks[tech][0]+'.');else lines.push('XP suficiente.');
  if(!pending)lines.push('O DevQuest já registrou a missão.');
- else if(tech===0&&n===7)lines.push('Percorra a página com Tab e Shift+Tab. Abra o menu com Enter ou Espaço e confira se o foco continua visível ao fechá-lo. Registre a confirmação após o teste.');
+ else if(tech===0&&n===7)lines.push('Percorra a página com Tab e Shift+Tab. Abra o menu com Enter ou Espaço e confira se o foco continua visível ao fechá-lo. O Playwright verifica menus compatíveis. Se o seu for diferente, pode confirmar o teste manualmente.');
  else if(tech===0&&n===8)lines.push('Defina o idioma da página em html lang, escreva um título descritivo e inclua uma meta description. Confira a página publicada.');
  else if(tech===2&&n===5)lines.push('Publique uma ferramenta em Python escrita por você. No README, mostre como executar, uma entrada de exemplo e a saída esperada.');
  else if(tech===1&&n===7)lines.push('Crie um contêiner com display: grid, defina duas colunas e confira o layout em telas estreitas.');
