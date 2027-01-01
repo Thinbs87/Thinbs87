@@ -349,29 +349,22 @@ art.hero(out,player,party,name=cfg.get('nome',user)[:36],note=note,
          level=level,title=titles[rank],points=points,floor=need(level),target=need(level+1),
          goal=goal,levels=levels,xp=xp,badges=len(unlocked),days=len(activity),
          courses=len(courses),latest=latest)
-guild_view.build(out,player,party,user,today,level,points,need(level),need(level+1),
-                 len(unlocked),levels,xp,proof,steps,
-                 dict(seen=journal.evidence,checks=checks,files=len(journal.files),days=len(activity),
-                      team=team if team is not None else '—',sample=sample))
 names=['Locked','Initiate','Novice','Apprentice','Explorer','Builder','Developer','Specialist','Expert','Master','Legendary']
 active=[t for t in trails if levels[t] or xp[t] or proof[t]]
-begin(121+92*len(ranking),'Technology ranking','365 DAYS  /  SHARE OF ADDED LINES')
+begin(91+89*len(ranking) if ranking else 124,'Technology ranking','365 DAYS  /  SHARE OF ADDED LINES')
 for i,t in enumerate(ranking):
-    y=67+i*92
+    y=67+i*89
     c=paint.get(t,mint)
-    n=levels[t]
-    box(22,y,956,84,panel,12)
-    txt(40,y+48,f'{i+1:02}',19,c,700)
-    txt(95,y+35,t,21,ink,700)
-    txt(96,y+62,f'{len(paths[t])} files  ·  {len(repos[t])} repo'+('s' if len(repos[t])!=1 else ''),15,muted)
-    ratio=adds[t]/max(1,adds.total())
-    txt(322,y+34,f'+{adds[t]:,} lines',17)
-    txt(606,y+34,f'{ratio:.1%}',17,c,700,'end')
-    bar(322,y+49,284,ratio,c)
-    draw(art.seal("arm-%02d" % player["image"],art.sprites.index(t),n,642,y+1,82))
-    txt(737,y+34,f'LV {n:02}  ·  {gear[t]}',min(16,350//len(gear[t])),inks[n] if n else muted,700)
-    txt(737,y+61,f'{stages[n]}   /   {xp[t]:,} XP',15,muted)
-txt(29,99+92*len(ranking),'No tracked code in this period.' if not ranking else 'Rank measures activity. Levels also require quests and XP.',15,muted)
+    box(22,y,956,81,panel,12)
+    txt(43,y+49,f'{i+1:02}',21,c,700)
+    txt(104,y+35,t,22,ink,700)
+    files,projects_count=len(paths[t]),len(repos[t])
+    txt(104,y+60,f'{files} file'+('s' if files!=1 else '')+f'  ·  {projects_count} repo'+('s' if projects_count!=1 else ''),16,muted)
+    share=adds[t]/max(1,adds.total())
+    txt(349,y+34,f'+{adds[t]:,} lines',18,ink,600)
+    txt(950,y+34,f'{share:.1%}',19,c,700,'end')
+    bar(349,y+50,601,share,c)
+if not ranking:txt(30,94,'No tracked code in this period.',16,muted)
 end('ranking')
 
 def attributes(items,name,title):
@@ -613,3 +606,15 @@ for p in projects:
     report.append('- '+p['nome']+' · '+', '.join(p['marcos'] or ['—'])+' · '+p['url'])
 report+=['','## Monthly change','',f'Practice XP vs previous month (partial month): {values[-1]-values[-2]:+d}']
 (out/'quests.md').write_text('\n'.join(report),encoding='utf8')
+
+# Publish the same evaluated goals and badge counters as the Markdown reports.
+# Levels and evidence are calculated once above, never inferred from library coverage.
+quest_data = {
+    'levels': [[need(n), bool(gate(n)[0]), gate(n)[1]] for n in range(2,101)],
+    'badges': catalog,
+    'ranked': ranking,
+}
+guild_view.build(out,player,party,user,today,level,points,need(level),need(level+1),
+                 len(unlocked),levels,xp,proof,steps,
+                 dict(seen=journal.evidence,checks=checks,files=len(journal.files),days=len(activity),
+                      team=team if team is not None else '—',sample=sample,log=quest_data))

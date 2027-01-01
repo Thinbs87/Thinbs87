@@ -106,3 +106,76 @@
 @media(max-width:1000px){#bookGrid,#topicIndex{grid-template-columns:repeat(2,minmax(0,1fr))}.bookBar{flex-wrap:wrap}}
 @media(max-width:680px){#bookGrid,#topicIndex{grid-template-columns:minmax(0,1fr)}.spine .tile{width:66px}.spine{margin-bottom:10px}.shelf .volume{padding:15px}.bookBar .searchfield{width:100%}.bookBar{gap:9px;margin-bottom:13px}#bookTotal{display:none}.dqnav button{font-size:14px;padding:11px 3px}#locale button{padding:6px;font-size:12px}#kinds button{padding:8px 9px}#shelfBook{min-height:0}.dqnav{gap:8px}.shelf .bookRow{font-size:14px}}
 @media(max-width:370px){#locale button{padding:6px 4px}.dqnav button{font-size:13px}.dqnav{gap:4px}.shelf .bookRow{gap:5px}}
+/* Quest log shares the grimoire artwork and palette with the library. */
+#questView{--ink:var(--mint)}
+.qNav,.qHeading,.qHero,.qTools{display:flex;align-items:center;gap:1rem}
+.qNav,.qHeading{flex-wrap:wrap;margin:0 0 1rem}
+.qNav{gap:.4rem;border-bottom:1px solid var(--line);padding-bottom:1rem;margin-bottom:1.4rem}
+.shelf .qNav a,.qTools a,.qTools button{border-radius:9px;padding:.63rem .9rem;font-size:.95rem;color:var(--muted);font-weight:700;text-decoration:none;border:1px solid transparent}
+.shelf .qNav a[aria-current],.qTools a,.qTools button{border-color:#79634b;background:#302538;color:var(--gold)}
+.shelf .qNav a:hover,.qTools button:hover,.qTools a:hover{background:#3c3051;color:#fff}
+.qHeading{justify-content:space-between}
+.qHeading label{color:var(--muted);display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+#questView select{max-width:100%;padding-block:.65rem}
+.qHero{border:1px solid color-mix(in srgb,var(--ink) 40%,transparent);border-radius:17px;padding:1.3rem;gap:1.5rem;margin-bottom:1rem;background:radial-gradient(ellipse at left 50%,color-mix(in srgb,var(--ink) 14%,transparent),transparent 68%),#15172a}
+.qHero strong,.qHero b{color:var(--ink);font-size:.94rem;display:block}
+.qHero h2{margin:.42rem 0}
+.qLead{flex:1;min-width:0;overflow-wrap:anywhere}
+.qArt{width:115px;flex:none}
+.qHero .tile,.qSkill .tile{width:100%;aspect-ratio:1;display:block}
+.qTools{display:grid;gap:.6rem;text-align:center}
+.qTools button{border-color:var(--line);background:#20223c;color:var(--pale)}
+.shelf .qNote{font-size:.94rem;margin:1rem 0}
+.qList,.qRange ol{margin:0 0 1rem;padding:0;list-style:none}
+.qLine,.qRange li{display:grid;align-items:center;gap:.3rem 1rem;grid-template-columns:2.25rem 1fr 7rem 8rem;border-bottom:1px solid var(--line);padding:.95rem 1rem}
+.qLine b,.qRange b{text-align:center;color:var(--muted)}
+.qLine span,.qLine em,.qRange small{text-align:right;font-style:normal;color:var(--muted)}
+.qLine small,.qMedal small,.qSkill small,.qRange small{color:var(--muted);font-size:.9rem}
+.qLine small{grid-column:2/-1}
+.qLine.now,.qRange li.now{background:#352a42;border-radius:9px;border-bottom-color:transparent}
+.qLine.now b,.qLine.now em,.qRange li.now b{color:var(--gold);font-weight:700}
+.qLine.won b,.qLine.won em,.qMedal.won summary small{color:var(--mint)}
+.qGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin:1rem 0}
+.shelf .qSkill,.qMedal,.qRange,.qChart{padding:1rem;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow-wrap:anywhere}
+.shelf .qSkill{display:grid;grid-template-columns:58px 1fr;align-items:center;gap:.6rem .9rem;text-decoration:none;color:var(--txt)}
+.qSkill small,.qMedal summary small{display:block;margin-top:.2rem}
+.qSkill strong{font-size:1.08rem}
+.qSkill b{color:var(--ink)}
+.qSkill>:nth-child(n+3){grid-column:1/-1}
+.qSkill .gauge{margin:0 0 .4rem}
+.qMedal summary,.qRange summary,.qChart summary{cursor:pointer;font-weight:700;color:var(--pale)}
+.qMedal summary small{font-weight:400}
+.qChart,.qRange{margin:.6rem 0}
+.qRange li{grid-template-columns:2rem 1fr auto}
+.qChart>div{overflow:auto;margin-top:1rem}
+.qChart img{width:100%;min-width:800px}
+.qRange ol{margin:1rem 0 0}
+.qGrid{align-items:start}
+.qSkill{align-self:stretch}
+.shelf .qSkill:hover,.qRange:hover,.qMedal:hover,.qChart:hover{border-color:var(--edge)}
+.shelf h2.qBlock{margin:1.7rem 0 1rem}
+.shelf summary:focus-visible,.shelf select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:910px){.qGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.qArt{width:76px}.qHero{gap:1rem}}
+@media(max-width:720px){
+ .qHero{display:grid;grid-template-columns:58px 1fr;padding:1rem;gap:.8rem}
+ .qArt{width:58px}.qHero h2{font-size:1.28rem}.qLead:only-child,.qLead:first-child,.qTools{grid-column:1/-1}
+ .qTools{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+ .qTools a,.qTools button{display:flex;align-items:center;justify-content:center;padding:.6rem;font-size:.89rem}
+ .qTools button:only-child{grid-column:1/-1}
+ .qGrid{grid-template-columns:1fr}
+ .qNav{display:grid;grid-template-columns:1fr 1fr;text-align:center}
+ .shelf .qNav a{font-size:.9rem;padding:.6rem .1rem}
+ .qLine,.qRange li{grid-template-columns:1.5rem 1fr;gap:.3rem .7rem;padding:.85rem .5rem}
+ .qLine span,.qLine em,.qRange small{grid-column:2;text-align:left;font-size:.91rem}
+ .qLine em{grid-column:2;grid-row:2;text-align:right}
+ .qLine span{grid-row:2;padding-right:6rem}
+ .qHeading label,.qHeading select{width:100%}
+ .qRange,.qChart{padding:.9rem}
+}
+@media(max-width:555px){
+ .dqnav{display:grid;grid-template-columns:repeat(4,max-content);justify-content:space-between;gap:0}
+ .dqnav button{padding:.75rem .1rem;font-size:.89rem}
+ #locale{grid-column:1/-1;grid-row:1;margin:.5rem 0 0 auto}
+ #locale button{font-size:.875rem;padding:.3rem .65rem}
+}
+@media(max-width:355px){.dqnav button{font-size:.81rem}.qArt{display:none}.qLead{grid-column:1/-1}}

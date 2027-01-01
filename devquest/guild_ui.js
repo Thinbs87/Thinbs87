@@ -172,7 +172,7 @@ function collection(){
  ${tab===0&&mage()?'<span class="note">A capa identifica a tecnologia. Abaixo, os dez modelos de livro mostram o estágio de evolução.</span>':''}
  <div class="items">${names.map((s,i)=>`<button class="cell ${i>=lv?'locked':''}" aria-label="${roman[i]} · ${s} · ${i<lv?'conquistado':'bloqueado'}" aria-pressed="${i===stage}" title="${s}">${craft(i)}<span class="label">${roman[i]}${icon(i>=lv?'lock':i+1===lv?'star':'check')}</span></button>`).join('')}</div>
  <div class="details" id="details" aria-live="polite"></div>
- <div class="trailLinks">${tab!==3?'<button class="lineBtn" id="switchAgain">Ver outras trilhas '+icon('swap')+'</button>':''}<a href="https://github.com/${profile.user}/${profile.user}/blob/output/quests.md" target="_blank" rel="noopener noreferrer" class="lineBtn">Diário de missões ${icon('arrow')}</a></div>`;
+ <div class="trailLinks">${tab!==3?'<button class="lineBtn" id="switchAgain">Ver outras trilhas '+icon('swap')+'</button>':''}<a href="#quests/${notebook.volumes[stats[tech].key].slug}" class="lineBtn">Diário de missões</a></div>`;
  document.querySelectorAll('.cell').forEach((el,i)=>el.onclick=()=>{stage=i;detail()});
  if($('switchAgain'))$('switchAgain').onclick=()=>focusAt('weaponHead','start');detail()
 }

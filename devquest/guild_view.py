@@ -52,6 +52,8 @@ def build(folder, player, party, user, date, level, points, floor, target, badge
     (folder/'devquest-live.json').write_text(json.dumps(live, separators=(',',':')),encoding='utf8')
     art = dict(assets(), original=url("svg+xml", (folder/"hero.svg").read_bytes()),
                mobile=url("svg+xml", (folder/"hero-mobile.svg").read_bytes()))
+    for panel in ('attributes','support','tree','levels','armory','evolution','badges','quests','journey'):
+        art[panel] = url("svg+xml", (folder/(panel+".svg")).read_bytes())
     variables = dict(guild=guild.DATA, stats=stats, types=ATLAS["weapons"], plural=ATLAS["plural"],
                      profile=profile, art=art, notebook=dict(notebook, index=INDEX, licenses=LICENSES, volumes=json.loads((ROOT/"volumes.json").read_text(encoding="utf8"))))
     js = "\n".join("const " + key + "=" + json.dumps(value, separators=(",", ":")).replace("<", "\\u003c") + ";"
@@ -61,6 +63,7 @@ def build(folder, player, party, user, date, level, points, floor, target, badge
     template = template.replace('<main class="wrap">', (ROOT/'library.html').read_text(encoding='utf8')+'<main class="wrap" id="guildPage">')
     template = template.replace('</style>', (ROOT/'library.css').read_text(encoding='utf8')+'</style>', 1)
     template = template.replace('Guilda e arsenal','Guilda e biblioteca')
+    controller += "\n" + (ROOT/'quests.js').read_text(encoding='utf8')
     controller += "\n" + (ROOT/'library.js').read_text(encoding='utf8')
     html = template.replace("{{USER}}", user).replace("{{DATE}}", str(date))
     html = html.replace("{{CONTROLLER}}", controller).replace("{{DATA}}", js)

@@ -40,3 +40,13 @@ assert live["version"]==1 and live["profile"]["level"]==json.loads((out/'record.
 assert [s["key"] for s in live["stats"]]==sprites and all(0<=s["lv"]<=10 for s in live["stats"])
 assert set(live["notebook"]["seen"])<=INDEX.keys()
 assert all(item["count"]>0 and len(item["links"])<=3 for item in live["notebook"]["seen"].values())
+# The profile ranks activity only. RPG status belongs in the interactive journal.
+ranking=' '.join(ET.parse(out/'ranking.svg').getroot().itertext())
+assert not re.search(r'\b(XP|LV|quests?|levels?|grimoire)\b',ranking,re.I)
+assert 'data-screen="quests"' in page and 'id="questView"' in page
+log=live['notebook']['log']
+assert len(log['badges'])==50 and len(log['levels'])==99
+assert sum(bool(b[5]) for b in log['badges'])==live['profile']['badges']
+assert all(len(item)==3 and type(item[1]) is bool for item in log['levels'])
+assert set(log['ranked'])<=set(sprites)
+print('OK: activity-only ranking, quest log, level gates and achievements.')

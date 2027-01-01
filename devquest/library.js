@@ -60,7 +60,7 @@ function ui(){
  localize($('guildPage'));localize($('dialog'));
  document.documentElement.lang=L('en','pt-BR');
  document.querySelectorAll('[data-lang]').forEach(b=>press(b,b.dataset.lang===L('en','pt')));
- const buttons={'[data-screen]':L(['Guild','Library','Journey'],['Guilda','Biblioteca','Jornada']),'[data-scope]':L(['All','Used','Explore','Favorites'],['Todos','Já usei','A explorar','Favoritos']),'[data-kind]':L(['All','Started','With favorites'],['Todos','Com uso','Com favoritos'])};
+ const buttons={'[data-screen]':L(['Guild','Library','Journey','Quests'],['Guilda','Biblioteca','Jornada','Missões']),'[data-scope]':L(['All','Used','Explore','Favorites'],['Todos','Já usei','A explorar','Favoritos']),'[data-kind]':L(['All','Started','With favorites'],['Todos','Com uso','Com favoritos'])};
  for(let key in buttons)document.querySelectorAll(key).forEach((b,i)=>b.textContent=buttons[key][i]);
  $('compare').querySelector('span').textContent=L('Compare README','Comparar README');
  $('crumb').firstChild.textContent=L('← Library','← Biblioteca');
@@ -102,18 +102,20 @@ function topics(){
  }).join('');
  set('topicCount',L('Contents · ','Índice · ')+topics.size+L(' topics',' assuntos'));
 }
+const questUI=questBoard({L,F,E,label,path,go,volumes});
 function view(page,t='',id=''){
  remember();screen=page;active=t;const home=page==='books'&&!t;
  $('guildPage').hidden=page!=='guild';$('libraryView').hidden=page==='guild';
- $('bookcase').hidden=!home;$('reading').hidden=!t;$('trailView').hidden=page!=='progress';
+ $('bookcase').hidden=!home;$('reading').hidden=!t;$('trailView').hidden=page!=='progress';$('questView').hidden=page!=='quests';
  $('crumb').hidden=!t;$('shelfWho').hidden=!!t;$('shelfBook').hidden=!t;
  document.querySelectorAll('[data-screen]').forEach(b=>press(b,b.dataset.screen===page));
  set('shelfWho',(notebook.sample?'Demo · ':'')+'@'+profile.user+' · '+L(['Warrior','Dwarf','Elf','Mage','Halfling','Orc','Paladin','Cleric','Bard','Druid','Monk','Gnome','Necromancer','Warlock','Sorcerer','Knight','Alchemist','Samurai','Ninja','Hunter'][data().image],nameOf())+L(' · Level ',' · Nível ')+profile.level);
- let h=t?label(t):home?L('Library','Biblioteca'):L('My journey','Minha jornada');
+ let h=page==='quests'?L('Quests','Missões'):t?label(t):home?L('Library','Biblioteca'):L('My journey','Minha jornada');
  set('shelfTitle',h);document.title='DevQuest · '+(page==='guild'?L('Guild','Guilda'):h);
- set('shelfNote',t?L(volumes[t].en,volumes[t].pt):home?L('Choose a technology to open its grimoire.','Escolha uma tecnologia para abrir seu grimório.'):L('Your public projects, practice and browser checks.','Seus projetos públicos, prática e testes de navegador.'));
+ set('shelfNote',page==='quests'?questUI.subtitle():t?L(volumes[t].en,volumes[t].pt):home?L('Choose a technology to open its grimoire.','Escolha uma tecnologia para abrir seu grimório.'):L('Your public projects, practice and browser checks.','Seus projetos públicos, prática e testes de navegador.'));
  if(home)shelf();
  if(page==='progress')journey();
+ if(page==='quests')questUI.render();
  if(t){
    let i=stats.findIndex(s=>s.key===t),a=groups[t];
    $('libraryView').style.setProperty('--ink',stats[i].color);
@@ -131,6 +133,7 @@ function route(){
  let [page,slug,k]=location.hash.split('/');
  if(page==='#menu')return view('books','HTML','HTML|aria-expanded');
  if(page==='#python')return view('books','Python','Python|len()');
+ if(page==='#quests')return view('quests');
  if(page==='#jornada')return view('progress');
  if(page==='#guilda')return view('guild');
  if(page==='#biblioteca'||page==='#library'){
@@ -224,9 +227,16 @@ function demo(){
 function journey(){
  const metrics=[['XP',F(profile.points)],[L('Resources used','Recursos usados'),F(count(rows))],[L('Browser checks','Testes'),checks.filter(c=>c.ok).length+' / '+checks.length],[L('Active days · 28 days','Dias ativos · 28 dias'),profile.active],[L('Level','Nível'),profile.level]];
  $('trailView').innerHTML='<div class="metrics">'+metrics.map(([k,v])=>'<div class="metric">'+k+'<strong>'+v+'</strong></div>').join('')+'</div><div class="journalPanel"><h2>'+L('Browser checks','Testes no navegador')+'</h2>'+checks.map(c=>'<p>'+E((c.ok?'✓ ':'○ ')+c.name+' · '+L(c.test.replace('Teclado','Keyboard').replace('Metadados','Metadata'),c.test)+' · '+L(c.test==='Teclado'?'Tab, Enter, Shift+Tab, Escape and focus return':c.test==='Metadados'?'Title, language and description':(c.ok?'No horizontal overflow':'Check horizontal overflow'),c.note))+'</p>').join('')+'</div><div class="journalPanel"><h2>'+L('Explore by technology','Exploração por tecnologia')+'</h2><div class="catalogGrid">'+[...stats].sort((a,b)=>ratio(groups[b.key])-ratio(groups[a.key])).map(s=>'<div><button data-browse="'+s.key+'" class="trailBtn"><div class="bookRow"><b>'+label(s.key)+'</b>'+percent(groups[s.key])+'</div><span style="--ink:'+s.color+'">'+gauge(groups[s.key])+'</span><small>'+progress(groups[s.key])+' · '+F(s.xp)+' XP</small></button><p>'+ (s.lv===10?L('Complete','Concluída'):L('Quest ','Missão ')+roman[s.lv]+' · '+E(pt?s.tasks[s.lv]:volumes[s.key].quests?.[s.lv]||label(s.key)))+'</p><small>'+(s.lv===10?'':Math.max(0,xp[s.lv]-s.xp)+' XP · '+(s.proof.includes(s.lv+1)?L('Evidence found','Evidência encontrada'):L('Pending','Pendente')))+'</small></div>').join('')+'</div></div>';
+ $('trailView').insertAdjacentHTML('beforeend',questUI.panel('journey',L('Courses and milestones','Cursos e marcos')));
+ document.querySelectorAll('[data-browse]').forEach(button=>{
+   const a=document.createElement('a');
+   a.href='#quests/'+volumes[button.dataset.browse].slug;
+   a.textContent=L('View quests','Ver missões');a.style.display='block';
+   button.parentElement.append(a);
+ });
  document.querySelectorAll('[data-browse]').forEach(b=>b.onclick=()=>go(path(b.dataset.browse)))
 }
-document.querySelectorAll('[data-screen]').forEach(b=>b.onclick=()=>go({books:'#biblioteca',guild:'#guilda',progress:'#jornada'}[b.dataset.screen]));
+document.querySelectorAll('[data-screen]').forEach(b=>b.onclick=()=>go({books:'#biblioteca',guild:'#guilda',progress:'#jornada',quests:questUI.last()}[b.dataset.screen]));
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{
  pt=b.dataset.lang==='pt';try{localStorage.setItem('dq.locale',pt?'pt':'en')}catch{}
  const y=window.scrollY;ui();view(screen,active);window.scrollTo(0,y)
