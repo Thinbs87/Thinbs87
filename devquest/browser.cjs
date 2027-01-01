@@ -85,7 +85,7 @@ async function run(browser,project){
 }
 (async()=>{
   if(pages.length){
-    const browser=await chromium.launch({headless:true,chromiumSandbox:!fixture,...(fixture&&process.env.DQ_CHROME?{executablePath:process.env.DQ_CHROME}:{})});
+    const browser=await chromium.launch({headless:true,chromiumSandbox:!fixture,...(!fixture ? {channel:'chrome'} : process.env.DQ_CHROME ? {executablePath:process.env.DQ_CHROME} : {})});
     try{for(const project of pages)await run(browser,project)}finally{await browser.close()}
   }
   fs.writeFileSync('browser.json',JSON.stringify(results));
